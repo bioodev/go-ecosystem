@@ -1,0 +1,144 @@
+# Stock de tecnología Go — seed curado
+# module: ruta del módulo (como se importa)
+# repo:   owner/repo en GitHub (fuente de métricas)
+# category: clave de `categories`
+# notes:  para qué sirve, en una línea
+
+categories:
+  http: "Servidores y routers HTTP"
+  rpc: "RPC y contratos"
+  cli: "CLI y TUI"
+  config: "Configuración"
+  logging: "Logging"
+  database: "Bases de datos y acceso a datos"
+  storage: "Almacenamiento embebido"
+  cache: "Caché y colas"
+  realtime: "Tiempo real"
+  testing: "Testing"
+  auth: "Autenticación y autorización"
+  observability: "Observabilidad"
+  desktop: "Escritorio y GUI"
+  template: "Plantillas y componentes"
+  utils: "Utilidades"
+  workflow: "Workflows y streaming"
+
+modules:
+  # --- HTTP ---
+  - {module: github.com/gin-gonic/gin, repo: gin-gonic/gin, category: http, notes: "framework HTTP más usado; middleware y binding"}
+  - {module: github.com/labstack/echo/v4, repo: labstack/echo, category: http, notes: "framework HTTP minimalista con middleware"}
+  - {module: github.com/go-chi/chi/v5, repo: go-chi/chi, category: http, notes: "router idiomático sobre net/http"}
+  - {module: github.com/gofiber/fiber/v2, repo: gofiber/fiber, category: http, notes: "framework estilo Express sobre fasthttp"}
+  - {module: github.com/gorilla/mux, repo: gorilla/mux, category: http, notes: "router clásico con rutas nombradas"}
+  - {module: github.com/julienschmidt/httprouter, repo: julienschmidt/httprouter, category: http, notes: "router de alta performance"}
+  - {module: github.com/valyala/fasthttp, repo: valyala/fasthttp, category: http, notes: "servidor HTTP de bajo nivel"}
+  - {module: github.com/danielgtaylor/huma/v2, repo: danielgtaylor/huma, category: http, notes: "APIs tipadas con OpenAPI"}
+  - {module: github.com/go-playground/validator/v10, repo: go-playground/validator, category: http, notes: "validación por struct tags"}
+
+  # --- RPC ---
+  - {module: google.golang.org/grpc, repo: grpc/grpc-go, category: rpc, notes: "gRPC oficial"}
+  - {module: connectrpc.com/connect, repo: connectrpc/connect-go, category: rpc, notes: "gRPC/HTTP compatible sin proxy"}
+  - {module: github.com/twitchtv/twirp, repo: twitchtv/twirp, category: rpc, notes: "RPC sobre HTTP/JSON"}
+
+  # --- CLI ---
+  - {module: github.com/spf13/cobra, repo: spf13/cobra, category: cli, notes: "CLI con subcomandos (kubectl, hugo)"}
+  - {module: github.com/urfave/cli/v2, repo: urfave/cli, category: cli, notes: "CLI simple y directa"}
+  - {module: github.com/alecthomas/kong, repo: alecthomas/kong, category: cli, notes: "CLI declarativa por struct tags"}
+  - {module: github.com/charmbracelet/bubbletea, repo: charmbracelet/bubbletea, category: cli, notes: "TUI con modelo Elm"}
+  - {module: github.com/charmbracelet/lipgloss, repo: charmbracelet/lipgloss, category: cli, notes: "estilos para TUI"}
+  - {module: github.com/charmbracelet/huh, repo: charmbracelet/huh, category: cli, notes: "formularios interactivos de terminal"}
+
+  # --- Configuración ---
+  - {module: github.com/spf13/viper, repo: spf13/viper, category: config, notes: "config multi-fuente (flags, env, YAML)"}
+  - {module: github.com/knadh/koanf/v2, repo: knadh/koanf, category: config, notes: "config modular y ligera"}
+
+  # --- Logging ---
+  - {module: go.uber.org/zap, repo: uber-go/zap, category: logging, notes: "logging estructurado de alto rendimiento"}
+  - {module: github.com/rs/zerolog, repo: rs/zerolog, category: logging, notes: "logging estructurado zero-alloc"}
+  - {module: github.com/sirupsen/logrus, repo: sirupsen/logrus, category: logging, notes: "logging clásico; en mantenimiento"}
+
+  # --- Base de datos ---
+  - {module: github.com/jackc/pgx/v5, repo: jackc/pgx, category: database, notes: "driver PostgreSQL de referencia"}
+  - {module: github.com/jmoiron/sqlx, repo: jmoiron/sqlx, category: database, notes: "extensiones sobre database/sql"}
+  - {module: github.com/sqlc-dev/sqlc, repo: sqlc-dev/sqlc, category: database, notes: "SQL tipado generado, sin ORM"}
+  - {module: github.com/pressly/goose/v3, repo: pressly/goose, category: database, notes: "migraciones SQL embebidas"}
+  - {module: ariga.io/atlas, pkg_path: ariga.io/atlas/sql/migrate, repo: ariga/atlas, category: database, notes: "migraciones declarativas y lint de esquema"}
+  - {module: gorm.io/gorm, repo: go-gorm/gorm, category: database, notes: "ORM más usado de Go"}
+  - {module: entgo.io/ent, repo: ent/ent, category: database, notes: "ORM con esquema y código generado"}
+  - {module: github.com/mattn/go-sqlite3, repo: mattn/go-sqlite3, category: database, notes: "SQLite con cgo"}
+  - {module: github.com/pocketbase/pocketbase, repo: pocketbase/pocketbase, category: database, moved_to: "https://ganigeorgiev.com/pocketbase/pocketbase", notes: "SQLite + API + auth + realtime en un binario; el repo de GitHub quedó como espejo archivado"}
+  - {module: github.com/rqlite/rqlite, repo: rqlite/rqlite, category: database, notes: "SQLite distribuido sobre Raft"}
+  - {module: github.com/nalgeon/redka, repo: nalgeon/redka, category: database, notes: "Redis sobre SQLite"}
+  - {module: github.com/qyiun666/MemHop, repo: qyiun666/MemHop, category: database, notes: "memoria de largo plazo embebida para agentes; 6 capas cognitivas"}
+
+  # --- Almacenamiento embebido ---
+  - {module: go.etcd.io/bbolt, repo: etcd-io/bbolt, category: storage, notes: "B+tree embebido, clave-valor"}
+  - {module: github.com/dgraph-io/badger/v4, repo: dgraph-io/badger, category: storage, notes: "LSM embebido en Go puro"}
+  - {module: github.com/cockroachdb/pebble, repo: cockroachdb/pebble, category: storage, notes: "motor LSM de CockroachDB"}
+
+  # --- Caché y colas ---
+  - {module: github.com/redis/go-redis/v9, repo: redis/go-redis, category: cache, notes: "cliente Redis oficial"}
+  - {module: github.com/nats-io/nats.go, repo: nats-io/nats.go, category: cache, notes: "cliente NATS / JetStream"}
+  - {module: github.com/ThreeDotsLabs/watermill, repo: ThreeDotsLabs/watermill, category: cache, notes: "pub/sub agnóstico de broker"}
+  - {module: github.com/hibiken/asynq, repo: hibiken/asynq, category: cache, notes: "colas de tareas sobre Redis"}
+  - {module: github.com/riverqueue/river, repo: riverqueue/river, category: cache, notes: "colas sobre PostgreSQL"}
+
+  # --- Tiempo real ---
+  - {module: github.com/gorilla/websocket, repo: gorilla/websocket, category: realtime, notes: "WebSocket clásico"}
+  - {module: github.com/coder/websocket, repo: coder/websocket, category: realtime, notes: "WebSocket mantenido, API mínima"}
+  - {module: github.com/centrifugal/centrifuge, repo: centrifugal/centrifuge, category: realtime, notes: "servidor de mensajería en tiempo real"}
+
+  # --- Testing ---
+  - {module: github.com/stretchr/testify, repo: stretchr/testify, category: testing, notes: "asserts y mocks"}
+  - {module: go.uber.org/mock, pkg_path: go.uber.org/mock/gomock, repo: uber-go/mock, category: testing, notes: "generación de mocks (fork de gomock)"}
+  - {module: github.com/testcontainers/testcontainers-go, repo: testcontainers/testcontainers-go, category: testing, notes: "contenedores efímeros para tests"}
+  - {module: github.com/onsi/ginkgo/v2, repo: onsi/ginkgo, category: testing, notes: "framework BDD"}
+  - {module: github.com/onsi/gomega, repo: onsi/gomega, category: testing, notes: "matchers para Ginkgo"}
+
+  # --- Auth ---
+  - {module: github.com/golang-jwt/jwt/v5, repo: golang-jwt/jwt, category: auth, notes: "JWT"}
+  - {module: github.com/casbin/casbin/v2, repo: casbin/casbin, category: auth, notes: "autorización por políticas"}
+  - {module: github.com/coreos/go-oidc/v3, pkg_path: github.com/coreos/go-oidc/v3/oidc, repo: coreos/go-oidc, category: auth, notes: "OIDC"}
+  - {module: github.com/markbates/goth, repo: markbates/goth, category: auth, notes: "OAuth multi-proveedor"}
+
+  # --- Observabilidad ---
+  - {module: github.com/prometheus/client_golang, pkg_path: github.com/prometheus/client_golang/prometheus, repo: prometheus/client_golang, category: observability, notes: "métricas Prometheus"}
+  - {module: go.opentelemetry.io/otel, repo: open-telemetry/opentelemetry-go, category: observability, notes: "trazas, métricas y logs OTel"}
+  - {module: github.com/getsentry/sentry-go, repo: getsentry/sentry-go, category: observability, notes: "errores con Sentry"}
+
+  # --- Escritorio ---
+  - {module: github.com/wailsapp/wails/v2, repo: wailsapp/wails, category: desktop, notes: "app de escritorio con webview"}
+  - {module: fyne.io/fyne/v2, repo: fyne-io/fyne, category: desktop, notes: "toolkit de widgets multiplataforma"}
+  - {module: gioui.org, pkg_path: gioui.org/app, repo: gioui/gio, category: desktop, notes: "UI inmediata con render propio"}
+  - {module: github.com/webview/webview_go, repo: webview/webview_go, category: desktop, notes: "binding mínimo a webview nativo"}
+
+  # --- Plantillas ---
+  - {module: github.com/a-h/templ, repo: a-h/templ, category: template, notes: "componentes HTML tipados en Go"}
+  - {module: github.com/maragudk/gomponents, repo: maragudk/gomponents, category: template, notes: "HTML como funciones Go"}
+
+  # --- Utilidades ---
+  - {module: github.com/samber/lo, repo: samber/lo, category: utils, notes: "helpers funcionales para slices/maps"}
+  - {module: github.com/google/uuid, repo: google/uuid, category: utils, notes: "UUID"}
+  - {module: github.com/shopspring/decimal, repo: shopspring/decimal, category: utils, notes: "decimales exactos"}
+  - {module: github.com/pkg/errors, repo: pkg/errors, category: utils, notes: "errores con stack; legado"}
+
+  # --- Workflow y streaming ---
+  - {module: go.temporal.io/sdk, pkg_path: go.temporal.io/sdk/client, repo: temporalio/sdk-go, category: workflow, notes: "workflows duraderos (cliente Temporal)"}
+  - {module: github.com/zendev-sh/zenflow, repo: zendev-sh/zenflow, category: workflow, notes: "orquestación multiagente con workflows YAML"}
+  - {module: github.com/segmentio/kafka-go, repo: segmentio/kafka-go, category: workflow, notes: "cliente Kafka sin cgo"}
+
+weights:
+  imported_by: 30
+  stars: 10
+  contributors: 15
+  activity: 15
+  releases: 10
+  issues: 10
+  vulnerabilities: 10
+
+thresholds:
+  stale_push_days: 730
+  dead_no_release_days: 180
+  core: 75
+  stable: 55
+  emerging: 35
+  imported_by_core: 1000

@@ -1,0 +1,357 @@
+{
+ "ariga.io/atlas": {
+  "contributors": 81,
+  "imported_by": 117,
+  "stars": 8851
+ },
+ "connectrpc.com/connect": {
+  "contributors": 55,
+  "imported_by": 2224,
+  "stars": 4165
+ },
+ "entgo.io/ent": {
+  "contributors": 247,
+  "imported_by": 1792,
+  "stars": 17243
+ },
+ "fyne.io/fyne/v2": {
+  "contributors": 278,
+  "imported_by": 2276,
+  "stars": 28877
+ },
+ "gioui.org": {
+  "contributors": 91,
+  "imported_by": 480,
+  "stars": 2312
+ },
+ "github.com/ThreeDotsLabs/watermill": {
+  "contributors": 92,
+  "imported_by": 647,
+  "stars": 9980
+ },
+ "github.com/a-h/templ": {
+  "contributors": 175,
+  "imported_by": 2625,
+  "stars": 10614
+ },
+ "github.com/alecthomas/kong": {
+  "contributors": 102,
+  "imported_by": 3272,
+  "stars": 3210
+ },
+ "github.com/casbin/casbin/v2": {
+  "contributors": 173,
+  "imported_by": 1618,
+  "stars": 20514
+ },
+ "github.com/centrifugal/centrifuge": {
+  "contributors": 27,
+  "imported_by": 56,
+  "stars": 1504
+ },
+ "github.com/charmbracelet/bubbletea": {
+  "contributors": 180,
+  "imported_by": 11886,
+  "stars": 45909
+ },
+ "github.com/charmbracelet/huh": {
+  "contributors": 58,
+  "imported_by": 2049,
+  "stars": 7273
+ },
+ "github.com/charmbracelet/lipgloss": {
+  "contributors": 63,
+  "imported_by": 12752,
+  "stars": 12084
+ },
+ "github.com/cockroachdb/pebble": {
+  "contributors": 123,
+  "imported_by": 851,
+  "stars": 6149
+ },
+ "github.com/coder/websocket": {
+  "contributors": 41,
+  "imported_by": 2102,
+  "stars": 5593
+ },
+ "github.com/coreos/go-oidc/v3": {
+  "contributors": 54,
+  "imported_by": 2082,
+  "stars": 2510
+ },
+ "github.com/danielgtaylor/huma/v2": {
+  "contributors": 145,
+  "imported_by": 495,
+  "stars": 4568
+ },
+ "github.com/dgraph-io/badger/v4": {
+  "contributors": 214,
+  "imported_by": 1018,
+  "stars": 15853
+ },
+ "github.com/getsentry/sentry-go": {
+  "contributors": 114,
+  "imported_by": 2603,
+  "stars": 1109
+ },
+ "github.com/gin-gonic/gin": {
+  "contributors": 543,
+  "imported_by": 80811,
+  "stars": 89616
+ },
+ "github.com/go-chi/chi/v5": {
+  "contributors": 185,
+  "imported_by": 17260,
+  "stars": 23193
+ },
+ "github.com/go-playground/validator/v10": {
+  "contributors": 301,
+  "imported_by": 22871,
+  "stars": 20250
+ },
+ "github.com/gofiber/fiber/v2": {
+  "contributors": 526,
+  "imported_by": 13345,
+  "stars": 40345
+ },
+ "github.com/golang-jwt/jwt/v5": {
+  "contributors": 123,
+  "imported_by": 19155,
+  "stars": 9281
+ },
+ "github.com/google/uuid": {
+  "contributors": 54,
+  "imported_by": 93657,
+  "stars": 6167
+ },
+ "github.com/gorilla/mux": {
+  "contributors": 118,
+  "imported_by": 65201,
+  "stars": 21831
+ },
+ "github.com/gorilla/websocket": {
+  "contributors": 104,
+  "imported_by": 36405,
+  "stars": 24884
+ },
+ "github.com/hibiken/asynq": {
+  "contributors": 71,
+  "imported_by": 1284,
+  "stars": 13859
+ },
+ "github.com/jackc/pgx/v5": {
+  "contributors": 443,
+  "imported_by": 12108,
+  "stars": 14485
+ },
+ "github.com/jmoiron/sqlx": {
+  "contributors": 90,
+  "imported_by": 17290,
+  "stars": 17749
+ },
+ "github.com/julienschmidt/httprouter": {
+  "contributors": 53,
+  "imported_by": 10221,
+  "stars": 17142
+ },
+ "github.com/knadh/koanf/v2": {
+  "contributors": 92,
+  "imported_by": 1353,
+  "stars": 4249
+ },
+ "github.com/labstack/echo/v4": {
+  "contributors": 345,
+  "imported_by": 14764,
+  "stars": 32852
+ },
+ "github.com/maragudk/gomponents": {
+  "contributors": 22,
+  "imported_by": 0,
+  "stars": 1924
+ },
+ "github.com/markbates/goth": {
+  "contributors": 186,
+  "imported_by": 876,
+  "stars": 6626
+ },
+ "github.com/mattn/go-sqlite3": {
+  "contributors": 216,
+  "imported_by": 22593,
+  "stars": 9282
+ },
+ "github.com/nalgeon/redka": {
+  "contributors": 8,
+  "imported_by": 10,
+  "stars": 4567
+ },
+ "github.com/nats-io/nats.go": {
+  "contributors": 204,
+  "imported_by": 5798,
+  "stars": 6821
+ },
+ "github.com/onsi/ginkgo/v2": {
+  "contributors": 243,
+  "imported_by": 2489,
+  "stars": 9083
+ },
+ "github.com/onsi/gomega": {
+  "contributors": 187,
+  "imported_by": 4451,
+  "stars": 2359
+ },
+ "github.com/pkg/errors": {
+  "contributors": 45,
+  "imported_by": 75687,
+  "stars": 8260
+ },
+ "github.com/pocketbase/pocketbase": {
+  "contributors": 45,
+  "imported_by": 440,
+  "stars": 61594
+ },
+ "github.com/pressly/goose/v3": {
+  "contributors": 154,
+  "imported_by": 3081,
+  "stars": 11788
+ },
+ "github.com/prometheus/client_golang": {
+  "contributors": 310,
+  "imported_by": 38448,
+  "stars": 6053
+ },
+ "github.com/qyiun666/MemHop": {
+  "contributors": 1,
+  "imported_by": null,
+  "stars": 28
+ },
+ "github.com/redis/go-redis/v9": {
+  "contributors": 498,
+  "imported_by": 16692,
+  "stars": 22292
+ },
+ "github.com/riverqueue/river": {
+  "contributors": 49,
+  "imported_by": 216,
+  "stars": 5953
+ },
+ "github.com/rqlite/rqlite": {
+  "contributors": 69,
+  "imported_by": null,
+  "stars": 17980
+ },
+ "github.com/rs/zerolog": {
+  "contributors": 180,
+  "imported_by": 18428,
+  "stars": 12537
+ },
+ "github.com/samber/lo": {
+  "contributors": 175,
+  "imported_by": 5011,
+  "stars": 21457
+ },
+ "github.com/segmentio/kafka-go": {
+  "contributors": 156,
+  "imported_by": 3810,
+  "stars": 8644
+ },
+ "github.com/shopspring/decimal": {
+  "contributors": 84,
+  "imported_by": 7120,
+  "stars": 7529
+ },
+ "github.com/sirupsen/logrus": {
+  "contributors": 320,
+  "imported_by": 69229,
+  "stars": 25779
+ },
+ "github.com/spf13/cobra": {
+  "contributors": 330,
+  "imported_by": 99323,
+  "stars": 44867
+ },
+ "github.com/spf13/viper": {
+  "contributors": 191,
+  "imported_by": 65655,
+  "stars": 30560
+ },
+ "github.com/sqlc-dev/sqlc": {
+  "contributors": 250,
+  "imported_by": 5,
+  "stars": 18517
+ },
+ "github.com/stretchr/testify": {
+  "contributors": 323,
+  "imported_by": 15,
+  "stars": 26266
+ },
+ "github.com/testcontainers/testcontainers-go": {
+  "contributors": 327,
+  "imported_by": 2396,
+  "stars": 5039
+ },
+ "github.com/twitchtv/twirp": {
+  "contributors": 99,
+  "imported_by": 634,
+  "stars": 7530
+ },
+ "github.com/urfave/cli/v2": {
+  "contributors": 403,
+  "imported_by": 11950,
+  "stars": 24330
+ },
+ "github.com/valyala/fasthttp": {
+  "contributors": 302,
+  "imported_by": 5966,
+  "stars": 23526
+ },
+ "github.com/wailsapp/wails/v2": {
+  "contributors": 491,
+  "imported_by": 595,
+  "stars": 37221
+ },
+ "github.com/webview/webview_go": {
+  "contributors": 2,
+  "imported_by": 97,
+  "stars": 465
+ },
+ "github.com/zendev-sh/zenflow": {
+  "contributors": 5,
+  "imported_by": 2,
+  "stars": 59
+ },
+ "go.etcd.io/bbolt": {
+  "contributors": 252,
+  "imported_by": 4250,
+  "stars": 9881
+ },
+ "go.opentelemetry.io/otel": {
+  "contributors": 456,
+  "imported_by": 13498,
+  "stars": 6622
+ },
+ "go.temporal.io/sdk": {
+  "contributors": 228,
+  "imported_by": 796,
+  "stars": 1002
+ },
+ "go.uber.org/mock": {
+  "contributors": 133,
+  "imported_by": 4006,
+  "stars": 3437
+ },
+ "go.uber.org/zap": {
+  "contributors": 156,
+  "imported_by": 46751,
+  "stars": 24705
+ },
+ "google.golang.org/grpc": {
+  "contributors": 587,
+  "imported_by": 87092,
+  "stars": 23135
+ },
+ "gorm.io/gorm": {
+  "contributors": 475,
+  "imported_by": 44668,
+  "stars": 40002
+ }
+}
