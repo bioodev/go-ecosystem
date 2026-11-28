@@ -1,0 +1,796 @@
+section,repo,module,module_source,stars,pushed_at,license,description
+Actor Model,asynkron/protoactor-go,github.com/asynkron/protoactor-go,go.mod,5523,2026-04-08,Apache-2.0,"Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin"
+Actor Model,ergo-services/ergo,ergo.services/ergo,go.mod,4705,2026-11-28,MIT,An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies. 
+Actor Model,anthdm/hollywood,github.com/anthdm/hollywood,go.mod,2350,2026-06-06,MIT,Blazingly fast and light-weight Actor engine written in Golang
+Actor Model,Tochemey/goakt,github.com/tochemey/goakt/v4,go.mod,395,2026-11-25,MIT,[Go]Distributed Actor/Grain framework for Golang with goodies
+Artificial Intelligence,jmorganca/ollama,github.com/ollama/ollama,go.mod,188387,2026-11-28,MIT,"Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+Artificial Intelligence,mudler/LocalAI,github.com/mudler/LocalAI,go.mod,50600,2026-11-28,MIT,"LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required."
+Artificial Intelligence,tmc/langchaingo,github.com/tmc/langchaingo,go.mod,9794,2026-11-23,MIT,"LangChain for Go, the easiest way to write LLM-based programs in Go"
+Artificial Intelligence,mark3labs/mcp-go,github.com/mark3labs/mcp-go,go.mod,9256,2026-11-27,MIT,"A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools."
+Artificial Intelligence,firebase/genkit,github.com/firebase/genkit,guess,6633,2026-11-28,Apache-2.0,"Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google"
+Artificial Intelligence,trpc-group/trpc-agent-go,trpc.group/trpc-go/trpc-agent-go,go.mod,1949,2026-11-28,Apache-2.0,"A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability."
+Artificial Intelligence,ENTERPILOT/GoModel,github.com/enterpilot/gomodel,go.mod,1335,2026-11-27,MIT,"AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama,"
+Artificial Intelligence,philippgille/chromem-go,github.com/philippgille/chromem-go,go.mod,1076,2026-09-06,MPL-2.0,Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.
+Artificial Intelligence,edouard-claude/snip,github.com/edouard-claude/snip,go.mod,487,2026-11-05,MIT,"CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go. "
+Artificial Intelligence,smallnest/langgraphgo,github.com/smallnest/langgraphgo,go.mod,312,2026-07-16,MIT,功能那么强大，代码如此简单
+Artificial Intelligence,ferro-labs/ai-gateway,github.com/ferro-labs/ai-gateway,go.mod,301,2026-11-20,Apache-2.0,"Unified AI Gateway for 30+ LLMs (OpenAI, Anthropic, Bedrock, Azure etc) with Caching, Guardrails, A/B test & cost controls. Go-native Fastest & Scalable AI Gate"
+Audio and Music,hajimehoshi/oto,github.com/ebitengine/oto/v3,go.mod,1986,2026-11-14,Apache-2.0,♪ A low-level library to play sound on multiple platforms ♪
+Audio and Music,gordonklaus/portaudio,github.com/gordonklaus/portaudio,go.mod,845,2026-11-21,MIT,Go bindings for the PortAudio audio I/O library
+Audio and Music,go-music-theory/music-theory,github.com/go-music-theory/music-theory,go.mod,465,2026-01-21,GPL-3.0,"Go models of Note, Scale, Chord and Key"
+Audio and Music,gen2brain/malgo,github.com/gen2brain/malgo,go.mod,440,2026-11-14,Unlicense,Mini audio library
+Audio and Music,mewkiz/flac,github.com/mewkiz/flac,go.mod,367,2026-08-19,Unlicense,Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
+Authentication and Authorization,hsluoyz/casbin,github.com/casbin/casbin/v3,go.mod,20514,2026-11-25,Apache-2.0,"Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC."
+Authentication and Authorization,authzed/spicedb,github.com/authzed/spicedb,go.mod,7245,2026-11-27,Apache-2.0,"Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data"
+Authentication and Authorization,openfga/openfga,github.com/openfga/openfga,go.mod,6206,2026-11-25,Apache-2.0,A high-performance and flexible authorization/permission engine built for developers and inspired by Google Zanzibar.
+Authentication and Authorization,golang/oauth2,golang.org/x/oauth2,go.mod,5908,2026-11-09,BSD-3-Clause,Go OAuth2
+Authentication and Authorization,ory/keto,github.com/ory/keto,go.mod,5424,2026-09-04,Apache-2.0,"The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven ""Zanzibar"" approach. Supports"
+Authentication and Authorization,volatiletech/authboss,github.com/aarondl/authboss/v3,go.mod,4201,2026-07-10,MIT,The boss of http auth.
+Authentication and Authorization,alexedwards/scs,github.com/alexedwards/scs/v2,go.mod,2645,2026-11-19,MIT,HTTP Session Management for Go
+Authentication and Authorization,lestrrat-go/jwx,github.com/lestrrat-go/jwx/v4,go.mod,2447,2026-11-27,MIT,Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
+Authentication and Authorization,dghubble/gologin,github.com/dghubble/gologin/v2,go.mod,1955,2026-11-25,MIT,"Go login handlers for authentication providers (OAuth1, OAuth2)"
+Authentication and Authorization,openshift/osin,github.com/openshift/osin,go.mod,1935,2026-08-17,BSD-3-Clause,Golang OAuth2 server library
+Authentication and Authorization,zitadel/oidc,github.com/zitadel/oidc/v3,go.mod,1929,2026-11-26,Apache-2.0,Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
+Authentication and Authorization,mikespook/gorbac,github.com/mikespook/gorbac/v4,go.mod,1675,2026-07-21,MIT,goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.
+Authentication and Authorization,go-jose/go-jose,github.com/go-jose/go-jose/v5,go.mod,552,2026-11-18,Apache-2.0,"An implementation of JOSE standards (JWE, JWS, JWT) in Go"
+Benchmarks,smallnest/go-web-framework-benchmark,github.com/smallnest/go-web-framework-benchmark,go.mod,2130,2026-07-14,Apache-2.0,:zap: Go web framework benchmark
+Blockchain,ethereum/go-ethereum,github.com/ethereum/go-ethereum,go.mod,51487,2026-11-27,LGPL-3.0,Go implementation of the Ethereum protocol
+Blockchain,ipfs/kubo,github.com/ipfs/kubo,go.mod,17195,2026-11-25,NOASSERTION,"IPFS implementation in Go: a daemon that stores and serves content-addressed data, with a CLI, HTTP Gateway, and RPC API"
+Blockchain,lightningnetwork/lnd,github.com/lightningnetwork/lnd,go.mod,8218,2026-11-28,MIT,Lightning Network Daemon ⚡️
+Blockchain,cosmos/cosmos-sdk,github.com/cosmos/cosmos-sdk,go.mod,7095,2026-11-24,Apache-2.0,"Framework for building performant, customizable blockchains with native interoperability"
+Blockchain,tendermint/tendermint,github.com/tendermint/tendermint,go.mod,5868,2026-11-15,Apache-2.0,⟁ Tendermint Core (BFT Consensus) in Go
+Blockchain,gagliardetto/solana-go,github.com/gagliardetto/solana-go,go.mod,1587,2026-11-25,Apache-2.0,Go SDK library and RPC client for the Solana Blockchain
+Blockchain,gnolang/gno,github.com/gnolang/gno,go.mod,1092,2026-11-27,NOASSERTION,"Gno: An interpreted, stack-based Go virtual machine to build succinct and composable apps + gno.land: a blockchain for timeless code and fair open-source."
+Blockchain,cometbft/cometbft,github.com/cometbft/cometbft,go.mod,940,2026-11-25,Apache-2.0,"CometBFT: A distributed, Byzantine fault-tolerant, deterministic state machine replication engine. A fork and successor to Tendermint Core."
+Blockchain,ChainSafe/gossamer,github.com/ChainSafe/gossamer,go.mod,454,2026-11-26,LGPL-3.0,🕸️ Go Implementation of the Polkadot Host
+Bot Building,tucnak/telebot,gopkg.in/telebot.v4,go.mod,4652,2026-11-18,NOASSERTION,Telebot is a Telegram bot framework in Go.
+Bot Building,wabarc/wayback,github.com/wabarc/wayback,go.mod,2263,2026-11-26,GPL-3.0,"An archiving tool with an IM-style interface that prioritizes privacy and accessibility, integrated with various archival services including Internet Archive, a"
+Bot Building,go-telegram/bot,github.com/go-telegram/bot,go.mod,1894,2026-11-26,MIT,Telegram Bot API Go framework
+Bot Building,mymmrac/telego,github.com/mymmrac/telego,go.mod,1081,2026-11-26,MIT,Telegram Bot API library for Go
+Bot Building,diamondburned/arikawa,github.com/diamondburned/arikawa/v3,go.mod,609,2026-11-16,ISC,A Golang library and framework for the Discord API.
+Bot Building,NicoNex/echotron,github.com/NicoNex/echotron/v3,go.mod,447,2026-11-10,LGPL-3.0,An elegant and concurrent library for the Telegram bot API in Go.
+Bot Building,gempir/go-twitch-irc,github.com/gempir/go-twitch-irc/v4,go.mod,405,2026-03-11,MIT,go irc client for twitch.tv
+Build Automation,cosmtrek/air,github.com/air-verse/air,go.mod,24157,2026-08-27,GPL-3.0,☁️ Live reload for Go apps
+Build Automation,go-task/task,github.com/go-task/task/v3,go.mod,16402,2026-11-28,MIT,"A fast, cross-platform build tool inspired by Make, designed for modern workflows."
+Build Automation,magefile/mage,github.com/magefile/mage,go.mod,4710,2026-10-01,Apache-2.0,a Make/rake-like dev tool using Go
+Build Automation,joerdav/xc,github.com/joerdav/xc,go.mod,1417,2026-09-18,MIT,Markdown defined task runner.
+Build Automation,goyek/goyek,github.com/goyek/goyek/v3,go.mod,701,2026-11-28,NOASSERTION,Task automation Go library
+Build Automation,taskctl/taskctl,github.com/taskctl/taskctl,go.mod,436,2026-07-20,GPL-3.0,"Concurrent task runner, developer's routine tasks automation toolkit. Simple modern alternative to GNU Make 🧰"
+Code Analysis,golangci/golangci-lint,github.com/golangci/golangci-lint/v2,go.mod,19555,2026-11-24,GPL-3.0,Fast linters runner for Go
+Code Analysis,mgechev/revive,github.com/mgechev/revive,go.mod,5572,2026-11-13,MIT,"🔥 Fast, strict, configurable, extensible, and beautiful linter for Go"
+Code Analysis,kisielk/errcheck,github.com/kisielk/errcheck,go.mod,2535,2026-11-17,MIT,errcheck checks that you checked errors.
+Code Analysis,go-critic/go-critic,github.com/go-critic/go-critic,go.mod,2083,2026-11-22,MIT,The most opinionated Go source code linter for code audit.
+Code Analysis,jfeliu007/goplantuml,github.com/jfeliu007/goplantuml,go.mod,2082,2026-11-08,MIT,PlantUML Class Diagram Generator for golang projects
+Code Analysis,daveshanley/vacuum,github.com/daveshanley/vacuum,go.mod,1152,2026-11-25,MIT,"vacuum is the worlds fastest and most versatile OpenAPI, Arazzo, AsyncAPI & JSON Schema linter, docs generator and toolkit. It tears through API specs at light "
+Code Analysis,preslavmihaylov/todocheck,github.com/preslavmihaylov/todocheck,go.mod,440,2026-11-04,MIT,A static code analyser for annotated TODO comments
+Code Analysis,mdempsky/unconvert,github.com/mdempsky/unconvert,go.mod,389,2026-10-20,BSD-3-Clause,Remove unnecessary type conversions from Go source
+Code Analysis,tomarrell/wrapcheck,github.com/tomarrell/wrapcheck/v2,go.mod,374,2026-10-15,MIT,A Go linter to check that errors from external packages are wrapped
+Code Analysis,mibk/dupl,github.com/mibk/dupl,go.mod,371,2026-03-05,MIT,a tool for code clone detection
+Command Line,charmbracelet/vhs,github.com/charmbracelet/vhs,go.mod,21437,2026-11-06,MIT,Your CLI home video recorder 📼
+Command Line,antonmedv/fx,github.com/antonmedv/fx,go.mod,20722,2026-11-20,MIT,Terminal JSON viewer & processor
+Command Line,yaronn/blessed-contrib,github.com/yaronn/blessed-contrib,guess,15777,2026-11-06,MIT,Build terminal dashboards using ascii/ansi art and javascript
+Command Line,jonathanslenders/python-prompt-toolkit,github.com/jonathanslenders/python-prompt-toolkit,guess,10631,2026-10-20,BSD-3-Clause,Library for building powerful interactive command line applications in Python
+Command Line,charmbracelet/bubbles,charm.land/bubbles/v2,go.mod,9079,2026-11-22,MIT,TUI components for Bubble Tea 🫧
+Command Line,elves/elvish,src.elv.sh,go.mod,6401,2026-03-31,BSD-2-Clause,Powerful scripting language & versatile interactive shell
+Command Line,pterm/pterm,github.com/pterm/pterm,go.mod,5571,2026-10-12,MIT,"✨ PTerm is a modern Go module to easily beautify console output. Featuring charts, progressbars, tables, trees, text input, select menus and much more 🚀 It's co"
+Command Line,nsf/termbox-go,github.com/nsf/termbox-go,go.mod,4786,2026-08-23,MIT,Pure Go termbox implementation
+Command Line,schollz/progressbar,github.com/schollz/progressbar/v3,go.mod,4704,2026-09-19,MIT,A really basic thread-safe progress bar for Golang applications
+Command Line,charmbracelet/glamour,charm.land/glamour/v2,go.mod,3769,2026-11-26,MIT,Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️
+Command Line,alecthomas/kingpin,github.com/alecthomas/kingpin/v2,go.mod,3565,2026-10-20,MIT,CONTRIBUTIONS ONLY: A Go (golang) command line and flag parser
+Command Line,guptarohit/asciigraph,github.com/guptarohit/asciigraph,go.mod,3102,2026-10-17,BSD-3-Clause,Go package to make lightweight ASCII line graph ╭┈╯ in command line apps with no other dependencies.
+Command Line,dnote/dnote,github.com/dnote/dnote,go.mod,3099,2026-11-14,Apache-2.0,A simple command line notebook
+Command Line,mum4k/termdash,github.com/mum4k/termdash,go.mod,3049,2026-09-14,Apache-2.0,Terminal based dashboard.
+Command Line,spf13/pflag,github.com/spf13/pflag,go.mod,2789,2026-11-20,BSD-3-Clause,"Drop-in replacement for Go's flag package, implementing POSIX/GNU-style --flags."
+Command Line,jessevdk/go-flags,github.com/jessevdk/go-flags,go.mod,2693,2026-10-10,BSD-3-Clause,go command line option parser
+Command Line,briandowns/spinner,github.com/briandowns/spinner,go.mod,2533,2026-11-16,Apache-2.0,Go (golang) package with 90 configurable terminal spinner/progress indicators.
+Command Line,vbauerster/mpb,github.com/vbauerster/mpb/v8,go.mod,2512,2026-11-27,Unlicense,multi progress bar for Go cli applications
+Command Line,alexflint/go-arg,github.com/alexflint/go-arg,go.mod,2296,2026-11-14,BSD-2-Clause,Struct-based argument parsing in Go
+Command Line,rsteube/carapace-bin,github.com/carapace-sh/carapace-bin,go.mod,2028,2026-11-27,MIT,A multi-shell completion binary.
+Command Line,gookit/color,github.com/gookit/color,go.mod,1606,2026-11-25,MIT,"🎨 Terminal color rendering library, support 8/16 colors, 256 colors, RGB color rendering output, support Print/Sprintf methods, compatible with Windows. GO CLI "
+Command Line,nanovms/ops,github.com/nanovms/ops,go.mod,1533,2026-11-18,MIT,ops - build and run nanos unikernels
+Command Line,rsteube/carapace,github.com/carapace-sh/carapace,go.mod,1500,2026-11-27,Apache-2.0,A multi-shell completion library.
+Command Line,logrusorgru/aurora,github.com/logrusorgru/aurora/v4,go.mod,1494,2026-10-24,Unlicense,Golang ultimate ANSI-colors that supports Printf/Sprintf methods
+Command Line,peterh/liner,github.com/peterh/liner,go.mod,1099,2026-10-08,MIT,"Pure Go line editor with history, inspired by linenoise"
+Command Line,integrii/flaggy,github.com/integrii/flaggy,go.mod,955,2026-07-29,Unlicense,"Idiomatic Go input parsing with subcommands, positional values, and flags at any position. No required project or package layout and no external dependencies."
+Command Line,mattn/go-isatty,github.com/mattn/go-isatty,go.mod,925,2026-07-23,MIT,
+Command Line,mattn/go-colorable,github.com/mattn/go-colorable,go.mod,819,2026-11-17,MIT,
+Command Line,mkideal/cli,github.com/mkideal/cli,go.mod,722,2026-09-06,MIT,CLI - A package for building command line app with go
+Command Line,box-cli-maker/box-cli-maker,github.com/box-cli-maker/box-cli-maker/v3,go.mod,668,2026-09-18,MIT,Render highly customizable boxes in the terminal
+Command Line,Evertras/bubble-table,github.com/evertras/bubble-table,go.mod,578,2026-11-26,MIT,"A customizable, interactive table component for the Bubble Tea framework"
+Command Line,alexeyco/simpletable,github.com/alexeyco/simpletable,go.mod,553,2026-11-18,MIT,Simple tables in terminal with Go
+Command Line,grindlemire/go-tui,github.com/grindlemire/go-tui,go.mod,453,2026-11-01,MIT,A declarative terminal UI framework for Go.
+Configuration,joho/godotenv,github.com/joho/godotenv,go.mod,10694,2026-08-04,MIT,A Go port of Ruby's dotenv library (Loads environment variables from .env files)
+Configuration,bytedance/sonic,github.com/bytedance/sonic,go.mod,9661,2026-10-27,Apache-2.0,A blazingly fast JSON serializing & deserializing library
+Configuration,caarlos0/env,github.com/caarlos0/env/v11,go.mod,6363,2026-11-05,MIT,"A simple, zero-dependencies library to parse environment variables into structs"
+Configuration,go-ini/ini,unknwon.dev/ini/v2,go.mod,3538,2026-11-19,Apache-2.0,Package ini provides INI file read and write functionality in Go
+Configuration,adrg/xdg,github.com/adrg/xdg,go.mod,1031,2026-11-24,MIT,Go implementation of the XDG Base Directory Specification and XDG user directories
+Configuration,gookit/config,github.com/gookit/config/v2,go.mod,584,2026-11-17,MIT,"📝 Go configuration manage(load,get,set,export). support JSON, YAML, TOML, Properties, INI, HCL, ENV and Flags. Multi file load, data override merge, parse ENV v"
+Configuration,heetch/confita,github.com/heetch/confita,go.mod,505,2026-03-18,MIT,Load configuration in cascade from multiple backends into a struct
+Configuration,nil-go/konf,github.com/nil-go/konf,go.mod,397,2026-11-23,MIT,"The simplest config loader for Go that reads/watches from file, env, flag and clouds (AWS, Azure, GCP). "
+Configuration,hjson/hjson-go,github.com/hjson/hjson-go/v4,go.mod,359,2026-11-28,MIT,Hjson for Go
+Configuration,JeremyLoy/config,github.com/JeremyLoy/config,go.mod,336,2026-10-12,MIT,12 factor configuration as a typesafe struct in as little as two function calls
+Continuous Integration,drone/drone,github.com/harness/gitness,go.mod,38983,2026-11-27,Apache-2.0,"Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries."
+Continuous Integration,woodpecker-ci/woodpecker,go.woodpecker-ci.org/woodpecker/v3,go.mod,8298,2026-11-28,Apache-2.0,"Woodpecker is a simple, yet powerful CI/CD engine with great extensibility."
+Continuous Integration,ovh/cds,github.com/ovh/cds,go.mod,4847,2026-11-27,BSD-3-Clause,Enterprise-Grade Continuous Delivery & DevOps Automation Open Source Platform
+Continuous Integration,raviqqe/muffet,github.com/raviqqe/muffet/v2,go.mod,2619,2026-11-27,MIT,Fast website link checker in Go
+Continuous Integration,bleenco/abstruse,github.com/bleenco/abstruse,go.mod,962,2026-09-04,MIT,Abstruse is a free and open-source CI/CD platform that tests your models and code.
+Continuous Integration,mattn/goveralls,github.com/mattn/goveralls,go.mod,796,2026-03-29,MIT,
+Data Integration Frameworks,jf-tech/omniparser,github.com/jf-tech/omniparser,go.mod,1084,2026-11-27,MIT,"omniparser: a native Golang ETL streaming parser and transform library for CSV, JSON, XML, EDI, text, etc."
+Data Structures and Algorithms,blevesearch/bleve,github.com/blevesearch/bleve/v2,go.mod,11262,2026-11-25,Apache-2.0,A modern text/numeric/geo-spatial/vector indexing library for go
+Data Structures and Algorithms,hatchet-dev/hatchet,github.com/hatchet-dev/hatchet,go.mod,8365,2026-11-27,MIT,"🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+Data Structures and Algorithms,Workiva/go-datastructures,github.com/Workiva/go-datastructures,go.mod,7973,2026-10-01,Apache-2.0,"A collection of useful, performant, and threadsafe Go datastructures."
+Data Structures and Algorithms,deckarep/golang-set,github.com/deckarep/golang-set/v3,go.mod,4782,2026-10-02,NOASSERTION,"A simple, battle-tested and generic set type for the Go language. Trusted by GoogleCloudPlatform, Docker, 1Password, Ethereum and Hashicorp."
+Data Structures and Algorithms,RoaringBitmap/roaring,github.com/RoaringBitmap/roaring/v2,go.mod,2955,2026-11-12,Apache-2.0,"Roaring bitmaps in Go (golang), used by InfluxDB, Bleve, DataDog"
+Data Structures and Algorithms,bits-and-blooms/bloom,github.com/bits-and-blooms/bloom/v3,go.mod,2837,2026-11-19,BSD-2-Clause,"Go package implementing Bloom filters, used by many important systems"
+Data Structures and Algorithms,puzpuzpuz/xsync,github.com/puzpuzpuz/xsync/v4,go.mod,1739,2026-09-27,Apache-2.0,Concurrent data structures for Go
+Data Structures and Algorithms,bits-and-blooms/bitset,github.com/bits-and-blooms/bitset,go.mod,1514,2026-11-19,BSD-3-Clause,Go package implementing bitsets
+Data Structures and Algorithms,axiomhq/hyperloglog,github.com/axiomhq/hyperloglog,go.mod,1059,2026-10-24,MIT,"HyperLogLog with lots of sugar (Sparse, LogLog-Beta bias correction and TailCut space reduction) brought to you by Axiom"
+Data Structures and Algorithms,derekparker/trie,github.com/derekparker/trie/v3,go.mod,796,2026-10-16,MIT,Data structure and relevant algorithms for extremely fast prefix/fuzzy string searching.
+Data Structures and Algorithms,gammazero/deque,github.com/gammazero/deque,go.mod,791,2026-11-14,MIT,Fast ring-buffer deque (double-ended queue)
+Data Structures and Algorithms,hbollon/go-edlib,github.com/hbollon/go-edlib,go.mod,605,2026-11-22,MIT,"📚 String comparison and edit distance algorithms library, featuring : Levenshtein, LCS, Hamming, Damerau levenshtein (OSA and Adjacent transpositions algorithms"
+Data Structures and Algorithms,agnivade/levenshtein,github.com/agnivade/levenshtein,go.mod,483,2026-10-17,MIT,Go implementation to calculate Levenshtein Distance.
+Data Structures and Algorithms,kelindar/bitmap,github.com/kelindar/bitmap,go.mod,386,2026-09-23,MIT,Simple dense bitmap index in Go with binary operators
+Data Structures and Algorithms,adrianbrad/queue,github.com/adrianbrad/queue,go.mod,370,2026-11-07,MIT,"Thread-safe generic queue library for Go: blocking, priority, circular (ring buffer), linked FIFO and delay queues"
+Database,prometheus/prometheus,github.com/prometheus/prometheus,go.mod,67929,2026-11-28,Apache-2.0,The Prometheus monitoring system and time series database.
+Database,milvus-io/milvus,github.com/milvus-io/milvus,go.mod,46754,2026-11-28,Apache-2.0,"Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search"
+Database,pingcap/tidb,github.com/pingcap/tidb,go.mod,40784,2026-11-28,Apache-2.0,"TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data sil"
+Database,google/leveldb,github.com/google/leveldb,guess,39581,2026-11-12,BSD-3-Clause,LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.
+Database,cockroachdb/cockroach,github.com/cockroachdb/cockroach,go.mod,32641,2026-11-18,NOASSERTION,"CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement."
+Database,influxdb/influxdb,github.com/influxdata/influxdb/v2,go.mod,31833,2026-11-25,Apache-2.0,"Scalable datastore for metrics, events, and real-time analytics"
+Database,dolthub/dolt,github.com/dolthub/dolt,guess,25010,2026-11-25,Apache-2.0,Dolt – Git for Data
+Database,dgraph-io/dgraph,github.com/dgraph-io/dgraph/v25,go.mod,21845,2026-11-20,Apache-2.0,high-performance graph database for real-time use cases
+Database,youtube/vitess,vitess.io/vitess,go.mod,21436,2026-11-28,Apache-2.0,Vitess is a database clustering system for horizontal scaling of MySQL.
+Database,golang-migrate/migrate,github.com/golang-migrate/migrate/v4,go.mod,19101,2026-11-16,NOASSERTION,Database migrations. CLI and Golang library.
+Database,kyleconroy/sqlc,github.com/sqlc-dev/sqlc,go.mod,18517,2026-11-26,MIT,Generate type-safe code from SQL
+Database,VictoriaMetrics/VictoriaMetrics,github.com/VictoriaMetrics/VictoriaMetrics,go.mod,18234,2026-11-27,Apache-2.0,"VictoriaMetrics: fast, cost-effective monitoring solution and time series database"
+Database,bytebase/bytebase,github.com/bytebase/bytebase,go.mod,14752,2026-11-28,NOASSERTION,Database governance built for humans and agents — controlling changes and access across every major database.
+Database,DiceDB/dice,github.com/DiceDB/dice,guess,10775,2026-04-23,NOASSERTION,"Open-source, low-latency key/value engine built on Valkey with query subscriptions and hierarchical storage tiers."
+Database,sosedoff/pgweb,github.com/sosedoff/pgweb,go.mod,9565,2026-07-26,MIT,Cross-platform client for PostgreSQL databases
+Database,codenotary/immudb,github.com/codenotary/immudb,go.mod,9053,2026-11-28,NOASSERTION,"immudb - immutable database based on zero trust, SQL/Key-Value/Document model, tamperproof, data change history"
+Database,allegro/bigcache,github.com/allegro/bigcache/v3,go.mod,8171,2026-11-27,Apache-2.0,Efficient cache for gigabytes of data written in Go.
+Database,amacneil/dbmate,github.com/amacneil/dbmate/v2,go.mod,7575,2026-11-27,MIT,"🚀 A lightweight, framework-agnostic database migration tool."
+Database,dgraph-io/ristretto,github.com/dgraph-io/ristretto/v2,go.mod,7015,2026-09-21,Apache-2.0,A high performance memory-bound Go cache
+Database,siddontang/go-mysql,github.com/go-mysql-org/go-mysql,go.mod,4979,2026-11-28,MIT,a powerful mysql toolset with Go
+Database,roseduan/rosedb,github.com/rosedblabs/rosedb/v2,go.mod,4887,2026-11-06,Apache-2.0,"Lightweight, fast and reliable key/value storage engine based on Bitcask."
+Database,tidwall/buntdb,github.com/tidwall/buntdb,go.mod,4872,2026-11-07,MIT,"BuntDB is an embeddable, in-memory key/value database for Go with custom indexing and geospatial support"
+Database,prest/prest,github.com/prest/prest/v2,go.mod,4642,2026-11-27,MIT,"Instant REST and MCP APIs for PostgreSQL and MySQL, on existing or new databases. CRUD, custom SQL routes, auth and ACL without writing a backend. Low-code, ⚡ r"
+Database,knq/xo,github.com/xo/dbtpl,go.mod,3899,2026-09-08,MIT,"Command line tool to generate idiomatic Go code for SQL databases supporting PostgreSQL, MySQL, SQLite, Oracle, and Microsoft SQL Server"
+Database,go-jet/jet,github.com/go-jet/jet/v2,go.mod,3838,2026-11-07,Apache-2.0,Type safe SQL builder with code generation and automatic query result data mapping
+Database,xujiajun/nutsdb,github.com/nutsdb/nutsdb,go.mod,3587,2026-11-28,Apache-2.0,"A simple, fast, embeddable, persistent key/value store written in pure Go. It supports fully serializable transactions and many data structures such as  list, s"
+Database,rubenv/sql-migrate,github.com/rubenv/sql-migrate,go.mod,3414,2026-07-14,MIT,SQL schema migration tool for Go.
+Database,lindb/lindb,github.com/lindb/lindb,go.mod,3063,2026-07-27,Apache-2.0,"LinDB is a scalable, high performance, high availability distributed time series database."
+Database,eko/gocache,github.com/eko/gocache,guess,2892,2026-11-17,MIT,☔️ A complete Go cache library that brings you multiple ways of managing your caches
+Database,maypok86/otter,github.com/maypok86/otter/v2,go.mod,2714,2026-11-25,Apache-2.0,A high performance caching library for Go
+Database,doug-martin/goqu,github.com/doug-martin/goqu/v9,go.mod,2676,2026-11-19,MIT,SQL builder and query library for golang
+Database,VictoriaMetrics/fastcache,github.com/VictoriaMetrics/fastcache,go.mod,2373,2026-06-15,MIT,Fast thread-safe inmemory cache for big number of entries in Go. Minimizes GC overhead
+Database,flower-corp/lotusdb,github.com/lotusdblabs/lotusdb/v2,go.mod,2256,2026-08-27,Apache-2.0,"Most advanced key-value database written in Go, extremely fast, compatible with LSM tree and B+ tree."
+Database,CovenantSQL/CovenantSQL,github.com/CovenantSQL/CovenantSQL,go.mod,1530,2026-11-28,Apache-2.0,"A decentralized, trusted, high performance, SQL database with blockchain features"
+Database,paranoidguy/databunker,github.com/paranoidguy/databunker,guess,1499,2026-11-25,MIT,Secure Vault for Customer PII/PHI/PCI/KYC Records
+Database,Vertamedia/chproxy,github.com/contentsquare/chproxy,go.mod,1488,2026-04-15,MIT,Open-Source ClickHouse http proxy and load balancer
+Database,cybertec-postgresql/pg_timetable,github.com/cybertec-postgresql/pg_timetable,go.mod,1408,2026-11-27,NOASSERTION,pg_timetable: Advanced scheduling for PostgreSQL
+Database,skeema/skeema,github.com/skeema/skeema,go.mod,1382,2026-11-27,Apache-2.0,Declarative pure-SQL schema management for MySQL and MariaDB
+Database,akrylysov/pogreb,github.com/akrylysov/pogreb,go.mod,1355,2026-04-06,Apache-2.0,Embedded key-value store for read-heavy workloads written in Go
+Database,jellydator/ttlcache,github.com/jellydator/ttlcache/v3,go.mod,1319,2026-11-09,MIT,An in-memory cache with item expiration and generics
+Database,viccon/sturdyc,github.com/viccon/sturdyc,go.mod,1286,2026-11-19,MIT,A caching library with advanced concurrency features designed to make I/O heavy applications robust and highly performant
+Database,go-gormigrate/gormigrate,github.com/go-gormigrate/gormigrate/v2,go.mod,1179,2026-09-15,MIT,Minimalistic database migration helper for Gorm ORM
+Database,linkedin/goavro,github.com/linkedin/goavro/v2,go.mod,1074,2026-01-21,Apache-2.0,Goavro is a library that encodes and decodes Avro data.
+Database,krotik/eliasdb,github.com/krotik/eliasdb,go.mod,1035,2026-08-25,MPL-2.0,EliasDB a graph-based database.
+Database,couchbase/moss,github.com/couchbase/moss,go.mod,1013,2026-07-23,NOASSERTION,"moss - a simple, fast, ordered, persistable, key-val storage library for golang"
+Database,liweiyi88/onedump,github.com/liweiyi88/onedump,go.mod,1003,2026-10-30,MIT,Effortless database administration tool
+Database,orneryd/NornicDB,github.com/orneryd/nornicdb,go.mod,936,2026-11-28,MIT,"Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Using Neo4j Bolt/Cypher and qdrant'"
+Database,glebarez/go-sqlite,github.com/glebarez/go-sqlite,go.mod,888,2026-08-06,BSD-3-Clause,pure-Go SQLite driver for Go (SQLite embedded)
+Database,go-ozzo/ozzo-dbx,github.com/go-ozzo/ozzo-dbx,go.mod,674,2026-10-27,MIT,A Go (golang) package that enhances the standard database/sql package by providing powerful data retrieval methods as well as DB-agnostic query building capabil
+Database,HDT3213/rdb,github.com/hdt3213/rdb,go.mod,634,2026-04-19,Apache-2.0,Golang implemented  Redis RDB parser for secondary development and memory analysis
+Database,nikepan/clickhouse-bulk,github.com/nikepan/clickhouse-bulk,go.mod,511,2026-08-25,Apache-2.0,Collects many small inserts to ClickHouse and send in big inserts
+Database,mgtv-tech/jetcache-go,github.com/mgtv-tech/jetcache-go,go.mod,498,2026-02-24,BSD-2-Clause,Redis cache library for Go
+Database,lqs/sqlingo,github.com/lqs/sqlingo,guess,456,2026-04-01,MIT,💥 A lightweight DSL & ORM which helps you to write SQL in Go.
+Database,nao1215/filesql,github.com/nao1215/filesql,go.mod,388,2026-11-27,MIT,"loads CSV, TSV, LTSV, JSON, JSONL, Parquet, XLSX, ACH, and Fedwire files into SQLite; includes prep and frame for cleanup and in-memory transforms"
+Database,Yiling-J/theine-go,github.com/Yiling-J/theine-go,go.mod,381,2026-11-04,MIT,high performance in-memory cache
+Database,wesql/wescale,vitess.io/vitess,go.mod,316,2026-09-12,Apache-2.0,"WeScale is a Modern MySQL proxy that supports read-write-split, read-after-write-consistency, load balancing and OnlineDDL."
+Database Drivers,go-sql-driver/mysql,github.com/go-sql-driver/mysql,go.mod,15296,2026-11-27,MPL-2.0,Go MySQL Driver is a MySQL driver for Go's (golang) database/sql package
+Database Drivers,google/cayley,github.com/cayleygraph/cayley,go.mod,15068,2026-08-27,Apache-2.0,An open-source graph database
+Database Drivers,lib/pq,github.com/lib/pq,go.mod,9977,2026-11-16,NOASSERTION,Go PostgreSQL driver for database/sql
+Database Drivers,mongodb/mongo-go-driver,go.mongodb.org/mongo-driver/v2,go.mod,8549,2026-11-25,Apache-2.0,The Official Golang driver for MongoDB
+Database Drivers,elastic/go-elasticsearch,github.com/elastic/go-elasticsearch/v9,go.mod,6068,2026-11-23,Apache-2.0,The official Go client for Elasticsearch
+Database Drivers,sourcegraph/zoekt,github.com/sourcegraph/zoekt,go.mod,2099,2026-11-28,Apache-2.0,Fast trigram based code search  
+Database Drivers,qiniu/qmgo,github.com/qiniu/qmgo,go.mod,1354,2026-06-20,Apache-2.0,Qmgo - The Go driver for MongoDB. It‘s based on official mongo-go-driver but easier to use like Mgo.
+Database Drivers,ncruces/go-sqlite3,github.com/ncruces/go-sqlite3,go.mod,1149,2026-11-26,MIT,Go bindings to SQLite using wasm2go
+Database Drivers,kamva/mgm,github.com/kamva/mgm/v3,go.mod,763,2026-08-03,Apache-2.0,Mongo Go Models (mgm) is a fast and simple MongoDB ODM for Go (based on official Mongo Go Driver)
+Database Drivers,mattn/go-oci8,github.com/mattn/go-oci8,go.mod,633,2026-07-08,MIT,Oracle driver for Go using database/sql
+Database Drivers,godror/godror,github.com/godror/godror,go.mod,600,2026-11-28,NOASSERTION,GO DRiver for ORacle DB
+Database Drivers,cvilsmeier/sqinn-go,github.com/cvilsmeier/sqinn-go/v2,go.mod,548,2026-11-09,MIT,Golang SQLite without cgo
+Database Drivers,aerospike/aerospike-client-go,github.com/aerospike/aerospike-client-go/v8,go.mod,459,2026-11-28,Apache-2.0,Aerospike Client Go 
+Database Drivers,avito-tech/go-transaction-manager,github.com/avito-tech/go-transaction-manager,guess,426,2026-11-26,MIT,Transaction manager for GoLang
+Database Drivers,microsoft/go-mssqldb,github.com/microsoft/go-mssqldb,go.mod,418,2026-11-24,BSD-3-Clause,Microsoft SQL server driver written in go language
+Database Drivers,couchbase/gocb,github.com/couchbase/gocb/v2,go.mod,376,2026-11-26,Apache-2.0,The Couchbase Go SDK
+Database Drivers,VinGarcia/ksql,github.com/vingarcia/ksql,go.mod,360,2026-10-29,MIT,A Simple and Powerful Golang SQL Library
+Database Drivers,go-kivik/kivik,github.com/go-kivik/kivik/v4,go.mod,346,2026-09-22,NOASSERTION,Common interface to CouchDB or CouchDB-like databases for Go and GopherJS
+Database Drivers,couchbase/go-couchbase,github.com/couchbase/go-couchbase,go.mod,321,2026-09-25,MIT,Couchbase client in Go
+Database Drivers,surrealdb/surrealdb.go,github.com/surrealdb/surrealdb.go/v2,go.mod,319,2026-11-05,Apache-2.0,SurrealDB SDK for Golang
+Date and Time,dromara/carbon,github.com/dromara/carbon/v2,go.mod,5227,2026-11-28,MIT,"A simple, semantic and developer-friendly  time  package for golang"
+Date and Time,jinzhu/now,github.com/jinzhu/now,go.mod,4716,2026-02-02,MIT,Now is a time toolkit for golang
+Distributed Systems,tal-tech/go-zero,github.com/zeromicro/go-zero,go.mod,33451,2026-11-27,MIT,A cloud-native Go microservices framework with cli tool for productivity.
+Distributed Systems,go-kratos/kratos,github.com/go-kratos/kratos/v3,go.mod,26051,2026-11-23,MIT,Your ultimate Go microservices framework for the cloud-native era.
+Distributed Systems,micro/go-micro,go-micro.dev/v6,go.mod,23074,2026-11-25,Apache-2.0,"A framework for agents, tools and services"
+Distributed Systems,nats-io/nats-server,github.com/nats-io/nats-server/v2,go.mod,21201,2026-11-27,Apache-2.0,"High-Performance server for NATS.io, the cloud and edge native messaging system."
+Distributed Systems,zeromq/libzmq,github.com/zeromq/libzmq,guess,11076,2026-10-18,MPL-2.0,"ZeroMQ core engine in C++, implements ZMTP/3.1"
+Distributed Systems,hashicorp/raft,github.com/hashicorp/raft,go.mod,9175,2026-11-23,MPL-2.0,Golang implementation of the Raft consensus protocol
+Distributed Systems,smallnest/rpcx,github.com/smallnest/rpcx,go.mod,8315,2026-09-03,NOASSERTION,"Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it. If you feel it's better, use it! 𝐉𝐚𝐯𝐚有𝐝𝐮𝐛𝐛𝐨, 𝐆𝐨𝐥𝐚"
+Distributed Systems,cloudwego/kitex,github.com/cloudwego/kitex,go.mod,8074,2026-11-19,Apache-2.0,Go RPC framework with high-performance and strong-extensibility for building micro-services.
+Distributed Systems,luraproject/lura,github.com/luraproject/lura/v3,go.mod,6807,2026-11-10,NOASSERTION,Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation
+Distributed Systems,anacrolix/torrent,github.com/anacrolix/torrent,go.mod,6138,2026-11-28,MPL-2.0,Full-featured BitTorrent client package and utilities
+Distributed Systems,emitter-io/emitter,github.com/emitter-io/emitter,go.mod,4010,2026-04-29,AGPL-3.0,"High performance, distributed and low latency publish-subscribe platform."
+Distributed Systems,chrislusf/gleam,github.com/chrislusf/gleam,go.mod,3567,2026-11-14,Apache-2.0,"Fast, efficient, and scalable distributed map/reduce system, DAG execution, in memory or on disk, written in pure Go, runs standalone or distributedly."
+Distributed Systems,dragonflyoss/Dragonfly2,d7y.io/dragonfly/v2,go.mod,3370,2026-11-27,Apache-2.0,"Delivers efficient, stable, and secure data distribution and acceleration powered by P2P technology, with an optional content‑addressable filesystem that accele"
+Distributed Systems,zhufuyi/sponge,github.com/go-dev-frame/sponge,go.mod,2864,2025-12-15,MIT,"A powerful and easy-to-use Go development framework that enables you to effortlessly build stable, reliable, and high-performance backend services with a ""low-c"
+Distributed Systems,liftbridge-io/liftbridge,github.com/liftbridge-io/liftbridge,go.mod,2806,2026-10-13,Apache-2.0,"Kafka-style message streaming in Go. Built on NATS. Single binary,  no JVM, no ZooKeeper."
+Distributed Systems,oras-project/oras,oras.land/oras,go.mod,2518,2026-11-28,Apache-2.0,"OCI registry client - managing content like artifacts, images, packages"
+Distributed Systems,go-eagle/eagle,github.com/go-eagle/eagle,go.mod,2424,2026-04-22,MIT,🦅 A Go framework for the API or Microservice
+Distributed Systems,mochi-co/mqtt,github.com/mochi-mqtt/server/v2,go.mod,1968,2026-09-08,MIT,"The fully compliant, embeddable high-performance Go MQTT v5 server for IoT, smarthome, and pubsub"
+Distributed Systems,bsm/redislock,github.com/bsm/redislock,go.mod,1776,2026-06-27,NOASSERTION,Simplified distributed locking implementation using Redis
+Distributed Systems,k8gb-io/k8gb,github.com/k8gb-io/k8gb,go.mod,1352,2026-11-27,Apache-2.0,A cloud native Kubernetes Global Balancer
+Distributed Systems,trpc-group/trpc-go,trpc.group/trpc-go/trpc-go,go.mod,1230,2026-10-10,NOASSERTION,"A pluggable, high-performance RPC framework written in golang"
+Distributed Systems,unionj-cloud/go-doudou,github.com/unionj-cloud/go-doudou/v2,go.mod,1171,2026-05-02,MIT,go-doudou（doudou pronounce /dəudəu/）is OpenAPI 3.0 (for REST) spec and Protobuf v3 (for grpc) based lightweight microservice framework. It supports monolith ser
+Distributed Systems,etcd-io/raft,go.etcd.io/raft/v3,go.mod,1160,2026-11-19,Apache-2.0,Raft library for maintaining a replicated state machine
+Distributed Systems,cenkalti/rain,github.com/cenkalti/rain/v2,go.mod,1150,2026-11-09,MIT,🌧 BitTorrent client and library in Go
+Distributed Systems,lesismal/arpc,github.com/lesismal/arpc,go.mod,1091,2026-09-19,MIT,"More effective network communication, two-way calling, notify and broadcast supported."
+Distributed Systems,alibaba/opentelemetry-go-auto-instrumentation,github.com/alibaba/loongsuite-go,go.mod,909,2026-10-19,Apache-2.0,OpenTelemetry Compile-Time Instrumentation for Golang
+Distributed Systems,buraksezer/consistent,github.com/buraksezer/consistent,go.mod,789,2026-08-29,MIT,Consistent hashing with bounded loads in Golang
+Distributed Systems,AppsFlyer/go-sundheit,github.com/AppsFlyer/go-sundheit,go.mod,561,2026-07-14,Apache-2.0,A library built to provide support for defining service health for golang services. It allows you to register async health checks for your dependencies and the 
+Distributed Systems,ybbus/jsonrpc,github.com/ybbus/jsonrpc/v3,go.mod,372,2026-10-04,MIT,A simple go implementation of json rpc 2.0 client over http
+Distributed Systems,anacrolix/dht,github.com/anacrolix/dht/v2,go.mod,363,2026-09-24,MPL-2.0,"dht is used by anacrolix/torrent, and is intended for use as a library in other projects both torrent related and otherwise"
+Distributed Systems,tarmac-project/tarmac,github.com/tarmac-project/tarmac,go.mod,345,2026-11-14,Apache-2.0,"Write as Functions, Deploy as a Monolith or Microservice with WebAssembly"
+Dynamic DNS,timothyye/godns,github.com/TimothyYe/godns,go.mod,1788,2026-11-05,Apache-2.0,"A dynamic DNS client tool that supports AliDNS, Cloudflare, Google Domains, DNSPod, HE.net & DuckDNS & DreamHost, etc, written in Go."
+Editor Plugins,fatih/vim-go,github.com/fatih/vim-go,guess,16215,2026-08-23,NOASSERTION,Go development plugin for Vim
+Editor Plugins,nsf/gocode,github.com/nsf/gocode,guess,4982,2026-02-07,MIT,An autocompletion daemon for the Go programming language
+Editor Plugins,golang/vscode-go,github.com/golang/vscode-go,go.mod,4279,2026-11-16,NOASSERTION,Go extension for Visual Studio Code
+Editor Plugins,dominikh/go-mode.el,github.com/dominikh/go-mode.el,guess,1455,2026-05-29,BSD-3-Clause,Emacs mode for the Go programming language
+Editor Plugins,incu6us/goimports-reviser,github.com/incu6us/goimports-reviser/v3,go.mod,720,2026-08-29,MIT,Right imports sorting & code formatting tool (goimports alternative)
+Email,axllent/mailpit,github.com/axllent/mailpit,go.mod,11054,2026-11-28,MIT,An email and SMTP testing tool with API for developers
+Email,foxcpp/maddy,github.com/foxcpp/maddy,go.mod,6145,2026-11-21,GPL-3.0,✉️ Composable all-in-one mail server.
+Email,mjl-/mox,github.com/mjl-/mox,go.mod,5973,2026-10-27,MIT,modern full-featured open source secure mail server for low-maintenance self-hosted email
+Email,emersion/go-imap,github.com/emersion/go-imap/v2,go.mod,2367,2026-11-14,MIT,📥 An IMAP library for Go clients and servers
+Email,AfterShip/email-verifier,github.com/AfterShip/email-verifier,go.mod,1668,2026-11-27,MIT,:white_check_mark: A Go library for email verification without sending any emails.
+Email,wneessen/go-mail,github.com/wneessen/go-mail,go.mod,1514,2026-11-23,MIT,"📧 Easy to use, yet comprehensive library for sending mails with Go"
+Email,sendgrid/sendgrid-go,github.com/sendgrid/sendgrid-go,guess,1062,2026-10-29,MIT,The Official Twilio SendGrid Golang API Library
+Email,mailgun/mailgun-go,github.com/mailgun/mailgun-go/v5,go.mod,743,2026-11-19,BSD-3-Clause,Go library for the Mailgun API.
+Email,xhit/go-simple-mail,github.com/xhit/go-simple-mail/v2,go.mod,699,2026-11-26,MIT,"Golang package for send email. Support keep alive connection, TLS and SSL. Easy for bulk SMTP."
+Embeddable Scripting Languages,dunglas/frankenphp,github.com/dunglas/frankenphp,go.mod,11568,2026-11-28,MIT,🧟 The modern PHP app server
+Embeddable Scripting Languages,antonmedv/expr,github.com/expr-lang/expr,go.mod,8080,2026-11-25,MIT,Expression language and expression evaluation for Go
+Embeddable Scripting Languages,dop251/goja,github.com/dop251/goja,go.mod,7209,2026-11-27,MIT,ECMAScript/JavaScript engine in pure Go
+Embeddable Scripting Languages,yuin/gopher-lua,github.com/yuin/gopher-lua,go.mod,7013,2026-04-01,MIT,GopherLua: VM and compiler for Lua in Go
+Embeddable Scripting Languages,d5/tengo,github.com/d5/tengo/v2,go.mod,3849,2026-11-08,MIT,A fast script language for Go
+Embeddable Scripting Languages,Shopify/go-lua,github.com/Shopify/go-lua,go.mod,3468,2026-10-07,MIT,A Lua VM in Go
+Embeddable Scripting Languages,google/starlark-go,go.starlark.net,go.mod,2801,2026-11-25,BSD-3-Clause,"Starlark in Go: the Starlark configuration language, implemented in Go"
+Embeddable Scripting Languages,metacall/core,github.com/metacall/core,guess,1834,2026-11-26,Apache-2.0,MetaCall: The ultimate polyglot programming experience.
+Embeddable Scripting Languages,wa-lang/wa,wa-lang.org/wa,go.mod,1772,2026-04-30,AGPL-3.0,"凹语言, The Wa Programming Language"
+Embeddable Scripting Languages,mattn/anko,github.com/mattn/anko,go.mod,1588,2026-07-10,MIT,Scriptable interpreter written in golang
+Embeddable Scripting Languages,PaesslerAG/gval,github.com/PaesslerAG/gval,go.mod,819,2026-09-13,BSD-3-Clause,Expression evaluation in golang
+Embeddable Scripting Languages,ichiban/prolog,github.com/ichiban/prolog,go.mod,742,2026-10-20,MIT,The only reasonable scripting engine for Go.
+Embeddable Scripting Languages,aarzilli/golua,github.com/aarzilli/golua,go.mod,701,2026-10-10,MIT,Go bindings for Lua C API - in progress
+Error Handling,hashicorp/go-multierror,github.com/hashicorp/go-multierror,go.mod,2595,2026-11-23,MPL-2.0,A Go (golang) package for representing a list of errors as a single error.
+Error Handling,cockroachdb/errors,github.com/cockroachdb/errors,go.mod,2483,2026-11-11,Apache-2.0,Go error library with error portability over the network
+Error Handling,ztrue/tracerr,github.com/ztrue/tracerr,go.mod,1126,2026-04-02,MIT,Golang errors with stack trace and source fragments.
+Error Handling,samber/oops,github.com/samber/oops,go.mod,997,2026-11-22,MIT,"🔥 Error handling library with context, assertion, stack trace and source fragments"
+File Handling,junegunn/fzf,github.com/junegunn/fzf,go.mod,84539,2026-11-24,MIT,:cherry_blossom: A command-line fuzzy finder
+File Handling,pdfcpu/pdfcpu,github.com/pdfcpu/pdfcpu,go.mod,8923,2026-11-02,Apache-2.0,PDF tooling for Go and the command line.
+File Handling,spf13/afero,github.com/spf13/afero,go.mod,6731,2026-11-23,Apache-2.0,The Universal Filesystem Abstraction for Go
+File Handling,dundee/gdu,github.com/dundee/gdu/v6,go.mod,6232,2026-11-25,MIT,Fast disk usage analyzer with console interface written in Go
+File Handling,todotxt/todo.txt,github.com/todotxt/todo.txt,guess,3461,2026-11-17,GPL-3.0,‼️ A complete primer on the whys and hows of todo.txt.
+File Handling,SebastiaanKlippert/go-wkhtmltopdf,github.com/SebastiaanKlippert/go-wkhtmltopdf,go.mod,1180,2026-11-21,MIT,Golang commandline wrapper for wkhtmltopdf
+File Handling,rjeczalik/notify,github.com/rjeczalik/notify,go.mod,937,2026-06-01,MIT,File system event notification library on steroids.
+File Handling,otiai10/copy,github.com/otiai10/copy,go.mod,773,2026-11-13,MIT,Go copy directory recursively
+File Handling,viant/afs,github.com/viant/afs,go.mod,418,2026-11-07,Apache-2.0,Abstract File Storage
+File Handling,C2FO/vfs,github.com/c2fo/vfs/v7,go.mod,371,2026-11-25,MIT,"Pluggable, extensible virtual file system for Go"
+Financial,achannarasappa/ticker,github.com/achannarasappa/ticker/v5,go.mod,6274,2026-06-28,GPL-3.0,"Track stocks, crypto, and derivatives prices and positions in real time from your terminal"
+Financial,cinar/indicator,github.com/cinar/indicator/v2,go.mod,1929,2026-11-24,AGPL-3.0,High-performance technical analysis indicators and backtesting framework in Go. Zero dependencies. ✨ See how! 👀
+Financial,rhymond/go-money,github.com/Rhymond/go-money,go.mod,1915,2026-04-29,MIT,Go implementation of Fowler's Money pattern
+Financial,c9s/bbgo,github.com/c9s/bbgo,go.mod,1682,2026-11-27,AGPL-3.0,The modern cryptocurrency trading bot framework written in Go.
+Financial,formancehq/ledger,github.com/formancehq/ledger/v3,go.mod,1490,2026-11-28,MIT,The programmable open source core ledger for fintech
+Financial,leekchan/accounting,github.com/leekchan/accounting,go.mod,909,2026-09-27,MIT,money and currency formatting for golang
+Financial,sdcoffey/techan,github.com/sdcoffey/techan,go.mod,905,2026-09-04,MIT,Technical Analysis Library for Golang
+Financial,bojanz/currency,github.com/bojanz/currency,go.mod,643,2026-11-15,MIT,Currency handling for Go.
+Financial,moov-io/ach,github.com/moov-io/ach,go.mod,573,2026-11-28,Apache-2.0,"ACH implements a reader, writer, and validator for Automated Clearing House (ACH) files. The HTTP server is available in a Docker image and the Go package is av"
+Financial,invopop/gobl,github.com/invopop/gobl,go.mod,322,2026-11-27,Apache-2.0,Go Business Language
+Forms,go-playground/form,github.com/go-playground/form/v4,go.mod,938,2026-10-31,MIT,:steam_locomotive: Decodes url.Values into Go value(s) and Encodes Go value(s) into url.Values. Dual Array and Full map support.
+Forms,ggicci/httpin,github.com/ggicci/httpin,go.mod,391,2026-11-13,MIT,🍡 HTTP Input for Go - HTTP Request from/to Go Struct (Bi-directional Data Binding between Go Struct and http.Request)
+Forms,leebenson/conform,github.com/leebenson/conform,go.mod,323,2026-11-13,MIT,"Trims, sanitizes & scrubs data based on struct tags (go, golang)"
+Functional,samber/mo,github.com/samber/mo,go.mod,3436,2026-11-01,MIT,"🦄  Monads and popular FP abstractions, powered by Go 1.18+ Generics (Option, Result, Either...)"
+Functional,BooleanCat/go-functional,github.com/BooleanCat/go-functional/v2,go.mod,536,2026-09-09,MIT,go-functional is a library of iterators to augment the standard library
+Functional,TeaEntityLab/fpGo,github.com/TeaEntityLab/fpGo/v2,go.mod,355,2026-10-14,MIT,"Monad, Functional Programming features for Golang"
+GUI,ocornut/imgui,github.com/ocornut/imgui,guess,77276,2026-11-27,MIT,Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies
+GUI,zserge/webview,github.com/zserge/webview,guess,14347,2026-10-22,MIT,Tiny cross-platform webview library for C/C++. Uses WebKit (GTK/Cocoa) and Edge WebView2 (Windows).
+GUI,go-vgo/robotgo,github.com/go-vgo/robotgo,go.mod,10914,2026-11-20,Apache-2.0,"RobotGo, Go Native cross-platform RPA, GUI automation, Auto test and Computer use  @vcaesar"
+GUI,murlokswarm/app,github.com/maxence-charriere/go-app/v11,go.mod,8987,2026-11-03,MIT,A package to build progressive web apps with Go programming language and WebAssembly.
+GUI,cogentcore/core,cogentcore.org/core,go.mod,2358,2026-11-28,BSD-3-Clause,"A free and open source framework for building powerful, fast, elegant 2D and 3D apps that run on macOS, Windows, Linux, iOS, Android, and web with a single Go c"
+GUI,cimgui/cimgui,github.com/cimgui/cimgui,guess,1984,2026-10-18,MIT,c-api for imgui (https://github.com/ocornut/imgui)    Look at: https://github.com/cimgui for other widgets
+GUI,ncruces/zenity,github.com/ncruces/zenity,go.mod,934,2026-10-29,MIT,"Zenity dialogs for Golang, Windows, macOS"
+GUI,energye/energy,github.com/energye/energy/v3,go.mod,622,2026-11-24,Apache-2.0,"Energy is a framework developed by Go language based on CEF (Chromium Embedded Framework) for developing cross-platform desktop applications for Windows, Mac OS"
+GUI,AllenDang/cimgui-go,github.com/AllenDang/cimgui-go,go.mod,544,2026-11-26,MIT,Auto generated Go wrapper for Dear ImGui via cimgui
+GUI,richardwilkes/unison,github.com/richardwilkes/unison,go.mod,354,2026-11-20,MPL-2.0,A unified graphical user experience toolkit for Go desktop applications
+Game Development,hajimehoshi/ebiten,github.com/hajimehoshi/ebiten/v2,go.mod,13664,2026-11-27,Apache-2.0,A dead simple 2D game engine for Go
+Game Development,lonng/nano,github.com/lonng/nano,go.mod,3230,2026-02-26,MIT,"Lightweight, facility, high performance golang based game server framework"
+Game Development,g3n/engine,github.com/g3n/engine,go.mod,3133,2026-11-21,BSD-2-Clause,Go 3D Game Engine (http://g3n.rocks)
+Game Development,topfreegames/pitaya,github.com/topfreegames/pitaya/v3,go.mod,2853,2026-11-27,MIT,"Scalable game server framework with clustering support and client libraries for iOS, Android, Unity and others through the C SDK."
+Game Development,gen2brain/raylib-go,github.com/gen2brain/raylib-go,guess,2580,2026-11-17,Zlib,"Go bindings for raylib, a simple and easy-to-use library to enjoy videogames programming."
+Game Development,EngoEngine/engo,github.com/EngoEngine/engo,go.mod,1822,2026-03-30,MIT,Engo is an open-source 2D game engine written in Go.
+Game Development,oakmound/oak,github.com/oakmound/oak/v4,go.mod,1668,2026-08-10,Apache-2.0,A pure Go game engine
+Game Development,dobyte/due,github.com/dobyte/due/v2,go.mod,1000,2026-11-16,MIT,A High-Performance Distributed Game Server Framework in Go
+Game Development,gogpu/ui,github.com/gogpu/ui,go.mod,548,2026-11-28,MIT,"Pure Go GUI toolkit built on GoGPU — widgets, layouts, styling"
+Game Development,gogpu/gogpu,github.com/gogpu/gogpu,go.mod,451,2026-11-28,MIT,"Pure Go GPU Application Framework — windowing, input, lifecycle, platform abstraction. Part of the GoGPU ecosystem."
+Game Development,mlange-42/ark,github.com/mlange-42/ark,go.mod,313,2026-11-17,Apache-2.0,Ark -- Archetype-based Entity Component System (ECS) for Go.
+Generators,deepmap/oapi-codegen,github.com/oapi-codegen/oapi-codegen/v2,go.mod,8674,2026-11-24,Apache-2.0,Generate Go client and server boilerplate from OpenAPI 3 specifications
+Generators,ahmetalpbalkan/go-linq,github.com/ahmetb/go-linq/v5,go.mod,3787,2026-10-27,Apache-2.0,.NET LINQ capabilities in Go
+Generators,dave/jennifer,github.com/dave/jennifer,go.mod,3641,2026-10-07,MIT,Jennifer is a code generator for Go
+Generators,hexdigest/gowrap,github.com/hexdigest/gowrap,go.mod,1341,2026-10-21,MIT,GoWrap is a command line tool for generating decorators for Go interfaces
+Generators,abice/go-enum,github.com/abice/go-enum,go.mod,963,2026-11-09,MIT,An enum generator for go
+Generators,jmattheis/goverter,github.com/jmattheis/goverter,go.mod,889,2026-10-10,MIT,Generate type-safe Go converters by defining function signatures.
+Geographic,tidwall/tile38,github.com/tidwall/tile38,go.mod,9760,2026-11-24,MIT,Real-time Geospatial and Geofencing
+Geographic,golang/geo,github.com/golang/geo,go.mod,1855,2026-11-06,Apache-2.0,S2 geometry library in Go
+Geographic,paulmach/osm,github.com/paulmach/osm,go.mod,471,2026-09-09,MIT,"General purpose library for reading, writing and working with OpenStreetMap data"
+Geographic,uber/h3-go,github.com/uber/h3-go/v4,go.mod,461,2026-11-26,Apache-2.0,"Go bindings for H3, a hierarchical hexagonal geospatial indexing system"
+Go Compilers,gopherjs/gopherjs,github.com/gopherjs/gopherjs,go.mod,13199,2026-11-11,BSD-2-Clause,A compiler from Go to JavaScript for running Go code in a browser
+Go Compilers,yassinebenaid/bunster,github.com/yassinebenaid/bunster,go.mod,2678,2026-04-28,BSD-3-Clause,Compile shell scripts to static binaries.
+Go Generate Tools,cweill/gotests,github.com/cweill/gotests,go.mod,5341,2026-11-27,Apache-2.0,Automatically generate Go test boilerplate from your source code.
+Go Generate Tools,xuri/xgen,github.com/xuri/xgen,go.mod,426,2026-10-30,BSD-3-Clause,XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator
+Go Tools,go-swagger/go-swagger,github.com/go-swagger/go-swagger,go.mod,10008,2026-11-27,Apache-2.0,Swagger 2.0 implementation for go
+Go Tools,TrueFurby/go-callvis,github.com/ofabry/go-callvis,go.mod,6526,2026-03-30,MIT,Visualize call graph of a Go program using Graphviz
+Go Tools,loov/lensm,loov.dev/lensm,go.mod,3687,2026-11-10,MIT,Assembly and source viewer with goodies.
+Go Tools,Zxilly/go-size-analyzer,github.com/Zxilly/go-size-analyzer,go.mod,2197,2026-11-23,AGPL-3.0,"A tool for analyzing the size of compiled Go binaries, offering cross-platform support, detailed breakdowns, and multiple output formats."
+Go Tools,kyoh86/richgo,github.com/kyoh86/richgo,go.mod,856,2026-07-18,NOASSERTION,Enrich `go test` outputs with text decorations.
+Go Tools,doganarif/govisual,github.com/doganarif/govisual/v2,go.mod,684,2026-09-03,MIT,"Zero-config, pure-Go HTTP request visualizer & debugger for local Go web development."
+Go Tools,iyashjayesh/monigo,github.com/iyashjayesh/monigo,go.mod,413,2026-08-31,Apache-2.0,"MoniGo is a performance monitoring library for Go apps, offering real-time insights into service-level and function-level metrics. With an intuitive UI, it enab"
+Gophers,ashleymcnamara/gophers,github.com/ashleymcnamara/gophers,guess,3078,2026-11-04,NOASSERTION,Gopher Artwork by Ashley McNamara
+Gophers,matryer/gopherize.me,github.com/matryer/gopherize.me,go.mod,759,2026-11-01,MIT,Gopherize.me app
+Goroutines,panjf2000/ants,github.com/panjf2000/ants/v2,go.mod,14524,2026-09-19,MIT,🐜🐜🐜 ants is the most powerful and reliable pooling solution for Go.
+Goroutines,sourcegraph/conc,github.com/sourcegraph/conc,go.mod,10436,2026-11-12,MIT,Better structured concurrency for go
+Goroutines,benmanns/goworker,github.com/benmanns/goworker,go.mod,2845,2026-09-26,NOASSERTION,"goworker is a Go-based background worker that runs 10 to 100,000* times faster than Ruby-based workers."
+Goroutines,alitto/pond,github.com/alitto/pond/v2,go.mod,2202,2026-10-24,MIT,🔘 Minimalistic and High-performance goroutine worker pool written in Go
+Goroutines,destel/rill,github.com/destel/rill,go.mod,1897,2026-09-29,MIT,"Go toolkit for clean, composable, channel-based concurrency."
+Goroutines,gammazero/workerpool,github.com/gammazero/workerpool,go.mod,1458,2026-10-20,MIT,non-blocking concurrency-limiting goroutine pool
+Goroutines,reugn/async,github.com/reugn/async,go.mod,315,2026-01-23,MIT,Synchronization and asynchronous computation package for Go
+Goroutines,vladopajic/go-actor,github.com/vladopajic/go-actor,go.mod,313,2026-11-28,MIT,A lightweight library for writing concurrent programs in Go using the Actor model.
+Hardware,arduino/arduino-cli,github.com/arduino/arduino-cli,go.mod,5103,2026-11-27,GPL-3.0,Arduino command line tool
+Hardware,jaypipes/ghw,github.com/jaypipes/ghw,go.mod,1878,2026-11-06,Apache-2.0,Go HardWare discovery/inspection library
+Hardware,zcalusic/sysinfo,github.com/zcalusic/sysinfo,go.mod,582,2026-11-08,MIT,Sysinfo is a Go library providing Linux OS / kernel / hardware system information.
+Images,hybridgroup/gocv,gocv.io/x/gocv,go.mod,7519,2026-05-28,NOASSERTION,"Go package for computer vision using OpenCV 4 and beyond. Includes support for DNN, CUDA, OpenCV Contrib, and OpenVINO."
+Images,sensepost/gowitness,github.com/sensepost/gowitness,go.mod,4570,2026-10-29,GPL-3.0,"🔍 gowitness - a golang, web screenshot utility using Chrome Headless"
+Images,anthonynsimon/bild,github.com/anthonynsimon/bild,go.mod,4222,2026-09-07,MIT,Image processing algorithms in pure Go
+Images,cshum/imagor,github.com/cshum/imagor,go.mod,4066,2026-11-27,Apache-2.0,"Fast, secure image processing server and Go library, using libvips"
+Images,thoas/picfit,github.com/thoas/picfit,go.mod,2340,2026-11-14,MIT,An image resizing server written in Go
+Images,gographics/imagick,gopkg.in/gographics/imagick.v2,go.mod,1876,2026-05-31,NOASSERTION,Go binding to ImageMagick's MagickWand C API
+Images,tdewolff/canvas,github.com/tdewolff/canvas,go.mod,1848,2026-11-18,MIT,Vector graphics in Go
+Images,davidbyttow/govips,github.com/davidbyttow/govips/v2,go.mod,1683,2026-10-16,MIT,A lightning fast image processing and resizing library for Go
+Images,yeqown/go-qrcode,github.com/yeqown/go-qrcode/v2,go.mod,869,2026-08-06,MIT,"To help gophers generate QR Codes with customized styles, such as color, block size, block shape, and icon."
+Images,aldor007/mort,github.com/aldor007/mort,go.mod,523,2025-12-19,MIT,Storage and image processing server written in Go
+Images,HugoSmits86/nativewebp,github.com/HugoSmits86/nativewebp,go.mod,461,2026-05-10,MIT,Native webp encoder for Go
+Images,auyer/steganography,github.com/auyer/steganography,go.mod,354,2026-05-08,MIT,Pure Golang Library that allows LSB steganography on images using ZERO dependencies
+Images,kolesa-team/go-webp,github.com/kolesa-team/go-webp/v2,go.mod,318,2026-11-25,MIT,"Pure Go WebP encoder and decoder: lossy, lossless and alpha, with SIMD on amd64 and arm64. No cgo, no libwebp."
+IoT (Internet of Things),lf-edge/ekuiper,github.com/lf-edge/ekuiper/v2,go.mod,1753,2026-11-25,Apache-2.0,Lightweight data stream processing engine for IoT edge
+IoT (Internet of Things),rulego/rulego,github.com/rulego/rulego,go.mod,1641,2026-11-13,Apache-2.0,"⛓️RuleGo is a lightweight, high-performance, embedded, next-generation component orchestration rule engine framework for Go."
+IoT (Internet of Things),Edgenesis/shifu,github.com/edgenesis/shifu,go.mod,1437,2026-11-23,Apache-2.0,Kubernetes-native IoT gateway
+JSON,tidwall/gjson,github.com/tidwall/gjson,go.mod,15581,2026-11-25,MIT,Get JSON values quickly - JSON parser for Go
+JSON,tidwall/sjson,github.com/tidwall/sjson,go.mod,2741,2026-11-20,MIT,Set JSON values very quickly in Go
+JSON,valyala/fastjson,github.com/valyala/fastjson,go.mod,2468,2026-02-21,MIT,"Fast JSON parser and validator for Go. No custom structs, no code generation, no reflection"
+JSON,ohler55/ojg,github.com/ohler55/ojg,go.mod,955,2026-11-25,MIT,Optimized JSON for Go
+JSON,wI2L/jsondiff,github.com/wI2L/jsondiff,go.mod,633,2026-11-27,MIT,Compute the diff between two JSON documents as a series of JSON Patch (RFC6902) operations
+Job Scheduler,go-co-op/gocron,github.com/go-co-op/gocron/v2,go.mod,7200,2026-11-25,MIT,Easy and fluent Go cron scheduling. This is a fork from https://github.com/jasonlvhit/gocron
+Job Scheduler,reugn/go-quartz,github.com/reugn/go-quartz,go.mod,2015,2026-01-20,MIT,Minimalist and zero-dependency scheduling library for Go
+Job Scheduler,adhocore/gronx,github.com/adhocore/gronx,go.mod,514,2026-11-27,MIT,"Lightweight, fast and dependency-free Cron expression parser (due checker, next/prev due date finder), task runner, job scheduler and/or daemon for Golang (test"
+Job Scheduler,madflojo/tasks,github.com/madflojo/tasks,go.mod,334,2026-11-28,MIT,Package tasks is an easy to use in-process scheduler for recurring tasks in Go
+Logging,visionmedia/debug,github.com/visionmedia/debug,guess,11462,2026-10-14,MIT,A tiny JavaScript debugging utility modelled after Node.js core's debugging technique. Works in Node.js and web browsers
+Logging,k0kubun/pp,github.com/k0kubun/pp/v3,go.mod,2054,2026-11-01,MIT,Colored pretty printer for Go language
+Logging,Lifailon/lazyjournal,github.com/Lifailon/lazyjournal,go.mod,1457,2026-11-27,MIT,"TUI for viewing logs from journald, auditd, file system, Docker and Podman containers, Compose stacks and Kubernetes pods with support for log highlighting and "
+Logging,lmittmann/tint,github.com/lmittmann/tint,go.mod,1374,2026-11-26,MIT,🌈 slog.Handler that writes tinted (colorized) logs
+Logging,inconshreveable/log15,github.com/inconshreveable/log15,go.mod,1103,2026-05-13,NOASSERTION,"Structured, composable logging for Go"
+Logging,phuslu/log,github.com/phuslu/log,go.mod,880,2026-10-09,MIT,Fastest structured logging
+Logging,samber/slog-multi,github.com/samber/slog-multi,go.mod,646,2026-10-23,MIT,"🚨 Design workflows of slog handlers: pipeline, middleware, fanout, routing, failover, load balancing..."
+Logging,gookit/slog,github.com/gookit/slog,go.mod,557,2026-11-17,MIT,"📑 Lightweight, configurable, extensible logging library written in Go. Support multi level, multi outputs and built-in multi file logger, buffers, clean, rotate"
+Logging,henvic/httpretty,github.com/henvic/httpretty,go.mod,457,2026-11-17,MIT,Package httpretty prints the HTTP requests you make with Go pretty on your terminal.
+Logging,simukti/sqldb-logger,github.com/simukti/sqldb-logger,go.mod,379,2025-12-05,MIT,A logger for Go SQL database driver without modifying existing *sql.DB stdlib usage.
+Logging,hashicorp/logutils,github.com/hashicorp/logutils,go.mod,372,2026-05-11,MPL-2.0,Utilities for slightly better logging in Go (Golang).
+Machine Learning,gorse-io/gorse,github.com/gorse-io/gorse,go.mod,9932,2026-11-27,Apache-2.0,AI powered open source recommender system engine supports classical/LLM rankers and multimodal content via embedding
+Machine Learning,otiai10/gosseract,github.com/otiai10/gosseract/v2,go.mod,3151,2026-01-16,MIT,"Go package for OCR (Optical Character Recognition), by using Tesseract C++ library"
+Machine Learning,gomlx/gomlx,github.com/gomlx/gomlx,go.mod,1693,2026-11-28,Apache-2.0,GoMLX: An Accelerated Machine Learning Framework For Go
+Machine Learning,jbrukh/bayesian,github.com/jbrukh/bayesian,go.mod,817,2025-12-07,NOASSERTION,Naive Bayesian Classification for Golang.
+Machine Learning,knights-analytics/hugot,github.com/knights-analytics/hugot,go.mod,668,2026-11-27,Apache-2.0,Onnx transformer pipelines in Golang
+Machine Learning,patrikeh/go-deep,github.com/patrikeh/go-deep,go.mod,554,2026-11-24,MIT,Artificial Neural Network
+Messaging,Shopify/sarama,github.com/IBM/sarama,go.mod,12526,2026-11-27,MIT,Sarama is a Go library for Apache Kafka.
+Messaging,centrifugal/centrifugo,github.com/centrifugal/centrifugo/v6,go.mod,11051,2026-11-28,Apache-2.0,"Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket.io, Phoenix.PubSub, SignalR. Set up once"
+Messaging,appleboy/gorush,github.com/appleboy/gorush,go.mod,8800,2026-07-25,MIT,A push notification server written in Go (Golang).
+Messaging,dunglas/mercure,github.com/dunglas/mercure,go.mod,5368,2026-11-28,AGPL-3.0,"🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications"
+Messaging,confluentinc/confluent-kafka-go,github.com/confluentinc/confluent-kafka-go/v2,go.mod,5176,2026-11-27,Apache-2.0,Confluent's Apache Kafka Golang client
+Messaging,rabbitmq/amqp091-go,github.com/rabbitmq/amqp091-go,go.mod,2047,2026-11-26,NOASSERTION,An AMQP 0-9-1 Go client maintained by the RabbitMQ team. Originally by @streadway: `streadway/amqp`
+Messaging,Clivern/Beaver,github.com/clivern/beaver,go.mod,1583,2026-10-13,MIT,"💨 A real time messaging system to build a scalable in-app notifications, multiplayer games, chat apps in web and mobile apps."
+Messaging,uniqush/uniqush-push,github.com/uniqush/uniqush-push,go.mod,1568,2026-11-27,Apache-2.0,"Push notification server for APNs, FCM and Web Push, written in Go."
+Messaging,chanify/chanify,github.com/chanify/chanify,go.mod,1319,2026-11-22,MIT,Chanify is a safe and simple notification tools. This repository is command line tools for Chanify.
+Messaging,godbus/dbus,github.com/godbus/dbus/v5,go.mod,1221,2026-10-13,BSD-2-Clause,Native Go bindings for D-Bus
+Messaging,nanomsg/mangos,go.nanomsg.org/mangos/v3,go.mod,763,2026-11-27,Apache-2.0,"mangos is a pure Golang implementation of nanomsg's ""Scalablilty Protocols"""
+Messaging,timbray/quamina,quamina.net/go/quamina/v2,go.mod,510,2026-11-20,Apache-2.0,"Home of Quamina, a fast pattern-matching library in Go"
+Messaging,tuxychandru/pubsub,github.com/cskr/pubsub/v2,go.mod,453,2026-11-12,BSD-2-Clause,A simple pubsub package for go.
+Microsoft Office,xuri/excelize,github.com/xuri/excelize/v2,go.mod,21158,2026-11-28,BSD-3-Clause,Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets
+Microsoft Office,unidoc/unioffice,github.com/unidoc/unioffice/v2,go.mod,4946,2026-11-13,NOASSERTION,"Pure go library for creating and processing Office Word (.docx), Excel (.xlsx) and Powerpoint (.pptx) documents"
+Miscellaneous,golang-standards/project-layout,github.com/YOUR-USER-OR-ORG-NAME/YOUR-REPO-NAME,go.mod,56758,2026-04-28,NOASSERTION,Standard Go Project Layout
+Miscellaneous,TwinProduction/gatus,github.com/TwiN/gatus/v5,go.mod,12952,2026-11-23,Apache-2.0,Automated developer-oriented status page with alerting and incident support
+Miscellaneous,shirou/gopsutil,github.com/shirou/gopsutil/v4,go.mod,11946,2026-11-23,NOASSERTION,psutil for golang
+Miscellaneous,Melkeydev/go-blueprint,github.com/melkeydev/go-blueprint,go.mod,8985,2026-11-22,MIT,Go-blueprint allows users to spin up a quick Go project using a popular framework
+Miscellaneous,uber-go/fx,go.uber.org/fx,go.mod,7735,2025-12-27,MIT,A dependency injection based application framework for Go.
+Miscellaneous,brianvoe/gofakeit,github.com/brianvoe/gofakeit/v7,go.mod,5408,2026-11-28,MIT,Random fake data generator written in go
+Miscellaneous,ebitengine/purego,github.com/ebitengine/purego,go.mod,4139,2026-11-26,Apache-2.0,A library for calling C functions from Go without Cgo
+Miscellaneous,ardanlabs/service,github.com/ardanlabs/service,go.mod,4136,2026-11-16,Apache-2.0,Starter-kit for writing services in Go using Kubernetes.
+Miscellaneous,mikestefanello/pagoda,github.com/mikestefanello/pagoda,go.mod,2965,2026-10-30,MIT,"Rapid, easy full-stack web development starter kit and admin panel in Go"
+Miscellaneous,samber/do,github.com/samber/do/v2,go.mod,2841,2026-11-05,MIT,⚙️  A dependency injection toolkit based on Go 1.18+ Generics.
+Miscellaneous,go-nunu/nunu,github.com/go-nunu/nunu,go.mod,2614,2026-08-14,MIT,A CLI tool for building Go applications.
+Miscellaneous,containrrr/shoutrrr,github.com/containrrr/shoutrrr,go.mod,1725,2026-11-24,MIT,Notification library for gophers and their furry friends.
+Miscellaneous,huandu/xstrings,github.com/huandu/xstrings,go.mod,1414,2026-11-26,MIT,Implements string functions widely used in other languages but absent in Go.
+Miscellaneous,qmuntal/stateless,github.com/qmuntal/stateless,go.mod,1400,2026-02-10,BSD-2-Clause,Go library for creating finite state machines
+Miscellaneous,abhimanyu003/sttr,github.com/abhimanyu003/sttr,go.mod,1350,2025-12-25,MIT,"cross-platform, cli app to perform various operations on string"
+Miscellaneous,naughtygopher/goapp,github.com/naughtygopher/goapp,go.mod,1076,2026-09-06,MIT,An opinionated guideline to structure & develop a Go web application/service
+Miscellaneous,alexliesenfeld/health,github.com/alexliesenfeld/health,go.mod,835,2026-06-15,MIT,A simple and flexible health check library for Go.
+Miscellaneous,sklinkert/go-ddd,github.com/sklinkert/go-ddd,go.mod,828,2026-11-25,MIT,Opinionated Domain Driven Design Template for Go
+Miscellaneous,lacion/cookiecutter-golang,github.com/lacion/cookiecutter-golang,guess,735,2026-04-13,MIT,A Go project template
+Miscellaneous,allaboutapps/go-starter,allaboutapps.dev/aw/go-starter,go.mod,623,2026-11-10,MIT,"An opinionated production-ready SQL-/Swagger-first RESTful JSON API written in Go, highly integrated with VSCode DevContainers by allaboutapps."
+Miscellaneous,golang-templates/seed,github.com/golang-templates/seed,go.mod,563,2026-11-26,CC0-1.0,Go application GitHub repository template.
+Miscellaneous,ulikunitz/xz,github.com/ulikunitz/xz,go.mod,563,2026-11-15,NOASSERTION,Pure golang package for reading and writing xz-compressed files
+Miscellaneous,mholt/archives,github.com/mholt/archives,go.mod,456,2026-08-05,MIT,"Cross-platform library to create & extract archives, compress & decompress files, and walk virtual file systems across various formats"
+Miscellaneous,pariz/gountries,github.com/pariz/gountries,go.mod,435,2026-04-27,MIT,"Gountries provides: Countries (ISO-3166-1), Country Subdivisions(ISO-3166-2), Currencies (ISO 4217), Geo Coordinates(ISO-6709) as well as translations, country "
+Miscellaneous,hyperboloide/lk,github.com/hyperboloide/lk,go.mod,425,2025-12-20,MIT,Simple licensing library for golang.
+Miscellaneous,goioc/di,github.com/goioc/di/v2,go.mod,378,2026-10-30,MIT,Simple and yet powerful Dependency Injection for Go
+Miscellaneous,ddddddO/gtree,github.com/ddddddO/gtree,go.mod,365,2026-11-13,BSD-2-Clause,"Easily output ASCII tree from Go program or Markdown unordered list . There's also CLI tool that can output tree from JSON, YAML, or TOML! It's called *xtree*."
+Miscellaneous,Fs02/go-todo-backend,github.com/Fs02/go-todo-backend,go.mod,339,2026-10-28,MIT,Go Todo Backend example using modular project layout for product microservice.
+Miscellaneous,gen2brain/go-unarr,github.com/gen2brain/go-unarr,go.mod,310,2026-11-13,Zlib,"Go bindings for unarr (decompression library for RAR, TAR, ZIP and 7z archives)"
+Natural Language Processing,cjhutto/vaderSentiment,github.com/cjhutto/vaderSentiment,guess,5106,2026-03-02,MIT,VADER Sentiment Analysis. VADER (Valence Aware Dictionary and sEntiment Reasoner) is a lexicon and rule-based sentiment analysis tool that is specifically attun
+Natural Language Processing,go-ego/gse,github.com/go-ego/gse,go.mod,2846,2026-11-27,Apache-2.0,"Go efficient fast multilingual NLP and text segmentation; support English, Chinese, Japanese and others."
+Natural Language Processing,yanyiwu/gojieba,github.com/yanyiwu/gojieba,go.mod,2649,2026-07-20,MIT,"""结巴""中文分词的Golang版本"
+Natural Language Processing,mozillazg/go-pinyin,github.com/mozillazg/go-pinyin,go.mod,1795,2026-03-08,MIT,汉字转拼音
+Natural Language Processing,ikawaha/kagome,github.com/ikawaha/kagome/v2,go.mod,988,2026-11-27,MIT,Self-contained Japanese Morphological Analyzer written in pure Go
+Natural Language Processing,leonelquinteros/gotext,github.com/leonelquinteros/gotext,go.mod,514,2026-10-14,NOASSERTION,Go (Golang) GNU gettext utilities package 
+Natural Language Processing,neurosnap/sentences,github.com/neurosnap/sentences,go.mod,472,2026-10-05,MIT,A multilingual command line sentence tokenizer in Golang
+Networking,pions/webrtc,github.com/pion/webrtc/v4,go.mod,16934,2026-11-27,MIT,Pure Go implementation of the WebRTC API
+Networking,cloudflare/cloudflared,github.com/cloudflare/cloudflared,go.mod,16795,2026-11-24,Apache-2.0,Cloudflare Tunnel client
+Networking,lucas-clemente/quic-go,github.com/quic-go/quic-go,go.mod,11860,2026-11-27,MIT,A production-ready QUIC implementation in pure Go
+Networking,go-resty/resty,resty.dev/v3,go.mod,11830,2026-11-15,MIT,"Simple HTTP, REST, and SSE client library for Go"
+Networking,panjf2000/gnet,github.com/panjf2000/gnet/v2,go.mod,11271,2026-07-09,Apache-2.0,"🚀 gnet is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go."
+Networking,miekg/dns,github.com/miekg/dns,go.mod,8825,2026-11-03,BSD-3-Clause,DNS library in Go
+Networking,elazarl/goproxy,github.com/elazarl/goproxy,go.mod,6779,2026-11-27,BSD-3-Clause,An HTTP proxy library for Go
+Networking,xjasonlyu/tun2socks,github.com/xjasonlyu/tun2socks/v2,go.mod,5596,2026-11-25,MIT,tun2socks - powered by gVisor TCP/IP stack
+Networking,imroc/req,github.com/imroc/req/v3,go.mod,4875,2026-09-11,MIT,Simple Go HTTP client with Black Magic
+Networking,cloudwego/netpoll,github.com/cloudwego/netpoll,go.mod,4618,2026-08-06,Apache-2.0,A high-performance non-blocking I/O networking framework focusing on RPC scenarios.
+Networking,xtaci/kcp-go,github.com/xtaci/kcp-go/v5,go.mod,4554,2026-11-28,MIT,A crypto-secure Reliable-UDP library for Golang with FEC support.
+Networking,osrg/gobgp,github.com/osrg/gobgp/v4,go.mod,4121,2026-11-28,Apache-2.0,BGP implemented in the Go Programming Language
+Networking,fortio/fortio,fortio.org/fortio,go.mod,3739,2026-11-18,Apache-2.0,"Fortio load testing library, command line tool, advanced echo server and web UI in go (golang). Allows to specify a set query-per-second load and record latency"
+Networking,gojektech/heimdall,github.com/gojek/heimdall/v8,go.mod,2775,2026-07-01,Apache-2.0,An enhanced HTTP client for Go
+Networking,lesismal/nbio,github.com/lesismal/nbio,go.mod,2755,2026-11-02,MIT,"Pure Go 1000k+ connections solution, support tls/http1.x/websocket and basically compatible with net/http, with high-performance and low memory cost, non-blocki"
+Networking,hashicorp/go-retryablehttp,github.com/hashicorp/go-retryablehttp,go.mod,2362,2026-11-16,MPL-2.0,Retryable HTTP client in Go
+Networking,bogdanfinn/tls-client,github.com/bogdanfinn/tls-client,go.mod,1954,2026-11-26,BSD-3-Clause,net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for requests. 
+Networking,hashicorp/go-getter,github.com/hashicorp/go-getter,go.mod,1828,2026-11-22,MPL-2.0,Package for downloading things from a string URL using a variety of protocols.
+Networking,lxzan/gws,github.com/lxzan/gws,go.mod,1813,2026-11-14,Apache-2.0,"simple, fast, reliable websocket server & client, supports running over tcp/kcp/unix domain socket. keywords: ws, proxy, chat, go, golang..."
+Networking,dghubble/sling,github.com/dghubble/sling,go.mod,1719,2026-11-09,MIT,A Go HTTP client library for creating and sending API requests
+Networking,pkg/sftp,github.com/pkg/sftp,go.mod,1672,2026-11-24,BSD-2-Clause,SFTP support for the go.crypto/ssh package
+Networking,carlmjohnson/requests,github.com/gophertools/requests/v2,go.mod,1671,2026-11-19,MIT,HTTP requests for Gophers
+Networking,cavaliercoder/grab,github.com/cavaliercoder/grab,guess,1486,2026-08-23,BSD-3-Clause,A download manager package for Go
+Networking,jlaffaye/ftp,github.com/jlaffaye/ftp,go.mod,1405,2026-11-23,ISC,FTP client package for Go
+Networking,hashicorp/mdns,github.com/hashicorp/mdns,go.mod,1404,2026-11-22,MIT,Simple mDNS client/server library in Golang
+Networking,semihalev/sdns,github.com/semihalev/sdns,go.mod,1091,2026-11-27,MIT,"A high-performance, recursive DNS resolver server with DNSSEC support, focused on preserving privacy."
+Networking,DrmagicE/gmqtt,github.com/DrmagicE/gmqtt,go.mod,1051,2026-04-05,MIT,"Gmqtt is a flexible, high-performance MQTT broker library that fully implements the MQTT protocol V3.x and V5 in golang"
+Networking,xtaci/gaio,github.com/xtaci/gaio,go.mod,916,2026-11-15,MIT," High-performance, minimalist async-io (proactor) networking for Golang."
+Networking,DarthPestilane/easytcp,github.com/DarthPestilane/easytcp,go.mod,819,2026-01-20,MIT,":sparkles: :rocket: EasyTCP is a light-weight TCP framework written in Go (Golang), built with message router. EasyTCP helps you build a TCP server easily fast "
+Networking,ccding/go-stun,github.com/ccding/go-stun,go.mod,720,2026-10-12,Apache-2.0,A go implementation of the STUN client (RFC 3489 and RFC 5389)
+Networking,masterzen/winrm,github.com/masterzen/winrm,go.mod,481,2026-11-14,Apache-2.0,Command-line tool and library for Windows remote command execution in Go
+Networking,fclairamb/ftpserverlib,github.com/fclairamb/ftpserverlib,go.mod,479,2026-11-25,MIT,golang ftp server library
+Networking,Noooste/azuretls-client,github.com/Noooste/azuretls-client,go.mod,475,2026-04-17,MIT,"An easy-to-use HTTP client to spoof TLS/JA3, HTTP2 and HTTP3 fingerprint"
+Networking,hashicorp/go-cleanhttp,github.com/hashicorp/go-cleanhttp,go.mod,448,2026-11-26,MPL-2.0,
+Networking,mdlayher/arp,github.com/mdlayher/arp,go.mod,392,2026-09-23,MIT,"Package arp implements the ARP protocol, as described in RFC 826. MIT Licensed."
+Networking,mosajjal/dnsmonster,github.com/mosajjal/dnsmonster,go.mod,363,2026-11-14,GPL-3.0,Passive DNS Capture and Monitoring Toolkit
+ORM,facebook/ent,entgo.io/ent,go.mod,17242,2026-10-14,Apache-2.0,An entity framework for Go
+ORM,volatiletech/sqlboiler,github.com/aarondl/sqlboiler/v4,go.mod,6978,2026-11-08,NOASSERTION,Generate a Go ORM tailored to your database schema.
+ORM,uptrace/bun,github.com/uptrace/bun,go.mod,5006,2026-11-27,BSD-2-Clause,SQL-first Golang ORM
+ORM,upper/db,github.com/upper/db/v4,go.mod,3661,2026-11-28,MIT,"Data Access Layer (DAL) for PostgreSQL, CockroachDB, MySQL, SQLite and MongoDB with ORM-like features."
+ORM,xxjwxc/gormt,github.com/xxjwxc/gormt,go.mod,2421,2026-07-10,MIT,database to golang struct
+ORM,stephenafamo/bob,github.com/stephenafamo/bob,go.mod,1807,2026-11-26,MIT,"SQL query builder and ORM/Factory generator for Go with support for PostgreSQL, MySQL and SQLite"
+ORM,huandu/go-sqlbuilder,github.com/huandu/go-sqlbuilder,go.mod,1730,2026-11-25,MIT,A flexible and powerful SQL string builder library plus a zero-config ORM.
+ORM,gobuffalo/pop,github.com/gobuffalo/pop/v6,go.mod,1528,2026-11-21,MIT,A Tasty Treat For All Your Database Needs
+ORM,go-reform/reform,gopkg.in/reform.v1,go.mod,1453,2026-10-19,MIT,"A better ORM for Go, based on non-empty interfaces and code generation."
+ORM,go-rel/rel,github.com/go-rel/rel,go.mod,788,2026-11-01,MIT,":gem: Modern ORM for Golang - Testable, Extendable and Crafted Into a Clean and Elegant API"
+OpenGL,go-gl/glfw,github.com/go-gl/glfw,go.mod,1695,2026-08-23,BSD-3-Clause,Go bindings for GLFW 3
+OpenGL,go-gl/gl,github.com/go-gl/gl,go.mod,1209,2026-03-31,MIT,Go bindings for OpenGL (generated via glow)
+Package Management,anchore/syft,github.com/anchore/syft,go.mod,9986,2026-11-27,Apache-2.0,CLI tool and library for generating a Software Bill of Materials from container images and filesystems
+Package Management,nao1215/gup,github.com/nao1215/gup,go.mod,631,2026-11-23,Apache-2.0,"Fast manager for Go-installed binaries in $GOBIN: update, export/import, and migrate toolsets across machines"
+Performance,jaegertracing/jaeger,github.com/jaegertracing/jaeger,go.mod,23453,2026-11-27,Apache-2.0,"CNCF Jaeger, a Distributed Tracing Platform"
+Performance,cilium/ebpf,github.com/cilium/ebpf,go.mod,8051,2026-11-19,MIT,"ebpf-go is a pure-Go library to read, modify and load eBPF programs and attach them to various hooks in the Linux kernel."
+Performance,pixie-labs/pixie,px.dev/pixie,go.mod,6566,2026-11-09,Apache-2.0,Instant Kubernetes-Native Application Observability
+Performance,arl/statsviz,github.com/arl/statsviz,go.mod,3648,2026-11-16,MIT,Visualise Go runtime metrics in real time
+Performance,nikolaydubina/go-instrument,github.com/nikolaydubina/go-instrument,go.mod,302,2026-11-03,MIT,⚡️ Automatically add Trace Spans to Go functions
+Query Language,99designs/gqlgen,github.com/99designs/gqlgen,go.mod,10774,2026-11-26,MIT,go generate based graphql server library
+Query Language,graphql-go/graphql,github.com/graphql-go/graphql,go.mod,10145,2026-06-23,MIT,An implementation of GraphQL for Go / Golang
+Query Language,tomwright/dasel,github.com/tomwright/dasel/v3,go.mod,8128,2026-11-02,MIT,"Unified querying, transformation, and modification of JSON, TOML, YAML, XML, INI, HCL, KDL and CSV."
+Query Language,neelance/graphql-go,github.com/graph-gophers/graphql-go,go.mod,4750,2026-11-25,BSD-2-Clause,GraphQL server with a focus on ease of use
+Science and Data Analysis,gonum/gonum,gonum.org/v1/gonum,go.mod,8466,2026-11-17,BSD-3-Clause,"Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more"
+Science and Data Analysis,montanaflynn/stats,github.com/montanaflynn/stats,go.mod,3031,2026-10-25,MIT,A well tested and comprehensive Golang statistics library package with no dependencies.
+Science and Data Analysis,gonum/plot,gonum.org/v1/plot,go.mod,2971,2026-04-22,BSD-3-Clause,A repository for plotting and visualizing data
+Science and Data Analysis,cpmech/gosl,github.com/cpmech/gosl,go.mod,1888,2026-10-25,BSD-3-Clause,"Linear algebra, eigenvalues, FFT, Bessel, elliptic, orthogonal polys, geometry, NURBS, numerical quadrature, 3D transfinite interpolation, random numbers, Merse"
+Science and Data Analysis,paulmach/orb,github.com/paulmach/orb,go.mod,1144,2026-11-01,MIT,Types and utilities for working with 2d geometry in Golang
+Science and Data Analysis,mjibson/go-dsp,github.com/mjibson/go-dsp,guess,912,2026-01-29,ISC,Digital Signal Processing for Go
+Science and Data Analysis,bebop/poly,github.com/bebop/poly,go.mod,740,2026-08-01,MIT,A Go package for engineering organisms.
+Science and Data Analysis,shenwei356/taxonkit,github.com/shenwei356/taxonkit,go.mod,486,2026-10-21,MIT,"A Practical and Efficient NCBI Taxonomy Toolkit, also supports creating NCBI-style taxdump files for custom taxonomies like GTDB/ICTV"
+Security,FiloSottile/age,filippo.io/age,go.mod,24518,2026-08-29,BSD-3-Clause,"A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability."
+Security,google/osv-scanner,github.com/google/osv-scanner/v2,go.mod,11650,2026-11-27,Apache-2.0,Vulnerability scanner written in Go which uses the data provided by https://osv.dev
+Security,go-acme/lego,github.com/go-acme/lego/v5,go.mod,10061,2026-11-28,MIT,Let's Encrypt/ACME client and library written in Go
+Security,caddyserver/certmagic,github.com/caddyserver/certmagic,go.mod,5621,2026-10-01,Apache-2.0,Automatic HTTPS for any Go program: fully-managed TLS certificate issuance and renewal
+Security,Ullaakut/cameradar,github.com/Ullaakut/cameradar/v6,go.mod,5401,2026-11-24,MIT,Cameradar hacks its way into RTSP videosurveillance cameras
+Security,corazawaf/coraza,github.com/corazawaf/coraza/v3,go.mod,4063,2026-11-28,Apache-2.0,OWASP Coraza WAF is a golang modsecurity compatible web application firewall library
+Security,awnumar/memguard,github.com/awnumar/memguard,go.mod,2771,2026-05-08,Apache-2.0,Software sandbox for storage of sensitive information in memory.
+Security,unrolled/secure,github.com/unrolled/secure,go.mod,2359,2026-11-10,MIT,HTTP middleware for Go that facilitates some quick security wins.
+Security,mariocandela/beelzebub,github.com/beelzebub-labs/beelzebub/v3,go.mod,2262,2026-11-26,GPL-3.0,"A secure low code deception runtime framework, leveraging AI for system virtualization."
+Security,cossacklabs/themis,github.com/cossacklabs/themis,guess,1985,2026-04-24,Apache-2.0,Easy to use cryptographic framework for data protection: secure messaging with forward secrecy and secure data storage. Has unified APIs across 14 platforms.
+Security,cossacklabs/acra,github.com/cossacklabs/acra,go.mod,1501,2026-04-23,Apache-2.0,"Database security suite. Database proxy with field-level encryption, search through encrypted data, SQL injections prevention, intrusion detection, honeypots. S"
+Security,safedep/vet,github.com/safedep/vet/v2,go.mod,1126,2026-11-27,Apache-2.0,Protect against malicious open source packages 🤖
+Security,golang-module/dongle,github.com/dromara/dongle,go.mod,1104,2026-10-20,MIT,"A simple, semantic and developer-friendly crypto package for golang"
+Security,fabriziosalmi/caddy-waf,github.com/fabriziosalmi/caddy-waf,go.mod,899,2026-11-27,AGPL-3.0,"Caddy WAF (Regex Rules, IP and DNS filtering, Rate Limiting, GeoIP, Tor, Anomaly Detection)"
+Security,anatol/booster,github.com/anatol/booster,go.mod,694,2026-11-02,MIT,Fast and secure initramfs generator
+Security,kevinburke/nacl,github.com/kevinburke/nacl,go.mod,552,2026-07-22,BSD-3-Clause,Pure Go implementation of the NaCL set of API's
+Security,ssh-vault/ssh-vault,github.com/ssh-vault/ssh-vault,go.mod,512,2026-11-28,BSD-3-Clause,🌰  encrypt/decrypt using ssh keys
+Security,number571/go-peer,github.com/number571/go-peer,go.mod,326,2026-10-09,MIT,"🔐 Library for developing secure, decentralized, anonymous and quantum-resistant networks in Go language"
+Serialization,golang/protobuf,github.com/golang/protobuf,go.mod,10077,2026-09-15,BSD-3-Clause,Go support for Google's protocol buffers
+Serialization,ugorji/go,github.com/ugorji/go,guess,1969,2026-09-02,MIT,"idiomatic codec and rpc lib for msgpack, cbor, json, etc. msgpack.org[Go]"
+Serialization,fxamacker/cbor,github.com/fxamacker/cbor/v2,go.mod,1111,2026-11-27,MIT,"CBOR codec (RFC 8949, RFC 8742) with CBOR tags, Go struct tag options (toarray, keyasint, omitempty, omitzero), float64/32/16, big.Int, and fuzz tested. "
+Serialization,jszwec/csvutil,github.com/jszwec/csvutil,go.mod,1036,2026-11-21,MIT,csvutil provides fast and idiomatic mapping between CSV and Go (golang) values.
+Serialization,pascaldekloe/colfer,github.com/pascaldekloe/colfer,go.mod,759,2026-02-26,CC0-1.0,binary serialization format
+Serialization,emicklei/proto,github.com/emicklei/proto,go.mod,615,2026-08-08,MIT,parser for Google ProtocolBuffers definition
+Server Applications,caddyserver/caddy,github.com/caddyserver/caddy/v2,go.mod,79664,2026-11-24,Apache-2.0,Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
+Server Applications,etcd-io/etcd,go.etcd.io/etcd/v3,go.mod,52662,2026-11-28,Apache-2.0,Distributed reliable key-value store for the most critical data of a distributed system
+Server Applications,casdoor/casdoor,github.com/casdoor/casdoor,go.mod,14975,2026-11-28,Apache-2.0,"An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML"
+Server Applications,drakkan/sftpgo,github.com/drakkan/sftpgo/v2,go.mod,12871,2026-11-21,AGPL-3.0,"Full-featured and highly configurable SFTP, HTTP/S, FTP/S and WebDAV server - S3, Google Cloud Storage, Azure Blob"
+Server Applications,spiral/roadrunner,github.com/roadrunner-server/roadrunner/v3,go.mod,8525,2026-11-27,MIT,"🤯 High-performance PHP application server, process manager written in Go and powered with plugins"
+Server Applications,megaease/easegress,github.com/megaease/easegress/v2,go.mod,5869,2026-11-05,Apache-2.0,A Cloud Native traffic orchestration system. (CNCF Project)
+Server Applications,charmbracelet/wish,charm.land/wish/v2,go.mod,5615,2026-11-25,MIT,"Make SSH apps, just like that! 💫"
+Server Applications,markphelps/flipt,go.flipt.io/flipt,go.mod,4954,2026-11-27,NOASSERTION,"Enterprise-ready, Git native feature management solution"
+Server Applications,pgsty/minio,github.com/minio/minio,go.mod,4853,2026-11-28,AGPL-3.0,S3-Compatible Object Storage. A MinIO fork maintained by PGSTY
+Server Applications,getfider/fider,github.com/getfider/fider,go.mod,4637,2026-11-27,AGPL-3.0,Open platform to collect and prioritize feedback
+Server Applications,cortesi/devd,github.com/cortesi/devd,go.mod,3469,2026-06-21,MIT, A local webserver for developers
+Server Applications,xyproto/algernon,github.com/xyproto/algernon,go.mod,3028,2026-11-26,BSD-3-Clause,"Small self-contained pure-Go web server with Lua, Teal, Markdown, HTTP/2, QUIC, Redis, TypeScript, npm-less React 19, SQLite, and PostgreSQL support ++"
+Server Applications,checkr/flagr,github.com/openflagr/flagr,go.mod,2615,2026-11-14,Apache-2.0,"Flagr is a feature flagging, A/B testing and dynamic configuration microservice"
+Server Applications,thomaspoignant/go-feature-flag,github.com/thomaspoignant/go-feature-flag,go.mod,2149,2026-11-28,MIT,"GO Feature Flag is a simple, complete and lightweight self-hosted cloud native feature flag solution 100% Open Source — built on OpenFeature 🎛️"
+Server Applications,tricksterproxy/trickster,github.com/trickstercache/trickster/v2,go.mod,2095,2026-11-17,Apache-2.0,Open Source HTTP Reverse Proxy Cache and TSDB Query Accelerator
+Server Applications,patrickhener/goshs,goshs.de/goshs/v2,go.mod,1027,2026-11-27,MIT,Feature-rich single-binary file server for red teamers and developers.  HTTP/S · WebDAV · FTP/SFTP · SMB · LDAP/S · NTLM hash capture · DNS/SMTP callbacks ·  TL
+Server Applications,openrundev/openrun,github.com/openrundev/openrun,go.mod,1008,2026-11-23,Apache-2.0,"Deployment platform for teams to deploy internal tools. Deploy web apps declaratively, on a single-node or on Kubernetes, with OIDC/SAML auth and RBAC."
+Server Applications,ironsmile/euterpe,github.com/ironsmile/euterpe,go.mod,573,2026-11-25,GPL-3.0,Self-hosted music streaming server 🎶 with RESTful API and Web interface. Think of it as your very own Spotify! ☁️🎧
+Software Packages,kubernetes/kubernetes,k8s.io/kubernetes,go.mod,129257,2026-11-27,Apache-2.0,Production-Grade Container Scheduling and Management
+Software Packages,moby/moby,github.com/moby/moby/v2,go.mod,72323,2026-11-28,Apache-2.0,The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems
+Software Packages,containous/traefik,github.com/traefik/traefik/v3,go.mod,65783,2026-11-27,MIT,The Cloud Native Application Proxy
+Software Packages,go-gitea/gitea,gitea.dev,go.mod,59340,2026-11-28,MIT,"Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry an"
+Software Packages,schollz/croc,github.com/schollz/croc/v11,go.mod,41065,2026-11-27,MIT,Easily and securely send things from one computer to another :crocodile: :package:
+Software Packages,restic/restic,github.com/restic/restic,go.mod,37525,2026-11-28,BSD-2-Clause,"Fast, secure, efficient backup program"
+Software Packages,derailed/k9s,github.com/derailed/k9s,go.mod,35097,2026-11-28,Apache-2.0,🐶 Kubernetes CLI To Manage Your Clusters In Style!
+Software Packages,k3s-io/k3s,github.com/k3s-io/k3s,go.mod,34554,2026-11-26,Apache-2.0,Lightweight Kubernetes
+Software Packages,grafana/k6,go.k6.io/k6/v2,go.mod,32428,2026-11-28,AGPL-3.0,"A modern load testing tool, using Go and JavaScript"
+Software Packages,kubernetes/minikube,k8s.io/minikube,go.mod,32277,2026-11-25,Apache-2.0,Run Kubernetes locally
+Software Packages,abiosoft/colima,github.com/abiosoft/colima,go.mod,31865,2026-10-13,MIT,Container runtimes on macOS (and Linux) with minimal setup
+Software Packages,tsenart/vegeta,github.com/tsenart/vegeta/v12,go.mod,25259,2026-11-18,MIT,HTTP load testing tool and library. It's over 9000!
+Software Packages,lima-vm/lima,github.com/lima-vm/lima/v2,go.mod,22500,2026-11-27,Apache-2.0,"Linux virtual machines, with a focus on running containers"
+Software Packages,rakyll/hey,github.com/rakyll/hey,go.mod,20814,2026-01-10,Apache-2.0,"HTTP load generator, ApacheBench (ab) replacement"
+Software Packages,buger/gor,github.com/buger/goreplay,go.mod,19331,2026-01-27,NOASSERTION,GoReplay is an open-source tool for capturing and replaying live HTTP traffic into a test environment in order to continuously test your system with real data. 
+Software Packages,mitchellh/packer,github.com/hashicorp/packer,go.mod,15833,2026-11-28,NOASSERTION,Packer is a tool for creating identical machine images for multiple platforms from a single source configuration.
+Software Packages,kubernetes-sigs/kind,sigs.k8s.io/kind,go.mod,15652,2026-11-25,Apache-2.0,Kubernetes IN Docker - local clusters for testing Kubernetes
+Software Packages,juicedata/juicefs,github.com/juicedata/juicefs,go.mod,14793,2026-11-27,Apache-2.0,JuiceFS is a distributed POSIX file system built on top of Redis and S3.
+Software Packages,shopify/toxiproxy,github.com/Shopify/toxiproxy/v2,go.mod,12552,2026-11-24,MIT,:alarm_clock: :fire: A TCP proxy to simulate network and system conditions for chaos and resiliency testing
+Software Packages,kubeshark/kubeshark,github.com/kubeshark/kubeshark,go.mod,12150,2026-11-24,Apache-2.0,"eBPF-powered network observability for Kubernetes. Indexes L4/L7 traffic with full K8s context, decrypts TLS without keys. Queryable by AI agents via MCP and hu"
+Software Packages,flannel-io/flannel,github.com/flannel-io/flannel,go.mod,9569,2026-11-24,Apache-2.0,"flannel is a network fabric for containers, designed for Kubernetes"
+Software Packages,boyter/scc,github.com/boyter/scc/v4,go.mod,8904,2026-11-26,MIT,"Sloc, Cloc and Code: scc is a very fast accurate code counter with complexity calculations and COCOMO estimates written in pure Go"
+Software Packages,google/ko,github.com/google/ko,go.mod,8596,2026-11-27,Apache-2.0,Build and deploy Go applications
+Software Packages,ddosify/ddosify,github.com/ddosify/ddosify,guess,8511,2026-11-23,AGPL-3.0,Anteon (formerly Ddosify): eBPF-based Kubernetes Monitoring and Performance Testing
+Software Packages,garethgeorge/backrest,github.com/garethgeorge/backrest,go.mod,8003,2026-11-20,GPL-3.0,Backrest is a web UI and orchestrator for restic backup.
+Software Packages,kubevela/kubevela,github.com/oam-dev/kubevela,go.mod,7930,2026-11-27,Apache-2.0,The Modern Application Platform.
+Software Packages,visualfc/liteide,github.com/visualfc/liteide,guess,7776,2026-11-19,LGPL-2.1,"LiteIDE is a simple, open source, cross-platform Go IDE. "
+Software Packages,fleetdm/fleet,github.com/fleetdm/fleet/v4,go.mod,7278,2026-11-28,NOASSERTION,Open device management
+Software Packages,0xERR0R/blocky,github.com/0xERR0R/blocky,go.mod,7258,2026-11-27,Apache-2.0,Fast and lightweight DNS proxy as ad-blocker for local network with many features
+Software Packages,bitfield/script,github.com/bitfield/script,go.mod,7048,2026-10-07,MIT,Making it easy to write shell-like scripts in Go
+Software Packages,codesenberg/bombardier,github.com/codesenberg/bombardier,go.mod,6858,2026-11-17,MIT,Fast cross-platform HTTP benchmarking tool written in Go
+Software Packages,k3d-io/k3d,github.com/k3d-io/k3d/v5,go.mod,6630,2026-11-28,MIT,Little helper to run CNCF's k3s in Docker
+Software Packages,k0sproject/k0s,github.com/k0sproject/k0s,go.mod,6625,2026-11-28,NOASSERTION,k0s - The Zero Friction Kubernetes
+Software Packages,stefanprodan/podinfo,github.com/stefanprodan/podinfo,go.mod,6055,2026-11-28,Apache-2.0,Go microservice template for Kubernetes
+Software Packages,gilbertchen/duplicacy,github.com/gilbertchen/duplicacy,go.mod,5709,2026-11-17,NOASSERTION,A new generation cloud backup tool 
+Software Packages,taubyte/tau,github.com/taubyte/tau,go.mod,5176,2026-11-12,BSD-3-Clause,Fullstack Workspace for Humans & Machines
+Software Packages,pomerium/pomerium,github.com/pomerium/pomerium,go.mod,5123,2026-11-28,Apache-2.0,Pomerium is an identity and context-aware access proxy.
+Software Packages,txn2/kubefwd,github.com/txn2/kubefwd,go.mod,4190,2026-11-24,Apache-2.0,Bulk port forwarding Kubernetes services for local development.
+Software Packages,offen/docker-volume-backup,github.com/offen/docker-volume-backup,go.mod,4082,2026-11-27,MPL-2.0,"Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox, Google Drive or SSH compatible storage"
+Software Packages,apecloud/kubeblocks,github.com/apecloud/kubeblocks,go.mod,3175,2026-11-27,AGPL-3.0,"KubeBlocks is a Kubernetes Operator designed to manage a variety of databases and streaming systems, including MySQL, PostgreSQL, MongoDB, Redis, RabbitMQ, Rock"
+Software Packages,Forceu/gokapi,github.com/forceu/gokapi,go.mod,3042,2026-11-23,AGPL-3.0,Lightweight selfhosted Firefox Send alternative without public upload. AWS S3 supported.
+Software Packages,aptly-dev/aptly,github.com/aptly-dev/aptly,go.mod,2894,2026-11-28,MIT,aptly - Debian repository management tool
+Software Packages,Humpheh/goboy,github.com/Humpheh/goboy,go.mod,2639,2026-10-14,MIT,Multi-platform Nintendo Game Boy Color emulator written in Go
+Software Packages,documize/community,github.com/documize/community,go.mod,2422,2026-05-18,AGPL-3.0,"Modern Confluence alternative designed for internal & external docs, built with Go + EmberJS"
+Software Packages,PlakarKorp/plakar,github.com/PlakarKorp/plakar,go.mod,2191,2026-11-27,ISC,plakar is a backup solution powered by Kloset and ptar
+Software Packages,gabrie30/ghorg,github.com/gabrie30/ghorg,go.mod,2169,2026-11-23,Apache-2.0,"Quickly clone or backup massive amounts of org/users repositories into one directory - Supports GitHub, GitLab, Bitbucket, and more 🐇🥚"
+Software Packages,ajvb/kala,github.com/ajvb/kala,go.mod,2156,2026-11-23,MIT,Modern Job Scheduler
+Software Packages,brandonyoungdev/tldx,github.com/brandonyoungdev/tldx,go.mod,1936,2026-11-23,Apache-2.0,"Bulk domain availability checking via RDAP, DNS, and WHOIS, with prefix/suffix permutations, regex patterns, MCP, and multiple output formats"
+Software Packages,root-gg/plik,github.com/root-gg/plik,go.mod,1853,2026-11-16,NOASSERTION,Plik is a temporary file upload system (Wetransfer like) in Go.
+Software Packages,msoap/shell2http,github.com/msoap/shell2http,go.mod,1518,2026-11-26,MIT,Executing shell commands via HTTP server
+Software Packages,yusufcanb/tlm,github.com/yusufcanb/tlm,go.mod,1489,2026-02-22,Apache-2.0,"Local CLI Copilot, powered by Ollama. 💻🦙"
+Software Packages,bluetuith-org/bluetuith,github.com/bluetuith-org/bluetuith,go.mod,1432,2026-07-01,MIT,A cross-platform TUI bluetooth manager.
+Software Packages,ovh/utask,github.com/ovh/utask,go.mod,1414,2026-07-29,BSD-3-Clause,µTask is an automation engine that models and executes business processes declared in yaml. ✏️📋
+Software Packages,pipe-cd/pipecd,github.com/pipe-cd/pipecd,go.mod,1373,2026-11-27,Apache-2.0,"The One CD for All {applications, platforms, operations}"
+Software Packages,kubenetworks/kubevpn,github.com/wencaiwulue/kubevpn/v2,go.mod,1370,2026-11-28,MIT,KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network. 
+Software Packages,KusionStack/kusion,kusionstack.io/kusion,go.mod,1322,2026-10-30,Apache-2.0,Declarative Intent Driven Platform Orchestrator for Internal Developer Platform (IDP).
+Software Packages,containers/podman-tui,github.com/containers/podman-tui,go.mod,1279,2026-11-27,Apache-2.0,Podman Terminal UI
+Software Packages,pointlander/peg,github.com/pointlander/peg,go.mod,1122,2026-10-12,BSD-3-Clause,"Peg, Parsing Expression Grammar, is an implementation of a Packrat parser generator."
+Software Packages,TimothyYe/skm,github.com/TimothyYe/skm,go.mod,1092,2026-08-02,MIT,A simple and powerful SSH keys manager
+Software Packages,janpfeifer/gonb,github.com/janpfeifer/gonb,go.mod,1055,2026-07-27,MIT,"GoNB, a Go Notebook Kernel for Jupyter"
+Software Packages,scaleway/scaleway-cli,github.com/scaleway/scaleway-cli/v2,go.mod,1030,2026-11-27,Apache-2.0,Command Line Interface for Scaleway
+Software Packages,abahmed/kwatch,github.com/abahmed/kwatch,go.mod,1026,2026-11-28,NOASSERTION,"kwatch runs inside your Kubernetes cluster, traces every failure to its root cause, and sends one message: what broke, why, who changed it and what to do next."
+Software Packages,updatecli/updatecli,github.com/updatecli/updatecli,go.mod,1026,2026-11-28,Apache-2.0,A Declarative Update Policy Engine
+Software Packages,onllm-dev/onWatch,github.com/onllm-dev/onwatch/v2,go.mod,776,2026-11-26,GPL-3.0,"Track AI API quotas across Synthetic, Z.ai, Anthropic (Claude Code), Codex, GitHub Copilot & Antigravity in real time. Lightweight background daemon (<50MB RAM)"
+Software Packages,Antonito/gfile,github.com/antonito/gfile,go.mod,762,2026-08-01,MIT,Direct file transfer over WebRTC
+Software Packages,alajmo/sake,github.com/alajmo/sake,go.mod,754,2026-11-27,MIT,:robot: task runner for local and remote hosts
+Software Packages,chapar-rest/chapar,github.com/chapar-rest/chapar,go.mod,752,2026-11-26,BSD-3-Clause,"Fast, native API client for REST, gRPC, WebSocket and GraphQL. A local-first Postman alternative written in Go: no Electron, no account, no cloud."
+Software Packages,kool-dev/kool,kool-dev/kool,go.mod,725,2026-11-27,MIT,From local development to the cloud: web apps development with containers made easy.
+Software Packages,goccmack/gocc,github.com/goccmack/gocc,go.mod,665,2026-01-13,NOASSERTION,Parser / Scanner Generator
+Software Packages,moshebe/gebug,github.com/moshebe/gebug,go.mod,631,2026-07-03,Apache-2.0,Debug Dockerized Go applications better
+Software Packages,oxyno-zeta/s3-proxy,github.com/oxyno-zeta/s3-proxy,go.mod,498,2026-11-24,Apache-2.0,"S3 Reverse Proxy with GET, PUT and DELETE methods and authentication (OpenID Connect and Basic Auth)"
+Software Packages,2ykwang/mac-cleanup-go,github.com/2ykwang/mac-cleanup-go,go.mod,469,2026-11-26,MIT,"TUI macOS cleaner that scans caches/logs, shows sizes/paths, lets you select what to delete before Trash."
+Software Packages,bengadbois/pewpew,github.com/bengadbois/pewpew,go.mod,458,2026-03-28,MIT,Flexible HTTP command line stress tester for websites and web services
+Software Packages,elC0mpa/aws-doctor,github.com/elC0mpa/aws-doctor,go.mod,440,2026-10-28,MIT,"Powerful open-source CLI to audit security, costs, and best practices in AWS. 🩺 ☁️"
+Software Packages,mulgadc/spinifex,github.com/mulgadc/spinifex,go.mod,438,2026-11-28,AGPL-3.0,"Open-source, AWS-compatible cloud for bare-metal, edge and on-premise. Run existing AWS CLI, SDK and Terraform workflows against EC2, EBS, S3, VPC, IAM, EKS and"
+Software Packages,kevincobain2000/gobrew,github.com/kevincobain2000/gobrew,go.mod,431,2026-11-10,MIT,"Go version manager, written in Go. Super simple tool to install and manage Go versions. Install go without root. Gobrew doesn't require shell rehash."
+Software Packages,thestrukture/ide,github.com/thestrukture/IDE,go.mod,361,2026-08-24,LGPL-2.1,A Go code editor. With debugging and Autocomplete. 一个 Go 代码编辑器，具有 DEBUGGING 和 AUTOCOMPLETE
+Software Packages,appleboy/easyssh-proxy,github.com/appleboy/easyssh-proxy,go.mod,348,2026-09-29,MIT,easyssh-proxy provides a simple implementation of some SSH protocol features in Go
+Software Packages,Code-Hex/Neo-cowsay,github.com/Code-Hex/Neo-cowsay/v2,go.mod,345,2026-11-28,Artistic-2.0,🐮 cowsay is reborn. Neo Cowsay has written in Go.
+Software Packages,s0rg/crawley,github.com/s0rg/crawley,go.mod,340,2026-09-11,MIT,The unix-way web crawler
+Stream Processing,reugn/go-streams,github.com/reugn/go-streams,go.mod,2178,2026-01-14,MIT,A lightweight stream processing library for Go
+Stream Processing,samber/ro,github.com/samber/ro,go.mod,696,2026-11-14,Apache-2.0,🏎️ Streams & Reactive Programming paradigm for Go: declarative and composable API for event-driven applications
+Template Engines,valyala/quicktemplate,github.com/valyala/quicktemplate,go.mod,3325,2026-10-20,MIT,"Fast, powerful, yet easy to use template engine for Go. Optimized for speed, zero memory allocations in hot paths. Up to 20x faster than html/template"
+Template Engines,flosch/pongo2,github.com/flosch/pongo2/v7,go.mod,3085,2026-05-02,MIT,Django-syntax like template-engine for Go
+Template Engines,johnfercher/maroto,github.com/johnfercher/maroto/v2,go.mod,2789,2026-10-22,MIT,A maroto way to create PDFs. Maroto is inspired in Bootstrap and uses gofpdf. Fast and simple.
+Template Engines,CloudyKit/jet,github.com/CloudyKit/jet/v6,go.mod,1410,2026-09-24,Apache-2.0,Jet  template engine
+Template Engines,sipin/gorazor,github.com/sipin/gorazor,go.mod,884,2026-09-07,NOASSERTION,Razor view engine for go
+Template Engines,osteele/liquid,github.com/osteele/liquid,go.mod,360,2026-08-17,MIT,A Liquid template engine in Go
+Testing,keploy/keploy,go.keploy.io/server/v3,go.mod,20033,2026-11-28,Apache-2.0,"Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing."
+Testing,knq/chromedp,github.com/chromedp/chromedp,go.mod,13386,2026-11-18,MIT,"Drive Chrome from Go over the Chrome DevTools Protocol: browser automation, web scraping, testing, screenshots and PDFs. No Node, Selenium or WebDriver."
+Testing,vektra/mockery,github.com/vektra/mockery/v3,go.mod,7186,2026-11-23,BSD-3-Clause,A mock code autogenerator for Go
+Testing,go-rod/rod,github.com/go-rod/rod,go.mod,7162,2026-08-11,MIT,A Chrome DevTools Protocol driver for web automation and scraping.
+Testing,DATA-DOG/go-sqlmock,github.com/DATA-DOG/go-sqlmock,go.mod,6574,2026-07-10,NOASSERTION,Sql mock driver for golang to test database interactions
+Testing,google/go-cmp,github.com/google/go-cmp,go.mod,4685,2026-11-13,BSD-3-Clause,Package for comparing Go values in tests
+Testing,mxschmitt/playwright-go,github.com/mxschmitt/playwright-go,go.mod,3548,2026-11-05,MIT,"Playwright for Go a browser automation library to control Chromium, Firefox and WebKit with a single API."
+Testing,cucumber/godog,github.com/cucumber/godog,go.mod,2693,2026-11-28,MIT,Cucumber for golang
+Testing,SpectoLabs/hoverfly,github.com/SpectoLabs/hoverfly,go.mod,2532,2026-11-25,Apache-2.0,Lightweight service virtualization/ API simulation / API mocking tool for developers and testers
+Testing,matryer/moq,github.com/matryer/moq,go.mod,2207,2026-10-14,MIT,Interface mocking tool for go generate
+Testing,jarcoal/httpmock,github.com/jarcoal/httpmock,go.mod,2078,2026-11-03,MIT,HTTP mocking for Golang
+Testing,orlangure/gnomock,github.com/orlangure/gnomock,go.mod,1485,2026-04-13,MIT,"Test your code without writing mocks with ephemeral Docker containers 📦 Setup popular services with just a couple lines of code ⏱️ No bash, no yaml, only code 💻"
+Testing,dnaeon/go-vcr,gopkg.in/dnaeon/go-vcr.v4,go.mod,1400,2026-11-13,BSD-2-Clause,"Record and replay your HTTP interactions for fast, deterministic and accurate tests"
+Testing,fergusstrange/embedded-postgres,github.com/fergusstrange/embedded-postgres/v2,go.mod,1261,2026-11-24,MIT,"Run a real Postgres database locally on Linux, OSX or Windows as part of another Go application or test"
+Testing,mfridman/tparse,github.com/mfridman/tparse,go.mod,1261,2026-11-27,MIT,CLI tool for summarizing go test output. Pipe friendly. CI/CD friendly.
+Testing,go-testfixtures/testfixtures,github.com/go-testfixtures/testfixtures/v3,go.mod,1239,2026-10-21,MIT,Ruby on Rails like test fixtures for Go. Write tests against a real database
+Testing,maxbrunsfeld/counterfeiter,github.com/maxbrunsfeld/counterfeiter/v6,go.mod,1149,2026-11-23,MIT,"A tool for generating self-contained, type-safe test doubles in go"
+Testing,mccutchen/go-httpbin,github.com/mccutchen/go-httpbin/v2,go.mod,898,2026-10-15,MIT,"A reasonably complete and well-tested golang port of httpbin, with zero dependencies outside the go stdlib."
+Testing,pingcap/failpoint,github.com/pingcap/failpoint,go.mod,898,2026-11-16,Apache-2.0,An implementation of failpoints for Golang.
+Testing,qiniu/goc,github.com/qiniu/goc,go.mod,872,2026-05-03,Apache-2.0,A Comprehensive Coverage Testing System for The Go Programming Language
+Testing,mafredri/cdp,github.com/mafredri/cdp,go.mod,795,2025-12-07,MIT,"Package cdp provides type-safe bindings for the Chrome DevTools Protocol (CDP), written in the Go programming language."
+Testing,gojuno/minimock,github.com/gojuno/minimock/v3,go.mod,752,2026-10-21,MIT,Powerful mock generation tool for Go programming language
+Testing,pashagolub/pgxmock,github.com/pashagolub/pgxmock/v6,go.mod,600,2026-11-23,NOASSERTION,pgx mock driver for golang to test database interactions 
+Testing,gotestyourself/gotest.tools,gotest.tools/v3,go.mod,576,2026-09-14,NOASSERTION,A collection of packages to augment the go testing package and support common patterns.
+Testing,maxatome/go-testdeep,github.com/maxatome/go-testdeep,go.mod,464,2026-09-17,BSD-2-Clause,"Extremely flexible golang deep comparison, extends the go testing package, tests HTTP APIs and provides tests suite"
+Testing,appleboy/gofight,github.com/appleboy/gofight/v2,go.mod,445,2026-11-03,MIT,Testing API Handler written in Golang.
+Testing,xhd2015/xgo,github.com/xhd2015/xgo,go.mod,431,2026-08-31,MIT,All-in-one go testing library
+Text Processing,asciimoo/colly,github.com/gocolly/colly/v2,go.mod,25608,2026-10-16,Apache-2.0,Elegant Scraper and Crawler Framework for Golang
+Text Processing,PuerkitoBio/goquery,github.com/PuerkitoBio/goquery,go.mod,14996,2026-11-23,BSD-3-Clause,"A little like that j-thing, only in Go."
+Text Processing,mvdan/sh,mvdan.cc/sh/v3,go.mod,9228,2026-11-25,BSD-3-Clause,"A shell parser, formatter, and interpreter with bash and zsh support; includes shfmt"
+Text Processing,duke-git/lancet,github.com/duke-git/lancet/v2,go.mod,5302,2026-11-28,MIT,"A comprehensive, efficient, and reusable util function library of Go."
+Text Processing,yuin/goldmark,github.com/yuin/goldmark/v2,go.mod,5117,2026-11-19,MIT,":trophy: The Golden Swiss Army Knife for markdown processing. 100% CommonMark compliant, AST w/ CST, Extensible, Fast, CJK-friendly."
+Text Processing,BurntSushi/toml,github.com/BurntSushi/toml,go.mod,5037,2026-08-18,MIT,TOML parser for Golang with reflection.
+Text Processing,dustin/go-humanize,github.com/dustin/go-humanize,go.mod,4861,2026-11-23,NOASSERTION,Go Humans! (formatters for units to human friendly sizes)
+Text Processing,JohannesKaufmann/html-to-markdown,github.com/JohannesKaufmann/html-to-markdown/v2,go.mod,3846,2026-08-03,MIT,⚙️ Convert HTML to Markdown. Even works with entire websites and can be extended through rules.
+Text Processing,mmcdole/gofeed,github.com/mmcdole/gofeed,go.mod,2887,2026-11-23,MIT,"Parse RSS, Atom and JSON feeds in Go"
+Text Processing,neilotoole/sq,github.com/neilotoole/sq,go.mod,2575,2026-11-28,MIT,sq data wrangler
+Text Processing,google/go-querystring,github.com/google/go-querystring,go.mod,2145,2026-10-28,BSD-3-Clause,go-querystring is Go library for encoding structs into URL query strings.
+Text Processing,pelletier/go-toml,github.com/pelletier/go-toml/v2,go.mod,2008,2026-08-03,NOASSERTION,Go library for the TOML file format
+Text Processing,goforj/godump,github.com/goforj/godump,go.mod,1765,2026-11-02,MIT,"Configurable Go value and struct dumps with colorized output, type visibility controls, and field redaction."
+Text Processing,olebedev/when,github.com/olebedev/when,go.mod,1465,2026-11-02,Apache-2.0,A natural language date/time parser with pluggable rules
+Text Processing,mvdan/xurls,mvdan.cc/xurls/v2,go.mod,1263,2026-11-24,BSD-3-Clause,Extract urls from text
+Text Processing,antchfx/htmlquery,github.com/antchfx/htmlquery,go.mod,783,2026-11-07,MIT,htmlquery is golang XPath package for HTML query.
+Text Processing,mattn/go-runewidth,github.com/mattn/go-runewidth,go.mod,728,2026-11-17,MIT,wcwidth for golang
+Text Processing,coregx/coregex,github.com/coregx/coregex,go.mod,320,2026-11-11,MIT,Pure Go production-grade regex engine with SIMD optimizations. Up to 3-3000x+ faster than stdlib.
+Third-party APIs,google/go-github,github.com/google/go-github/v93,go.mod,11351,2026-11-26,BSD-3-Clause,Go library for accessing the GitHub v3 API
+Third-party APIs,sashabaranov/go-openai,github.com/sashabaranov/go-openai,go.mod,10811,2026-11-23,Apache-2.0,"OpenAI, GPT 6.1, GPT-Image-2, Whisper API clients for Go. Zero-dependency."
+Third-party APIs,bwmarrin/discordgo,github.com/bwmarrin/discordgo,go.mod,5997,2026-02-14,BSD-3-Clause, (Golang) Go bindings for Discord
+Third-party APIs,slack-go/slack,github.com/slack-go/slack,go.mod,4973,2026-11-25,BSD-2-Clause,Slack API in Go
+Third-party APIs,GoogleCloudPlatform/gcloud-golang,cloud.google.com/go,go.mod,4557,2026-11-28,Apache-2.0,Google Cloud Client Libraries for Go.
+Third-party APIs,google/google-api-go-client,google.golang.org/api,go.mod,4501,2026-11-28,BSD-3-Clause,Auto-generated Google APIs for Go.
+Third-party APIs,aws/aws-sdk-go-v2,github.com/aws/aws-sdk-go-v2,go.mod,3692,2026-11-27,Apache-2.0,AWS SDK for the Go programming language. 
+Third-party APIs,minio/minio-go,github.com/minio/minio-go/v7,go.mod,3021,2026-11-23,Apache-2.0,MinIO Go client SDK for S3 compatible object storage
+Third-party APIs,stripe/stripe-go,github.com/stripe/stripe-go/v87,go.mod,2653,2026-11-27,MIT,Go library for the Stripe API.    
+Third-party APIs,andygrunwald/go-jira,github.com/andygrunwald/go-jira/v2,go.mod,1619,2026-11-18,MIT,Go client library for Atlassian Jira
+Third-party APIs,huandu/facebook,github.com/huandu/facebook/v2,go.mod,1493,2026-08-21,MIT,A Facebook Graph API SDK For Go.
+Third-party APIs,shurcooL/githubql,github.com/shurcooL/githubv4,go.mod,1205,2026-02-09,MIT,Package githubv4 is a client library for accessing GitHub GraphQL API v4 (https://docs.github.com/en/graphql).
+Third-party APIs,pb33f/libopenapi,github.com/pb33f/libopenapi,go.mod,891,2026-11-26,MIT,"libopenapi is a fully featured, high performance OpenAPI 3.2, 3.1, 3.0, Overlays and Arazzo parser, library, validator and toolkit for go applications."
+Third-party APIs,logpacker/PayPal-Go-SDK,github.com/plutov/paypal/v4,go.mod,778,2026-10-30,MIT,Golang client for PayPal REST API
+Third-party APIs,codingsince1985/geo-golang,github.com/codingsince1985/geo-golang,go.mod,550,2026-04-23,MIT,Go library to access geocoding and reverse geocoding APIs
+Third-party APIs,chyroc/lark,github.com/chyroc/lark,go.mod,476,2026-03-01,Apache-2.0,"Feishu(飞书)/Lark Open API Go SDK, Support ALL Open API and Event Callback."
+UUID,oklog/ulid,github.com/oklog/ulid/v2,go.mod,5052,2026-10-29,Apache-2.0,Universally Unique Lexicographically Sortable Identifier (ULID) in Go
+UUID,rs/xid,github.com/rs/xid,go.mod,4280,2026-09-12,MIT,xid is a globally unique id generator thought for the web
+UUID,gofrs/uuid,github.com/gofrs/uuid/v5,go.mod,1810,2026-11-25,MIT,A UUID package for Go
+Utilities,wagoodman/dive,github.com/wagoodman/dive,go.mod,54774,2026-11-19,MIT,A tool for exploring each layer in a docker image
+Utilities,goreleaser/goreleaser,github.com/goreleaser/goreleaser/v2,go.mod,16161,2026-11-28,MIT,"Release engineering, simplified"
+Utilities,asciimoo/wuzz,github.com/asciimoo/wuzz,go.mod,10745,2026-08-04,AGPL-3.0,Interactive cli tool for HTTP inspection
+Utilities,knq/usql,github.com/xo/usql,go.mod,10181,2026-11-27,MIT,Universal command-line interface for SQL databases
+Utilities,peco/peco,github.com/peco/peco,go.mod,7912,2026-11-28,MIT,Simplistic interactive filtering tool
+Utilities,tdewolff/minify,github.com/tdewolff/minify/v2,go.mod,4158,2026-11-20,MIT,Go minifiers for web formats
+Utilities,maruel/panicparse,github.com/maruel/panicparse/v2,go.mod,3703,2026-11-09,Apache-2.0,Crash your app in style (Golang)
+Utilities,imdario/mergo,dario.cat/mergo,go.mod,3108,2026-10-12,BSD-3-Clause,Mergo: merging Go structs and maps since 2013
+Utilities,avast/retry-go,github.com/avast/retry-go/v5,go.mod,2961,2026-11-04,MIT,Simple golang library for retry mechanism
+Utilities,joshmedeski/sesh,github.com/joshmedeski/sesh/v2,go.mod,2944,2026-11-23,MIT,Smart tmux session manager
+Utilities,create-go-app/cli,github.com/create-go-app/cli/v4,go.mod,2773,2026-02-10,Apache-2.0,"✨ A complete and self-contained solution for developers of any qualification to create a production-ready project with backend (Go), frontend (JavaScript, TypeS"
+Utilities,h2non/filetype,github.com/h2non/filetype,go.mod,2302,2026-07-01,MIT,"Fast, dependency-free Go package to infer binary file types based on the magic numbers header signature"
+Utilities,megaease/easeprobe,github.com/megaease/easeprobe,go.mod,2297,2026-11-14,Apache-2.0,"A simple, standalone, and lightweight tool that can do health/status checking, written in Go."
+Utilities,failsafe-go/failsafe-go,github.com/failsafe-go/failsafe-go,go.mod,2267,2026-11-23,MIT,Fault tolerance and resilience patterns for Go
+Utilities,gabriel-vasile/mimetype,github.com/gabriel-vasile/mimetype,go.mod,2031,2026-11-28,MIT,"A Go package for media type and file extension detection, based on magic numbers"
+Utilities,gsamokovarov/jump,github.com/gsamokovarov/jump,go.mod,1949,2026-11-14,MIT,Jump helps you navigate faster by learning your habits. ✌️
+Utilities,alebeck/boring,github.com/alebeck/boring,go.mod,1714,2026-11-27,NOASSERTION,The `boring`  SSH tunnel manager
+Utilities,isacikgoz/gitbatch,github.com/isacikgoz/gitbatch,go.mod,1562,2026-09-29,MIT,manage your git repositories in one place
+Utilities,owenthereal/upterm,github.com/owenthereal/upterm,go.mod,1354,2026-11-23,Apache-2.0,Instant Terminal Sharing
+Utilities,itchyny/bed,github.com/itchyny/bed,go.mod,1346,2026-10-24,MIT,Binary editor written in Go
+Utilities,291-Group/LAN-Orangutan,github.com/291-Group/LAN-Orangutan,go.mod,1199,2026-11-24,MIT,"LAN-Orangutan is a self-hosted network discovery tool. Find every device on your LAN, label and group them, snapshot your network and compare it later, and get "
+Utilities,miniscruff/changie,github.com/miniscruff/changie,go.mod,925,2026-11-28,MIT,Automated changelog tool for preparing releases with lots of customization options
+Utilities,golang-design/clipboard,golang.design/x/clipboard,go.mod,868,2026-09-26,MIT,📋 cross-platform clipboard package that supports accessing text and image in Go (macOS/Linux/Windows/Android/iOS) 
+Utilities,immortal/immortal,github.com/immortal/immortal,go.mod,844,2026-11-20,BSD-3-Clause,⭕  A *nix cross-platform (OS agnostic) supervisor
+Utilities,cep21/circuit,github.com/cep21/circuit/v4,go.mod,815,2026-11-14,Apache-2.0,An efficient and feature complete Hystrix like Go implementation of the circuit breaker pattern.
+Utilities,alajmo/mani,github.com/alajmo/mani,go.mod,797,2026-11-28,MIT,:robot: CLI tool to help you manage repositories
+Utilities,jonboulle/clockwork,github.com/jonboulle/clockwork,go.mod,729,2026-11-20,Apache-2.0,a fake clock for golang
+Utilities,Unrud/remote-touchpad,github.com/unrud/remote-touchpad,go.mod,698,2026-10-11,GPL-3.0,Control mouse and keyboard from a smartphone
+Utilities,derekparker/delve,github.com/go-delve/delve,go.mod,660,2026-11-14,MIT,Delve is a debugger for the Go programming language.
+Utilities,mennanov/limiters,github.com/mennanov/limiters,go.mod,654,2026-11-01,MIT,Golang rate limiters for distributed applications
+Utilities,blockloop/scan,github.com/blockloop/scan/v2,go.mod,613,2026-11-13,MIT,"Tiny lib to scan SQL rows directly to structs, slices, and primitive types"
+Utilities,stacktower-io/stacktower,github.com/stacktower-io/stacktower,go.mod,525,2026-06-25,Apache-2.0,"Visualize package dependencies as XKCD-style tower diagrams. Supports Python, Rust, JavaScript, Ruby, PHP, Java, and Go."
+Utilities,novalagung/gubrak,github.com/novalagung/gubrak/v2,go.mod,521,2026-05-02,MIT,"⚙️ Golang functional utility library with syntactic sugar. It's like lodash, but for Go"
+Utilities,Boeing/config-file-validator,github.com/Boeing/config-file-validator/v3,go.mod,517,2026-11-26,Apache-2.0,"Cross-platform config file CLI toolchain. Validates syntax, schema compliance, and formatting across 18 different configuration file types. Written in Go."
+Utilities,ferama/rospo,github.com/ferama/rospo,go.mod,378,2026-11-24,MIT,🐸 Effortless persistent SSH tunnels with embedded server for seamless connectivity
+Utilities,pesos/grofer,github.com/pesos/grofer,go.mod,374,2026-09-20,Apache-2.0,A system and resource monitoring tool written in Golang!
+Utilities,syntaqx/serve,github.com/syntaqx/serve,go.mod,357,2026-11-18,MIT,🍽️ a static http server anywhere you need one.
+Utilities,kamilsk/retry,github.com/kamilsk/retry/v5,go.mod,344,2026-11-09,MIT,♻️ The most advanced interruptible mechanism to perform actions repetitively until successful.
+Validation,colinhacks/zod,github.com/colinhacks/zod,guess,44487,2026-11-22,MIT,TypeScript-first schema validation with static type inference
+Validation,hapijs/joi,github.com/hapijs/joi,guess,21165,2026-11-04,NOASSERTION,The most powerful data validation library for JS
+Validation,asaskevich/govalidator,github.com/asaskevich/govalidator/v12,go.mod,6199,2026-11-25,MIT,"[Go] Package of validators and sanitizers for strings, numerics, slices and structs"
+Validation,go-ozzo/ozzo-validation,github.com/go-ozzo/ozzo-validation/v4,go.mod,4158,2026-10-27,MIT,An idiomatic Go (golang) validation package. Supports configurable and extensible validation rules (validators) using normal language constructs instead of erro
+Validation,Oudwins/zog,github.com/Oudwins/zog,go.mod,1222,2026-08-30,MIT,Go with Zod inspired simple schema validation
+Validation,gookit/validate,github.com/gookit/validate/v2,go.mod,1166,2026-11-26,MIT,"⚔ Go package for data validation and filtering. support Map, Struct, Form data. Go通用的数据验证与过滤库，使用简单，内置大部分常用验证、过滤器，支持自定义验证器、自定义消息、字段翻译。"
+Version Control,go-git/go-git,github.com/go-git/go-git/v6,go.mod,7867,2026-11-27,Apache-2.0,A highly extensible Git implementation in pure Go.
+Video,aler9/gortsplib,github.com/bluenviron/gortsplib/v5,go.mod,947,2026-11-24,MIT,RTSP client and server library for the Go programming language
+Video,asticode/go-astiav,github.com/asticode/go-astiav,go.mod,751,2026-10-29,MIT,Golang ffmpeg and libav C bindings
+Video,asticode/go-astisub,github.com/asticode/go-astisub,go.mod,728,2026-11-27,MIT,"Manipulate subtitles in GO (.srt, .ssa/.ass, .stl, .ttml, .vtt (webvtt), teletext, etc.)"
+Video,Eyevinn/mp4ff,github.com/Eyevinn/mp4ff,go.mod,671,2026-11-24,MIT,"Library and tools for working with MP4 files containing video, audio, subtitles, or metadata. The focus is on fragmented files. Includes mp4ff-info, mp4ff-encry"
+Video,asticode/go-astits,github.com/asticode/go-astits,go.mod,619,2026-11-02,MIT,Demux and mux MPEG Transport Streams (.ts) natively in GO
+Video,adrg/libvlc-go,github.com/adrg/libvlc-go,guess,509,2026-11-24,MIT,Handcrafted Go bindings for libVLC and high-level media player interface
+Web Frameworks,beego/beego,github.com/beego/beego/v2,go.mod,32429,2026-11-13,NOASSERTION,"beego is an open-source, high-performance web framework for the Go programming language."
+Web Frameworks,gofr-dev/gofr,gofr.dev,go.mod,20777,2026-11-27,Apache-2.0,An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.
+Web Frameworks,gogf/gf,github.com/gogf/gf/v2,go.mod,13320,2026-11-27,MIT,"A powerful framework for faster, easier, and more efficient project development."
+Web Frameworks,urfave/negroni,github.com/urfave/negroni/v3,go.mod,7525,2026-11-27,MIT,Idiomatic HTTP Middleware for Golang
+Web Frameworks,cloudwego/hertz,github.com/cloudwego/hertz,go.mod,7413,2026-10-20,Apache-2.0,Go HTTP framework with high-performance and strong-extensibility for building micro-services.
+Web Frameworks,goadesign/goa,goa.design/goa/v3,go.mod,6121,2026-11-27,MIT,"Design-first Go framework that generates API code, documentation, and clients. Define once in an elegant DSL, deploy as HTTP and gRPC services with zero drift b"
+Web Frameworks,goravel/goravel,goravel,go.mod,4919,2026-11-28,MIT,The full-featured Golang Development Framework skeleton
+Web Frameworks,rs/cors,github.com/rs/cors,go.mod,2901,2026-11-19,MIT,Go net/http configurable handler to handle CORS requests
+Web Frameworks,unrolled/render,github.com/unrolled/render,go.mod,1998,2026-09-14,MIT,"Go package for easily rendering JSON, XML, binary data, and HTML templates responses."
+Web Frameworks,axadrn/shadcn-templ,github.com/axadrn/shadcn-templ/v2,go.mod,1807,2026-11-28,MIT,"A set of beautifully-designed, accessible components and a code distribution platform. Works with Go and templ. Open Source. Open Code."
+Web Frameworks,go-goyave/goyave,goyave.dev/goyave/v5,go.mod,1786,2026-11-05,MIT,🍐 The enterprise REST API framework
+Web Frameworks,go-fuego/fuego,github.com/go-fuego/fuego,go.mod,1780,2026-11-27,MIT,Golang Fuego - Web framework generating OpenAPI 3 spec from source code - Pluggable to existing Gin & Echo APIs
+Web Frameworks,savsgio/atreugo,github.com/savsgio/atreugo/v11,go.mod,1301,2026-10-20,Apache-2.0,High performance and extensible micro web framework. Zero memory allocations in hot paths.
+Web Frameworks,ankorstore/yokai,github.com/ankorstore/yokai,guess,839,2026-10-21,MIT,"Simple, modular, and observable Go framework for backend applications."
+Web Frameworks,indeedeng/iwf,github.com/indeedeng/iwf,go.mod,663,2026-11-20,MIT,"iWF is a Workflow-As-Code microservice orchestration platform offering an orchestration coding framework and service for building resilient, fault-tolerant, sca"
+Web Frameworks,i-love-flamingo/flamingo-commerce,flamingo.me/flamingo-commerce/v3,go.mod,596,2026-11-26,MIT,"Flexible E-Commerce Framework on top of Flamingo. Used to build E-Commerce ""Portals"" and connect it with the help of individual Adapters to other services. "
+Web Frameworks,fastschema/fastschema,github.com/fastschema/fastschema,go.mod,574,2026-07-11,MIT,All-in-One Backend as a Service with Headless CMS Power
+Web Frameworks,i-love-flamingo/flamingo,flamingo.me/flamingo/v3,go.mod,563,2026-11-27,MIT,"Flamingo Framework and Core Library. Flamingo is a go based framework to build pluggable applications. Focus is on clean architecture, maintainability and opera"
+Web Frameworks,github/go-fault,github.com/lingrino/go-fault,go.mod,556,2026-11-19,MIT,go fault injection library
+Web Frameworks,go-ozzo/ozzo-routing,github.com/go-ozzo/ozzo-routing/v2,go.mod,453,2026-10-27,MIT,An extremely fast Go (golang) HTTP router that supports regular expression route matching. Comes with full support for building RESTful APIs.
+Web Frameworks,uadmin/uadmin,github.com/uadmin/uadmin,go.mod,356,2026-07-13,MIT,The web framework for Golang
+Web Frameworks,naughtygopher/webgo,github.com/naughtygopher/webgo/v7,go.mod,309,2026-11-13,MIT,"A microframework to build web apps; with handler chaining, middleware support, and most of all; standard library compliant HTTP handlers(i.e. http.HandlerFunc)."
+Web Frameworks,xxjwxc/ginrpc,github.com/xxjwxc/ginrpc,go.mod,303,2026-11-18,Apache-2.0,"gin auto binding,grpc, and annotated route,gin 注解路由, grpc,自动参数绑定工具"
+WebAssembly,tinygo-org/tinygo,github.com/tinygo-org/tinygo,go.mod,17951,2026-11-28,NOASSERTION,"Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM."
+WebAssembly,bytecodealliance/wasmtime-go,github.com/bytecodealliance/wasmtime-go/v51,go.mod,923,2026-11-20,Apache-2.0,Go WebAssembly runtime powered by Wasmtime
+Webhooks Server,adnanh/webhook,github.com/adnanh/webhook,go.mod,12240,2026-09-04,MIT,webhook is a lightweight incoming webhook server to run shell commands
+Webhooks Server,webhookx-io/webhookx,github.com/webhookx-io/webhookx,go.mod,301,2026-10-17,Apache-2.0,The Next-Generation Webhooks Gateway.
+Windows,go-ole/go-ole,github.com/go-ole/go-ole,go.mod,1327,2026-10-12,MIT,win32 ole implementation for golang
+Workflow Frameworks,dagu-go/dagu,github.com/dagucloud/dagu/v2,go.mod,4701,2026-11-28,GPL-3.0,"Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workf"
+Workflow Frameworks,noneback/go-taskflow,github.com/noneback/go-taskflow,go.mod,643,2026-08-16,Apache-2.0,A pure go General-purpose Task-parallel Programming Framework
+Workflow Frameworks,uber-go/cadence-client,go.uber.org/cadence,go.mod,381,2026-11-20,Apache-2.0,Framework for authoring workflows and activities running on top of the Cadence orchestration engine.
+XML,miku/zek,github.com/miku/zek,go.mod,821,2026-04-23,GPL-3.0,Generate a Go struct from XML.
+XML,antchfx/xpath,github.com/antchfx/xpath,go.mod,742,2026-11-12,MIT,"XPath package for golang, supports HTML, XML, JSON document query and more"
+XML,antchfx/xmlquery,github.com/antchfx/xmlquery,go.mod,490,2026-11-08,MIT,xmlquery is Golang XPath package for XML query.
+Zero Trust,sigstore/cosign,github.com/sigstore/cosign/v3,go.mod,6486,2026-11-25,Apache-2.0,Code signing and transparency for containers and binaries
+Zero Trust,openziti/ziti,github.com/openziti/ziti/v2,go.mod,4518,2026-11-26,Apache-2.0,"The parent project for OpenZiti. Here you will find the executables for a fully zero-trust, programmable network @OpenZiti"
+Zero Trust,spiffe/spire,github.com/spiffe/spire,go.mod,2641,2026-11-28,Apache-2.0,The SPIFFE Runtime Environment

@@ -30,7 +30,19 @@ def token():
         return f.read().strip()
 
 
+def _hash(path):
+    import hashlib
+    with open(os.path.join(SITE, path), "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()[:8]
+
+
 def build_zip():
+    """Empaqueta site/ con index.html en la raíz y cache-busting por hash.
+
+    El Deployer sirve con max-age=14400 y Cloudflare cachea: sin `?v=<hash>`, un
+    cambio de CSS/JS no llega al visitante hasta 4 h después del deploy.
+    """
+    versions = {"styles.css": _hash("styles.css"), "app.js": _hash("app.js")}
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
         for base, dirs, files in os.walk(SITE):
@@ -40,7 +52,13 @@ def build_zip():
                     continue
                 full = os.path.join(base, name)
                 rel = os.path.relpath(full, SITE)
-                z.write(full, rel)
+                if rel == "index.html":
+                    html = open(full, encoding="utf-8").read()
+                    for asset, ver in versions.items():
+                        html = html.replace(f"./{asset}", f"./{asset}?v={ver}")
+                    z.writestr("index.html", html)
+                else:
+                    z.write(full, rel)
     return buf.getvalue()
 
 

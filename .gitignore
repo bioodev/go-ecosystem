@@ -4,3 +4,5 @@ __pycache__/
 site/preview.png
 *.zip
 monthly.log
+data/raw_candidates/
+enrich.log

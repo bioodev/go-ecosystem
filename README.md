@@ -98,6 +98,16 @@ Genera `data/candidates.csv` con repos de awesome-go, búsqueda de GitHub y mód
 proyectos insignia. Es una **lista de leads** (3.000+ filas), no el índice: incluye apps,
 tutoriales y repos que no son librerías. Se revisa a mano y se mueve lo que interese al seed.
 
+Enriquecimiento de awesome-go (filtra archivados, sin licencia, sin push en un año y <300 stars;
+lee el `go.mod` para obtener la ruta real del módulo):
+
+```bash
+python3 -u enrich_candidates.py --workers 8
+```
+
+Escribe `data/proposals.csv`. Sigue mezclando librerías con servidores y apps: la sección de
+awesome-go no distingue unos de otros, así que la decisión final es manual.
+
 ## Deploy
 
 El Deployer sirve el sitio en `/<slug>/`, así que **todas las rutas del HTML son relativas**
