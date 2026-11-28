@@ -1,4 +1,6 @@
 data/raw/
-dist/preview.png
 __pycache__/
 *.pyc
+site/preview.png
+*.zip
+monthly.log

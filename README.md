@@ -1,121 +1,213 @@
-# Stock de tecnología Go
+# Ecosistema Go — índice mantenido
 
-Índice local y reproducible de librerías, frameworks, bases de datos y servidores Go, con
-métricas de uso real, actividad y señales de riesgo. Genera una página HTML que abre con doble
-clic, sin servidor ni build.
+Sitio: **https://deployer.bioodev.work/go-stock/**
 
-## Cómo se usa
+Índice de librerías, frameworks, bases de datos y servidores Go con **uso real medido**, actividad,
+licencia y señales de riesgo. Se regenera con un script una vez al mes y se publica como sitio
+estático: HTML + CSS + JS + un `data.json`. Sin bundler, sin framework, sin base de datos.
 
-```bash
-cd /root/go-stock
-python3 collect.py        # APIs → data/raw/ (cacheado; primera vez ~6 min)
-python3 score.py          # data/raw/ → data/latest.json
-python3 build.py          # data/latest.json → dist/index.html
-xdg-open dist/index.html  # o abrir el archivo a mano
+## Por qué existe
+
+Go no publica descargas por módulo. No hay equivalente a npm o PyPI, así que las listas de
+«las más usadas» suelen ser opinión o estrellas de GitHub. Este índice usa `imported by` de
+pkg.go.dev (cuántos módulos importan el paquete) y lo cruza con actividad, contribuidores,
+releases y CVEs que afectan a la última versión.
+
+El objetivo no es rankear por popularidad sino **descartar proyectos muertos o débiles** y saber
+cuándo usar qué.
+
+## Cómo funciona
+
+```
+seed.yaml ──► collect.py ──► data/raw/*.json
+                                   │
+                                   ▼
+                              score.py ──► data/latest.json
+                                   │        data/history/YYYY-MM.json
+                                   ▼
+                              build.py ──► site/data.json
+                                   │
+                                   ▼
+                              deploy.py ──► deployer.bioodev.work/go-stock/
 ```
 
-Filtros por URL (útiles para compartir): `dist/index.html?tier=core&cat=database&q=sqlite`.
-
-## Qué mide y de dónde
-
-| Métrica | Fuente | Nota |
+| Paso | Qué hace | Coste |
 |---|---|---|
-| `imported_by` | pkg.go.dev («Imported by: N modules») | uso real; solo existe si el módulo es un paquete importable |
-| stars, forks, issues, licencia, push | GitHub REST | visibilidad y estado del repo |
-| contribuidores | GitHub REST (conteo por paginación) | no mide bus factor por sí solo |
-| commits 52 semanas | GitHub stats/participation | actividad sostenida, no picos |
-| release | GitHub releases + proxy.golang.org | última versión publicada |
-| CVEs | OSV.dev | **solo las que afectan la última versión** |
+| `collect.py` | GitHub REST (repo, contribuidores, releases, actividad), pkg.go.dev (`imported by`), proxy.golang.org, OSV | ~6 min la primera vez; después segundos por caché |
+| `score.py` | filtros duros + score 0-100 + snapshot mensual | instantáneo |
+| `build.py` | escribe `site/data.json` con deltas del mes anterior | instantáneo |
+| `deploy.py` | crea el sitio si falta, empaqueta, sube y **verifica** el resultado | segundos |
 
-**Lo que no existe:** descargas por módulo. Go no las publica; cualquier cifra de «descargas»
-para un módulo Go es inventada o de otro ecosistema. `deps.dev` tampoco sirve: su endpoint de
-dependents devuelve `404 version not found` para módulos Go (probado 2026-11-28).
+Caché: 24 h para GitHub y proxy, 30 días para `imported by`, 7 días para OSV. Una corrida
+interrumpida se reanuda con `--only <substring>`.
 
-## Criterios
+## Uso
 
-Filtros duros (tier `descartado`, con razones visibles):
+Requisitos: Python 3 con `requests` y `PyYAML`, token de GitHub en
+`~/.hermes/secrets/github-bioodev.env`, token del Deployer en `~/.hermes/secrets/deployer.token`.
 
-- repo archivado (salvo que el seed declare `moved_to`),
-- sin push hace más de 730 días **y** menos de 1.000 módulos que lo importen,
-- sin licencia (un `NOASSERTION` no es «sin licencia»: se marca `licencia: otra`).
+```bash
+./monthly.sh          # refresco completo: datos → score → JSON → deploy
+./preview.sh          # servidor local en http://127.0.0.1:8099/ (fetch necesita HTTP)
+python3 deploy.py     # solo publicar el JSON/HTML actual
+python3 -m unittest discover -s tests -v
+```
 
-Señales del score (0-100, pesos en `seed.yaml`): imported_by 30, stars 10, contribuidores 15,
-actividad 15, releases 10, presión de issues 10, CVEs 10.
+Un mes normal:
 
-Tiers: `core` (≥75), `estable` (≥55), `emergente` (≥35), `riesgo`, `descartado`.
+```bash
+cd /root/go-stock && ./monthly.sh
+```
 
-Decisiones deliberadas:
+Programado:
 
-- **Un push viejo con uso alto no es un proyecto muerto.** `google/uuid` (93.000 módulos) lleva
-  743 días sin push porque está terminado, no abandonado. Se marca «bajo mantenimiento».
-- **Un repo archivado puede estar movido.** `pocketbase/pocketbase` está archivado porque el
-  desarrollo se mudó a `ganigeorgiev.com/pocketbase/pocketbase`; el seed lo declara con
-  `moved_to` y el índice lo muestra como «movido», no como muerto.
-- **El score ordena, no decide.** La tabla muestra todas las métricas crudas para que un número
-  alto no esconda un riesgo.
+```cron
+0 4 1 * * cd /root/go-stock && ./monthly.sh >> monthly.log 2>&1
+```
 
 ## Añadir un módulo
 
 En `seed.yaml`:
 
 ```yaml
-- {module: github.com/foo/bar/v2, repo: foo/bar, category: http}
+- {module: github.com/foo/bar/v2, repo: foo/bar, category: http, notes: "para qué sirve"}
 ```
 
-- `module`: ruta de importación exacta (con `/v2`, `/v5`…).
+- `module`: ruta de importación exacta, con `/v2`, `/v5`, mayúsculas incluidas.
 - `repo`: `owner/repo` en GitHub.
-- `pkg_path`: opcional; si la raíz del módulo no es un paquete importable, apunta al subpaquete
-  que sí lo es. Sin esto, `imported_by` queda en `null` (p. ej. `prometheus/client_golang` →
-  `prometheus/client_golang/prometheus`).
+- `pkg_path`: opcional. Si la raíz del módulo no es un paquete importable (apps como rqlite,
+  SDKs multi-paquete como Temporal), apunta al subpaquete que sí lo es. Sin esto, `imported_by`
+  queda en `null`.
 
-Después: `collect.py --only foo/bar && score.py && build.py`.
+Después:
+
+```bash
+python3 collect.py --only foo/bar && python3 score.py && python3 build.py
+```
+
+Categorías disponibles en el bloque `categories` del mismo archivo.
 
 ## Descubrir candidatos
 
 ```bash
-python3 discover.py                          # awesome-go + búsqueda GitHub
-python3 discover.py --deps rqlite/rqlite     # + módulos que importa un proyecto
+python3 discover.py
+python3 discover.py --deps rqlite/rqlite --deps nalgeon/redka
 ```
 
-Genera `data/candidates.csv` (3.000+ filas). Es una **lista de leads**, no el índice: incluye
-apps, tutoriales y repos que no son librerías. Revisar y mover a mano los que interesen.
+Genera `data/candidates.csv` con repos de awesome-go, búsqueda de GitHub y módulos que importan
+proyectos insignia. Es una **lista de leads** (3.000+ filas), no el índice: incluye apps,
+tutoriales y repos que no son librerías. Se revisa a mano y se mueve lo que interese al seed.
 
-## Crecimiento
+## Deploy
 
-`data/history/YYYY-MM.json` guarda un snapshot por mes (stars, imported_by, contribuidores). A
-partir del segundo mes el HTML muestra el delta. El primer mes muestra «—» porque no hay contra
-qué comparar.
+El Deployer sirve el sitio en `/<slug>/`, así que **todas las rutas del HTML son relativas**
+(`./styles.css`, `./data.json`). El zip que sube `deploy.py` tiene `index.html` en la raíz, que es
+lo que exige el endpoint de upload.
 
-## Tests
+- Slug: `go-stock` (se crea solo la primera vez con `source_type=upload`).
+- Cada deploy crea una versión nueva; el Deployer conserva 5 y permite rollback.
+- `deploy.py` no confía en la respuesta del upload: después comprueba que `/<slug>/` responde 200,
+  que contiene el título y que `data.json` trae módulos.
 
-```bash
-python3 -m unittest discover -s tests -v
+## Datos
+
+| Métrica | Fuente | Nota |
+|---|---|---|
+| `imported_by` | pkg.go.dev | módulos que importan el paquete; uso real |
+| stars, forks, issues, licencia, push | GitHub REST | visibilidad y estado del repo |
+| contribuidores | GitHub REST | conteo por paginación |
+| commits 52 semanas | GitHub stats/participation | actividad sostenida |
+| release | GitHub releases + proxy.golang.org | última versión publicada |
+| CVEs | OSV.dev | solo las que afectan a la última versión |
+
+### Lo que este índice no puede decir
+
+- **Descargas.** No existen para módulos Go. Cualquier cifra de descargas es inventada o de otro
+  ecosistema.
+- **Rendimiento.** Mide salud del proyecto, no velocidad. Para eso hace falta benchmark propio.
+- **Tendencia con un solo mes.** El delta aparece desde el segundo snapshot mensual; el primer
+  mes muestra «—».
+- **Cobertura total.** 71 módulos curados, 3.225 candidatos sin revisar. No es «todo Go».
+
+### Lectura de señales
+
+- **`bajo mantenimiento`**: push antiguo pero uso alto (`google/uuid`, `gorilla/mux`). Librerías
+  terminadas, no abandonadas.
+- **`movido`**: repo archivado en GitHub con desarrollo en otra forja
+  (`pocketbase/pocketbase` → `ganigeorgiev.com`). Se enlaza al destino, no se descarta.
+- **`descartado`**: archivado, sin push >730 días con uso bajo, o sin licencia. Se conserva en el
+  índice con sus razones para poder explicar la ausencia.
+
+## Score
+
+Suma ponderada (pesos en `seed.yaml`, visibles en el sitio):
+
+| Señal | Peso |
+|---|---|
+| `imported_by` (log) | 30 |
+| stars (log) | 10 |
+| contribuidores | 15 |
+| actividad 52 semanas | 15 |
+| release dentro de 12 meses | 10 |
+| presión de issues | 10 |
+| CVEs de la última versión | 10 |
+
+Tiers: `core` ≥75, `estable` ≥55, `emergente` ≥35, `riesgo`, `descartado`.
+
+El score ordena, no decide: el sitio muestra todas las métricas crudas.
+
+## JSON
+
+`site/data.json`:
+
+```json
+{
+  "meta": {"generated_at": "...", "count": 71, "weights": {}, "thresholds": {}, "sources": []},
+  "items": [{
+    "module": "github.com/gin-gonic/gin",
+    "repo": "gin-gonic/gin",
+    "category": "http",
+    "tier": "core",
+    "score": 84.5,
+    "reasons": [],
+    "metrics": {"stars": 89616, "imported_by": 80811, "contributors": 543, "pushed_at": "..."},
+    "raw_flags": {"maintenance_low": false},
+    "delta": null
+  }]
+}
 ```
-
-Cubren: sano → core, archivado → descartado, push viejo con uso bajo → descartado, push viejo
-con uso alto → no descartado, sin licencia → descartado, métricas conservadas al descartar.
 
 ## Estructura
 
 ```
 seed.yaml          # verdad curada: módulos, categorías, pesos, umbrales
-collect.py         # recolección con caché (24 h GitHub, 30 d uso, 7 d OSV)
+collect.py         # recolección con caché y reanudación
 discover.py        # candidatos (awesome-go, GitHub search, go list -m all)
 score.py           # filtros duros + score + snapshot mensual
-build.py           # HTML zero-build con datos embebidos
-data/raw/          # caché por repo (no versionar)
+build.py           # genera site/data.json (con deltas)
+deploy.py          # publica y verifica en el Deployer
+monthly.sh         # collect + score + build + deploy
+preview.sh         # servidor local
+site/              # index.html + app.js + styles.css + data.json (artefacto)
+data/raw/          # caché (no versionado)
 data/latest.json   # resultado del score
-data/history/      # snapshots mensuales (versionar)
-dist/              # índice HTML + data.json
-tests/             # unittest
+data/history/      # un snapshot por mes (versionado)
+tests/             # unittest del scoring
 ```
 
-## Límites conocidos
+## Decisiones de diseño
 
-- Cobertura: 69 módulos curados; el universo de candidatos es 3.225 y crece. No es «todo Go».
-- `imported_by` mide módulos que importan el paquete, no personas ni empresas.
-- El score usa proxies (presión de issues, actividad por commits) y es discutible por diseño;
-  los pesos están a la vista para cambiarlos.
-- Las métricas son una foto: sin histórico no hay tendencia. El primer delta aparece al mes
-  siguiente.
-- No se ha medido rendimiento de ninguna librería; mide salud del proyecto, no velocidad.
+- **Buildless de verdad.** El sitio es una tabla con filtros; 7 KB de JS vanilla resuelven sin
+  bundler, sin dependencias y sin paso de compilación. Preact también habría funcionado, pero
+  añade una capa que aquí no compra nada.
+- **El JSON es el contrato.** El HTML no se regenera: se cambia `data.json` y el sitio queda
+  actualizado. Eso permite reemplazar el front sin tocar el pipeline.
+- **Sin analytics, sin cookies, sin fuentes externas.** Todo se sirve desde el mismo origen.
+- **Git commitea el resultado, no el caché.** `data/history/` y `site/data.json` quedan
+  versionados; `data/raw/` no.
+
+## Tests
+
+`python3 -m unittest discover -s tests` cubre: sano → core, archivado → descartado, push viejo
+con uso bajo → descartado, push viejo con uso alto → no descartado, sin licencia → descartado,
+métricas conservadas al descartar.

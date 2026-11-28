@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:04:17.335644+00:00",
+ "generated_at": "2026-11-28T14:24:34.384941+00:00",
  "source": "collect.py → GitHub API, pkg.go.dev, proxy.golang.org, OSV",
  "weights": {
   "imported_by": 30,
@@ -2742,8 +2742,8 @@
     "moved_to": null,
     "archived": false,
     "osv_affecting_latest": 0,
-    "age_days": 3028,
-    "stars_per_year": 674.7
+    "age_days": 3029,
+    "stars_per_year": 674.4
    },
    "raw_flags": {
     "usage_error": null,

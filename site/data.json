@@ -1,24 +1,36 @@
 {
- "generated_at": "2026-11-28T14:04:17.335644+00:00",
- "source": "collect.py → GitHub API, pkg.go.dev, proxy.golang.org, OSV",
- "weights": {
-  "imported_by": 30,
-  "stars": 10,
-  "contributors": 15,
-  "activity": 15,
-  "releases": 10,
-  "issues": 10,
-  "vulnerabilities": 10
+ "meta": {
+  "generated_at": "2026-11-28T14:24:34.384941+00:00",
+  "count": 71,
+  "weights": {
+   "imported_by": 30,
+   "stars": 10,
+   "contributors": 15,
+   "activity": 15,
+   "releases": 10,
+   "issues": 10,
+   "vulnerabilities": 10
+  },
+  "thresholds": {
+   "stale_push_days": 730,
+   "dead_no_release_days": 180,
+   "core": 75,
+   "stable": 55,
+   "emerging": 35,
+   "imported_by_core": 1000
+  },
+  "sources": [
+   "GitHub REST API",
+   "pkg.go.dev (imported by)",
+   "proxy.golang.org",
+   "OSV.dev"
+  ],
+  "notes": [
+   "Go no publica descargas por módulo; el uso se mide con imported by.",
+   "Un push antiguo con uso alto se marca 'bajo mantenimiento', no 'muerto'.",
+   "Un repo archivado puede estar movido de forja; se marca 'movido'."
+  ]
  },
- "thresholds": {
-  "stale_push_days": 730,
-  "dead_no_release_days": 180,
-  "core": 75,
-  "stable": 55,
-  "emerging": 35,
-  "imported_by_core": 1000
- },
- "count": 71,
  "items": [
   {
    "module": "google.golang.org/grpc",
@@ -2802,8 +2814,8 @@
     "moved_to": null,
     "archived": false,
     "osv_affecting_latest": 0,
-    "age_days": 3028,
-    "stars_per_year": 674.7
+    "age_days": 3029,
+    "stars_per_year": 674.4
    },
    "raw_flags": {
     "usage_error": null,

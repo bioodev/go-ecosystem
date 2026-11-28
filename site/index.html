@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecosistema Go — stock de librerías y frameworks</title>
+<meta name="description" content="Índice mantenido de librerías, frameworks y bases de datos Go con uso real (imported by), actividad, licencia y señales de riesgo.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">índice mantenido · datos abiertos</p>
+    <h1>Ecosistema Go</h1>
+    <p class="lede">Qué librerías, frameworks y bases de datos se usan de verdad, cuáles siguen vivos
+      y cuáles conviene evitar. Sin descargas inventadas: uso real medido por módulos que importan
+      cada paquete.</p>
+    <p class="stamp">Actualizado <span id="generated">—</span> · <span id="total">—</span> módulos</p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" id="top-panel">
+    <div class="panel-head">
+      <h2>Los más usados</h2>
+      <p>Top 10 por <code>imported by</code>: cuántos módulos importan el paquete.</p>
+    </div>
+    <div class="bars" id="bars"></div>
+  </section>
+
+  <section class="controls" aria-label="Filtros">
+    <label class="sr-only" for="q">Buscar</label>
+    <input id="q" type="search" placeholder="Buscar módulo, repo o nota…" autocomplete="off">
+    <label class="sr-only" for="cat">Categoría</label>
+    <select id="cat"><option value="">Todas las categorías</option></select>
+    <label class="sr-only" for="tier">Tier</label>
+    <select id="tier">
+      <option value="">Todos los tiers</option>
+      <option value="core">core</option>
+      <option value="estable">estable</option>
+      <option value="emergente">emergente</option>
+      <option value="riesgo">riesgo</option>
+      <option value="descartado">descartado</option>
+    </select>
+    <label class="sr-only" for="sort">Orden</label>
+    <select id="sort">
+      <option value="score">Ordenar por score</option>
+      <option value="imported_by">Imported by</option>
+      <option value="stars">Stars</option>
+      <option value="contributors">Contribuidores</option>
+      <option value="pushed_at">Último push</option>
+    </select>
+    <span class="count" id="count" aria-live="polite"></span>
+  </section>
+
+  <section class="table-wrap">
+    <table id="table">
+      <thead>
+        <tr>
+          <th data-k="module">Módulo</th>
+          <th data-k="category">Categoría</th>
+          <th data-k="tier">Tier</th>
+          <th data-k="score" class="num">Score</th>
+          <th data-k="imported_by" class="num">Imported by</th>
+          <th class="num">Δ mes</th>
+          <th data-k="stars" class="num">Stars</th>
+          <th data-k="contributors" class="num">Contrib.</th>
+          <th data-k="pushed_at">Push</th>
+          <th>Señales</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <section class="panel">
+    <details>
+      <summary>Metodología y límites</summary>
+      <div class="method">
+        <p><strong>Qué mide.</strong> <code>imported by</code> viene de pkg.go.dev (módulos que
+          importan el paquete). Stars, forks, issues, licencia y último push, de la API de GitHub.
+          Contribuidores por paginación. La actividad son commits de las últimas 52 semanas.
+          Los CVEs son los que afectan a la última versión, consultados en OSV.</p>
+        <p><strong>Qué no mide.</strong> Go no publica descargas por módulo: no existe el
+          equivalente a npm o PyPI. Cualquier cifra de «descargas» para un módulo Go es inventada
+          o de otro ecosistema. Tampoco mide rendimiento: mide salud y adopción del proyecto.</p>
+        <p><strong>Lectura de las señales.</strong> Un push antiguo con uso alto no es abandono:
+          <code>google/uuid</code> lleva dos años sin commits porque está terminado. Se marca
+          «bajo mantenimiento». Un repo archivado puede haberse mudado de forja: se marca
+          «movido» y se enlaza al destino.</p>
+        <p><strong>Score.</strong> Suma ponderada de uso (30), stars (10), contribuidores (15),
+          actividad (15), releases (10), presión de issues (10) y CVEs (10). Ordena, no decide:
+          todas las métricas crudas quedan a la vista.</p>
+        <p id="weights" class="fine"></p>
+      </div>
+    </details>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Generado por un pipeline local (<code>collect → score → build</code>) que se ejecuta una vez
+      al mes. Datos de GitHub, pkg.go.dev, proxy.golang.org y OSV.</p>
+    <p class="fine">Sin cookies, sin analytics, sin fuentes externas. El JSON completo está en
+      <a href="./data.json">data.json</a>.</p>
+  </div>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>
