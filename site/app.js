@@ -117,19 +117,19 @@ function render() {
         ? `<span class="fine"> · ${esc(m.latest_release)}</span>`
         : "";
       return `<tr>
-        <td>
+        <td class="cell-mod" data-label="Módulo">
           <div class="mod"><a href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(i.module)}</a>${release}</div>
           <div class="notes">${esc(i.notes || "")}</div>
         </td>
-        <td><span class="cat">${esc(i.category || "—")}</span></td>
-        <td><span class="${tierClass(i.tier)}">${esc(i.tier)}</span></td>
-        <td class="num">${i.score == null ? "—" : i.score}</td>
-        <td class="num">${fmt(m.imported_by)}</td>
-        <td class="num">${delta(i)}</td>
-        <td class="num">${fmt(m.stars)}</td>
-        <td class="num">${fmt(m.contributors)}</td>
-        <td>${m.pushed_at ? m.pushed_at.slice(0, 10) : "—"}</td>
-        <td>${signals(i)}</td>
+        <td data-label="Categoría"><span class="cat">${esc(i.category || "—")}</span></td>
+        <td data-label="Tier"><span class="${tierClass(i.tier)}">${esc(i.tier)}</span></td>
+        <td class="num" data-label="Score">${i.score == null ? "—" : i.score}</td>
+        <td class="num" data-label="Imported by">${fmt(m.imported_by)}</td>
+        <td class="num" data-label="Δ mes">${delta(i)}</td>
+        <td class="num" data-label="Stars">${fmt(m.stars)}</td>
+        <td class="num" data-label="Contribuidores">${fmt(m.contributors)}</td>
+        <td data-label="Último push">${m.pushed_at ? m.pushed_at.slice(0, 10) : "—"}</td>
+        <td class="cell-signals" data-label="Señales">${signals(i)}</td>
       </tr>`;
     })
     .join("");
