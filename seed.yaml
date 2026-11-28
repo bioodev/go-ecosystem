@@ -126,6 +126,347 @@ modules:
   - {module: github.com/zendev-sh/zenflow, repo: zendev-sh/zenflow, category: workflow, notes: "orquestación multiagente con workflows YAML"}
   - {module: github.com/segmentio/kafka-go, repo: segmentio/kafka-go, category: workflow, notes: "cliente Kafka sin cgo"}
 
+# Dos escalas: una librería se mide por uso (imported_by); una app/servidor no es
+# importable, así que se mide por tracción y salud del proyecto.
+  - {module: github.com/asynkron/protoactor-go, repo: asynkron/protoactor-go, category: workflow, notes: "Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin"}
+  - {module: ergo.services/ergo, repo: ergo-services/ergo, category: workflow, notes: "An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired "}
+  - {module: github.com/ollama/ollama, repo: jmorganca/ollama, category: ai, notes: "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."}
+  - {module: github.com/mudler/LocalAI, repo: mudler/LocalAI, category: ai, notes: "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No "}
+  - {module: github.com/tmc/langchaingo, repo: tmc/langchaingo, category: ai, notes: "LangChain for Go, the easiest way to write LLM-based programs in Go"}
+  - {module: github.com/mark3labs/mcp-go, repo: mark3labs/mcp-go, category: ai, notes: "A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM application"}
+  - {module: trpc.group/trpc-go/trpc-agent-go, repo: trpc-group/trpc-agent-go, category: ai, notes: "A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, eva"}
+  - {module: github.com/enterpilot/gomodel, repo: ENTERPILOT/GoModel, category: ai, notes: "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API"}
+  - {module: github.com/philippgille/chromem-go, repo: philippgille/chromem-go, category: ai, notes: "Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with"}
+  - {module: github.com/casbin/casbin/v3, repo: hsluoyz/casbin, category: auth, notes: "Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC."}
+  - {module: github.com/authzed/spicedb, repo: authzed/spicedb, category: auth, notes: "Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization da"}
+  - {module: github.com/openfga/openfga, repo: openfga/openfga, category: auth, notes: "A high-performance and flexible authorization/permission engine built for developers and inspired by Google Za"}
+  - {module: golang.org/x/oauth2, repo: golang/oauth2, category: auth, notes: "Go OAuth2"}
+  - {module: github.com/ory/keto, repo: ory/keto, category: auth, notes: "The most scalable and customizable permission server on the market. Fix your slow or broken permission system "}
+  - {module: github.com/aarondl/authboss/v3, repo: volatiletech/authboss, category: auth, notes: "The boss of http auth."}
+  - {module: github.com/ethereum/go-ethereum, repo: ethereum/go-ethereum, category: other, notes: "Go implementation of the Ethereum protocol"}
+  - {module: github.com/ipfs/kubo, repo: ipfs/kubo, category: other, notes: "IPFS implementation in Go: a daemon that stores and serves content-addressed data, with a CLI, HTTP Gateway, a"}
+  - {module: github.com/lightningnetwork/lnd, repo: lightningnetwork/lnd, category: other, notes: "Lightning Network Daemon ⚡️"}
+  - {module: github.com/cosmos/cosmos-sdk, repo: cosmos/cosmos-sdk, category: other, notes: "Framework for building performant, customizable blockchains with native interoperability"}
+  - {module: github.com/tendermint/tendermint, repo: tendermint/tendermint, category: other, notes: "⟁ Tendermint Core (BFT Consensus) in Go"}
+  - {module: github.com/gagliardetto/solana-go, repo: gagliardetto/solana-go, category: other, notes: "Go SDK library and RPC client for the Solana Blockchain"}
+  - {module: github.com/gnolang/gno, repo: gnolang/gno, category: other, notes: "Gno: An interpreted, stack-based Go virtual machine to build succinct and composable apps + gno.land: a blockc"}
+  - {module: gopkg.in/telebot.v4, repo: tucnak/telebot, category: api-client, notes: "Telebot is a Telegram bot framework in Go."}
+  - {module: github.com/air-verse/air, repo: cosmtrek/air, category: tooling, notes: "☁️ Live reload for Go apps"}
+  - {module: github.com/go-task/task/v3, repo: go-task/task, category: tooling, notes: "A fast, cross-platform build tool inspired by Make, designed for modern workflows."}
+  - {module: github.com/magefile/mage, repo: magefile/mage, category: tooling, notes: "a Make/rake-like dev tool using Go"}
+  - {module: github.com/golangci/golangci-lint/v2, repo: golangci/golangci-lint, category: tooling, notes: "Fast linters runner for Go"}
+  - {module: github.com/mgechev/revive, repo: mgechev/revive, category: tooling, notes: "🔥 Fast, strict, configurable, extensible, and beautiful linter for Go"}
+  - {module: github.com/charmbracelet/vhs, repo: charmbracelet/vhs, category: cli, notes: "Your CLI home video recorder 📼"}
+  - {module: github.com/antonmedv/fx, repo: antonmedv/fx, category: cli, notes: "Terminal JSON viewer & processor"}
+  - {module: charm.land/bubbles/v2, repo: charmbracelet/bubbles, category: cli, notes: "TUI components for Bubble Tea 🫧"}
+  - {module: src.elv.sh, repo: elves/elvish, category: cli, notes: "Powerful scripting language & versatile interactive shell"}
+  - {module: github.com/pterm/pterm, repo: pterm/pterm, category: cli, notes: "✨ PTerm is a modern Go module to easily beautify console output. Featuring charts, progressbars, tables, trees"}
+  - {module: github.com/nsf/termbox-go, repo: nsf/termbox-go, category: cli, notes: "Pure Go termbox implementation"}
+  - {module: github.com/schollz/progressbar/v3, repo: schollz/progressbar, category: cli, notes: "A really basic thread-safe progress bar for Golang applications"}
+  - {module: charm.land/glamour/v2, repo: charmbracelet/glamour, category: cli, notes: "Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️"}
+  - {module: github.com/alecthomas/kingpin/v2, repo: alecthomas/kingpin, category: cli, notes: "CONTRIBUTIONS ONLY: A Go (golang) command line and flag parser"}
+  - {module: github.com/guptarohit/asciigraph, repo: guptarohit/asciigraph, category: cli, notes: "Go package to make lightweight ASCII line graph ╭┈╯ in command line apps with no other dependencies."}
+  - {module: github.com/dnote/dnote, repo: dnote/dnote, category: cli, notes: "A simple command line notebook"}
+  - {module: github.com/mum4k/termdash, repo: mum4k/termdash, category: cli, notes: "Terminal based dashboard."}
+  - {module: github.com/joho/godotenv, repo: joho/godotenv, category: config, notes: "A Go port of Ruby's dotenv library (Loads environment variables from .env files)"}
+  - {module: github.com/bytedance/sonic, repo: bytedance/sonic, category: config, notes: "A blazingly fast JSON serializing & deserializing library"}
+  - {module: github.com/caarlos0/env/v11, repo: caarlos0/env, category: config, notes: "A simple, zero-dependencies library to parse environment variables into structs"}
+  - {module: unknwon.dev/ini/v2, repo: go-ini/ini, category: config, notes: "Package ini provides INI file read and write functionality in Go"}
+  - {module: github.com/harness/gitness, repo: drone/drone, category: tooling, notes: "Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hoste"}
+  - {module: go.woodpecker-ci.org/woodpecker/v3, repo: woodpecker-ci/woodpecker, category: tooling, notes: "Woodpecker is a simple, yet powerful CI/CD engine with great extensibility."}
+  - {module: github.com/ovh/cds, repo: ovh/cds, category: tooling, notes: "Enterprise-Grade Continuous Delivery & DevOps Automation Open Source Platform"}
+  - {module: github.com/raviqqe/muffet/v2, repo: raviqqe/muffet, category: tooling, notes: "Fast website link checker in Go"}
+  - {module: github.com/blevesearch/bleve/v2, repo: blevesearch/bleve, category: utils, notes: "A modern text/numeric/geo-spatial/vector indexing library for go"}
+  - {module: github.com/hatchet-dev/hatchet, repo: hatchet-dev/hatchet, category: utils, notes: "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"}
+  - {module: github.com/Workiva/go-datastructures, repo: Workiva/go-datastructures, category: utils, notes: "A collection of useful, performant, and threadsafe Go datastructures."}
+  - {module: github.com/deckarep/golang-set/v3, repo: deckarep/golang-set, category: utils, notes: "A simple, battle-tested and generic set type for the Go language. Trusted by GoogleCloudPlatform, Docker, 1Pas"}
+  - {module: github.com/prometheus/prometheus, repo: prometheus/prometheus, category: database, notes: "The Prometheus monitoring system and time series database."}
+  - {module: github.com/milvus-io/milvus, repo: milvus-io/milvus, category: database, notes: "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search"}
+  - {module: github.com/pingcap/tidb, repo: pingcap/tidb, category: database, notes: "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for trans"}
+  - {module: github.com/cockroachdb/cockroach, repo: cockroachdb/cockroach, category: database, notes: "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and"}
+  - {module: github.com/influxdata/influxdb/v2, repo: influxdb/influxdb, category: database, notes: "Scalable datastore for metrics, events, and real-time analytics"}
+  - {module: github.com/dgraph-io/dgraph/v25, repo: dgraph-io/dgraph, category: database, notes: "high-performance graph database for real-time use cases"}
+  - {module: vitess.io/vitess, repo: youtube/vitess, category: database, notes: "Vitess is a database clustering system for horizontal scaling of MySQL."}
+  - {module: github.com/golang-migrate/migrate/v4, repo: golang-migrate/migrate, category: database, notes: "Database migrations. CLI and Golang library."}
+  - {module: github.com/VictoriaMetrics/VictoriaMetrics, repo: VictoriaMetrics/VictoriaMetrics, category: database, notes: "VictoriaMetrics: fast, cost-effective monitoring solution and time series database"}
+  - {module: github.com/bytebase/bytebase, repo: bytebase/bytebase, category: database, notes: "Database governance built for humans and agents — controlling changes and access across every major database."}
+  - {module: github.com/sosedoff/pgweb, repo: sosedoff/pgweb, category: database, notes: "Cross-platform client for PostgreSQL databases"}
+  - {module: github.com/codenotary/immudb, repo: codenotary/immudb, category: database, notes: "immudb - immutable database based on zero trust, SQL/Key-Value/Document model, tamperproof, data change histor"}
+  - {module: github.com/allegro/bigcache/v3, repo: allegro/bigcache, category: database, notes: "Efficient cache for gigabytes of data written in Go."}
+  - {module: github.com/amacneil/dbmate/v2, repo: amacneil/dbmate, category: database, notes: "🚀 A lightweight, framework-agnostic database migration tool."}
+  - {module: github.com/dgraph-io/ristretto/v2, repo: dgraph-io/ristretto, category: database, notes: "A high performance memory-bound Go cache"}
+  - {module: github.com/go-mysql-org/go-mysql, repo: siddontang/go-mysql, category: database, notes: "a powerful mysql toolset with Go"}
+  - {module: github.com/rosedblabs/rosedb/v2, repo: roseduan/rosedb, category: database, notes: "Lightweight, fast and reliable key/value storage engine based on Bitcask."}
+  - {module: github.com/tidwall/buntdb, repo: tidwall/buntdb, category: database, notes: "BuntDB is an embeddable, in-memory key/value database for Go with custom indexing and geospatial support"}
+  - {module: github.com/prest/prest/v2, repo: prest/prest, category: database, notes: "Instant REST and MCP APIs for PostgreSQL and MySQL, on existing or new databases. CRUD, custom SQL routes, aut"}
+  - {module: github.com/xo/dbtpl, repo: knq/xo, category: database, notes: "Command line tool to generate idiomatic Go code for SQL databases supporting PostgreSQL, MySQL, SQLite, Oracle"}
+  - {module: github.com/go-jet/jet/v2, repo: go-jet/jet, category: database, notes: "Type safe SQL builder with code generation and automatic query result data mapping"}
+  - {module: github.com/nutsdb/nutsdb, repo: xujiajun/nutsdb, category: database, notes: "A simple, fast, embeddable, persistent key/value store written in pure Go. It supports fully serializable tran"}
+  - {module: github.com/rubenv/sql-migrate, repo: rubenv/sql-migrate, category: database, notes: "SQL schema migration tool for Go."}
+  - {module: github.com/lindb/lindb, repo: lindb/lindb, category: database, notes: "LinDB is a scalable, high performance, high availability distributed time series database."}
+  - {module: github.com/maypok86/otter/v2, repo: maypok86/otter, category: database, notes: "A high performance caching library for Go"}
+  - {module: github.com/doug-martin/goqu/v9, repo: doug-martin/goqu, category: database, notes: "SQL builder and query library for golang"}
+  - {module: github.com/VictoriaMetrics/fastcache, repo: VictoriaMetrics/fastcache, category: database, notes: "Fast thread-safe inmemory cache for big number of entries in Go. Minimizes GC overhead"}
+  - {module: github.com/lotusdblabs/lotusdb/v2, repo: flower-corp/lotusdb, category: database, notes: "Most advanced key-value database written in Go, extremely fast, compatible with LSM tree and B+ tree."}
+  - {module: github.com/CovenantSQL/CovenantSQL, repo: CovenantSQL/CovenantSQL, category: database, notes: "A decentralized, trusted, high performance, SQL database with blockchain features"}
+  - {module: github.com/contentsquare/chproxy, repo: Vertamedia/chproxy, category: database, notes: "Open-Source ClickHouse http proxy and load balancer"}
+  - {module: github.com/cybertec-postgresql/pg_timetable, repo: cybertec-postgresql/pg_timetable, category: database, notes: "pg_timetable: Advanced scheduling for PostgreSQL"}
+  - {module: github.com/skeema/skeema, repo: skeema/skeema, category: database, notes: "Declarative pure-SQL schema management for MySQL and MariaDB"}
+  - {module: github.com/akrylysov/pogreb, repo: akrylysov/pogreb, category: database, notes: "Embedded key-value store for read-heavy workloads written in Go"}
+  - {module: github.com/jellydator/ttlcache/v3, repo: jellydator/ttlcache, category: database, notes: "An in-memory cache with item expiration and generics"}
+  - {module: github.com/viccon/sturdyc, repo: viccon/sturdyc, category: database, notes: "A caching library with advanced concurrency features designed to make I/O heavy applications robust and highly"}
+  - {module: github.com/go-gormigrate/gormigrate/v2, repo: go-gormigrate/gormigrate, category: database, notes: "Minimalistic database migration helper for Gorm ORM"}
+  - {module: github.com/linkedin/goavro/v2, repo: linkedin/goavro, category: database, notes: "Goavro is a library that encodes and decodes Avro data."}
+  - {module: github.com/krotik/eliasdb, repo: krotik/eliasdb, category: database, notes: "EliasDB a graph-based database."}
+  - {module: github.com/couchbase/moss, repo: couchbase/moss, category: database, notes: "moss - a simple, fast, ordered, persistable, key-val storage library for golang"}
+  - {module: github.com/liweiyi88/onedump, repo: liweiyi88/onedump, category: database, notes: "Effortless database administration tool"}
+  - {module: github.com/go-sql-driver/mysql, repo: go-sql-driver/mysql, category: database, notes: "Go MySQL Driver is a MySQL driver for Go's (golang) database/sql package"}
+  - {module: github.com/cayleygraph/cayley, repo: google/cayley, category: database, notes: "An open-source graph database"}
+  - {module: github.com/lib/pq, repo: lib/pq, category: database, notes: "Go PostgreSQL driver for database/sql"}
+  - {module: go.mongodb.org/mongo-driver/v2, repo: mongodb/mongo-go-driver, category: database, notes: "The Official Golang driver for MongoDB"}
+  - {module: github.com/elastic/go-elasticsearch/v9, repo: elastic/go-elasticsearch, category: database, notes: "The official Go client for Elasticsearch"}
+  - {module: github.com/dromara/carbon/v2, repo: dromara/carbon, category: utils, notes: "A simple, semantic and developer-friendly  time  package for golang"}
+  - {module: github.com/jinzhu/now, repo: jinzhu/now, category: utils, notes: "Now is a time toolkit for golang"}
+  - {module: github.com/zeromicro/go-zero, repo: tal-tech/go-zero, category: workflow, notes: "A cloud-native Go microservices framework with cli tool for productivity."}
+  - {module: github.com/go-kratos/kratos/v3, repo: go-kratos/kratos, category: workflow, notes: "Your ultimate Go microservices framework for the cloud-native era."}
+  - {module: go-micro.dev/v6, repo: micro/go-micro, category: workflow, notes: "A framework for agents, tools and services"}
+  - {module: github.com/nats-io/nats-server/v2, repo: nats-io/nats-server, category: workflow, notes: "High-Performance server for NATS.io, the cloud and edge native messaging system."}
+  - {module: github.com/hashicorp/raft, repo: hashicorp/raft, category: workflow, notes: "Golang implementation of the Raft consensus protocol"}
+  - {module: github.com/smallnest/rpcx, repo: smallnest/rpcx, category: workflow, notes: "Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it."}
+  - {module: github.com/cloudwego/kitex, repo: cloudwego/kitex, category: workflow, notes: "Go RPC framework with high-performance and strong-extensibility for building micro-services."}
+  - {module: github.com/luraproject/lura/v3, repo: luraproject/lura, category: workflow, notes: "Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation"}
+  - {module: github.com/anacrolix/torrent, repo: anacrolix/torrent, category: workflow, notes: "Full-featured BitTorrent client package and utilities"}
+  - {module: github.com/emitter-io/emitter, repo: emitter-io/emitter, category: workflow, notes: "High performance, distributed and low latency publish-subscribe platform."}
+  - {module: github.com/chrislusf/gleam, repo: chrislusf/gleam, category: workflow, notes: "Fast, efficient, and scalable distributed map/reduce system, DAG execution, in memory or on disk, written in p"}
+  - {module: d7y.io/dragonfly/v2, repo: dragonflyoss/Dragonfly2, category: workflow, notes: "Delivers efficient, stable, and secure data distribution and acceleration powered by P2P technology, with an o"}
+  - {module: github.com/golang/vscode-go, repo: golang/vscode-go, category: tooling, notes: "Go extension for Visual Studio Code"}
+  - {module: github.com/axllent/mailpit, repo: axllent/mailpit, category: email, notes: "An email and SMTP testing tool with API for developers"}
+  - {module: github.com/foxcpp/maddy, repo: foxcpp/maddy, category: email, notes: "✉️ Composable all-in-one mail server."}
+  - {module: github.com/mjl-/mox, repo: mjl-/mox, category: email, notes: "modern full-featured open source secure mail server for low-maintenance self-hosted email"}
+  - {module: github.com/dunglas/frankenphp, repo: dunglas/frankenphp, category: scripting, notes: "🧟 The modern PHP app server"}
+  - {module: github.com/expr-lang/expr, repo: antonmedv/expr, category: scripting, notes: "Expression language and expression evaluation for Go"}
+  - {module: github.com/dop251/goja, repo: dop251/goja, category: scripting, notes: "ECMAScript/JavaScript engine in pure Go"}
+  - {module: github.com/yuin/gopher-lua, repo: yuin/gopher-lua, category: scripting, notes: "GopherLua: VM and compiler for Lua in Go"}
+  - {module: github.com/d5/tengo/v2, repo: d5/tengo, category: scripting, notes: "A fast script language for Go"}
+  - {module: github.com/Shopify/go-lua, repo: Shopify/go-lua, category: scripting, notes: "A Lua VM in Go"}
+  - {module: github.com/junegunn/fzf, repo: junegunn/fzf, category: files, notes: ":cherry_blossom: A command-line fuzzy finder"}
+  - {module: github.com/pdfcpu/pdfcpu, repo: pdfcpu/pdfcpu, category: files, notes: "PDF tooling for Go and the command line."}
+  - {module: github.com/spf13/afero, repo: spf13/afero, category: files, notes: "The Universal Filesystem Abstraction for Go"}
+  - {module: github.com/dundee/gdu/v6, repo: dundee/gdu, category: files, notes: "Fast disk usage analyzer with console interface written in Go"}
+  - {module: github.com/SebastiaanKlippert/go-wkhtmltopdf, repo: SebastiaanKlippert/go-wkhtmltopdf, category: files, notes: "Golang commandline wrapper for wkhtmltopdf"}
+  - {module: github.com/achannarasappa/ticker/v5, repo: achannarasappa/ticker, category: finance, notes: "Track stocks, crypto, and derivatives prices and positions in real time from your terminal"}
+  - {module: github.com/samber/mo, repo: samber/mo, category: utils, notes: "🦄  Monads and popular FP abstractions, powered by Go 1.18+ Generics (Option, Result, Either...)"}
+  - {module: github.com/go-vgo/robotgo, repo: go-vgo/robotgo, category: desktop, notes: "RobotGo, Go Native cross-platform RPA, GUI automation, Auto test and Computer use  @vcaesar"}
+  - {module: github.com/maxence-charriere/go-app/v11, repo: murlokswarm/app, category: desktop, notes: "A package to build progressive web apps with Go programming language and WebAssembly."}
+  - {module: github.com/hajimehoshi/ebiten/v2, repo: hajimehoshi/ebiten, category: media, notes: "A dead simple 2D game engine for Go"}
+  - {module: github.com/lonng/nano, repo: lonng/nano, category: media, notes: "Lightweight, facility, high performance golang based game server framework"}
+  - {module: github.com/g3n/engine, repo: g3n/engine, category: media, notes: "Go 3D Game Engine (http://g3n.rocks)"}
+  - {module: github.com/oapi-codegen/oapi-codegen/v2, repo: deepmap/oapi-codegen, category: tooling, notes: "Generate Go client and server boilerplate from OpenAPI 3 specifications"}
+  - {module: github.com/ahmetb/go-linq/v5, repo: ahmetalpbalkan/go-linq, category: tooling, notes: ".NET LINQ capabilities in Go"}
+  - {module: github.com/dave/jennifer, repo: dave/jennifer, category: tooling, notes: "Jennifer is a code generator for Go"}
+  - {module: github.com/tidwall/tile38, repo: tidwall/tile38, category: geo, notes: "Real-time Geospatial and Geofencing"}
+  - {module: github.com/gopherjs/gopherjs, repo: gopherjs/gopherjs, category: tooling, notes: "A compiler from Go to JavaScript for running Go code in a browser"}
+  - {module: github.com/cweill/gotests, repo: cweill/gotests, category: tooling, notes: "Automatically generate Go test boilerplate from your source code."}
+  - {module: github.com/go-swagger/go-swagger, repo: go-swagger/go-swagger, category: tooling, notes: "Swagger 2.0 implementation for go"}
+  - {module: github.com/ofabry/go-callvis, repo: TrueFurby/go-callvis, category: tooling, notes: "Visualize call graph of a Go program using Graphviz"}
+  - {module: loov.dev/lensm, repo: loov/lensm, category: tooling, notes: "Assembly and source viewer with goodies."}
+  - {module: github.com/panjf2000/ants/v2, repo: panjf2000/ants, category: utils, notes: "🐜🐜🐜 ants is the most powerful and reliable pooling solution for Go."}
+  - {module: github.com/sourcegraph/conc, repo: sourcegraph/conc, category: utils, notes: "Better structured concurrency for go"}
+  - {module: github.com/arduino/arduino-cli, repo: arduino/arduino-cli, category: other, notes: "Arduino command line tool"}
+  - {module: gocv.io/x/gocv, repo: hybridgroup/gocv, category: media, notes: "Go package for computer vision using OpenCV 4 and beyond. Includes support for DNN, CUDA, OpenCV Contrib, and "}
+  - {module: github.com/sensepost/gowitness, repo: sensepost/gowitness, category: media, notes: "🔍 gowitness - a golang, web screenshot utility using Chrome Headless"}
+  - {module: github.com/anthonynsimon/bild, repo: anthonynsimon/bild, category: media, notes: "Image processing algorithms in pure Go"}
+  - {module: github.com/cshum/imagor, repo: cshum/imagor, category: media, notes: "Fast, secure image processing server and Go library, using libvips"}
+  - {module: github.com/tidwall/gjson, repo: tidwall/gjson, category: serialization, notes: "Get JSON values quickly - JSON parser for Go"}
+  - {module: github.com/go-co-op/gocron/v2, repo: go-co-op/gocron, category: cache, notes: "Easy and fluent Go cron scheduling. This is a fork from https://github.com/jasonlvhit/gocron"}
+  - {module: github.com/gorse-io/gorse, repo: gorse-io/gorse, category: ai, notes: "AI powered open source recommender system engine supports classical/LLM rankers and multimodal content via emb"}
+  - {module: github.com/otiai10/gosseract/v2, repo: otiai10/gosseract, category: ai, notes: "Go package for OCR (Optical Character Recognition), by using Tesseract C++ library"}
+  - {module: github.com/IBM/sarama, repo: Shopify/sarama, category: cache, notes: "Sarama is a Go library for Apache Kafka."}
+  - {module: github.com/centrifugal/centrifugo/v6, repo: centrifugal/centrifugo, category: cache, notes: "Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Abl"}
+  - {module: github.com/appleboy/gorush, repo: appleboy/gorush, category: cache, notes: "A push notification server written in Go (Golang)."}
+  - {module: github.com/dunglas/mercure, repo: dunglas/mercure, category: cache, notes: "🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications"}
+  - {module: github.com/confluentinc/confluent-kafka-go/v2, repo: confluentinc/confluent-kafka-go, category: cache, notes: "Confluent's Apache Kafka Golang client"}
+  - {module: github.com/xuri/excelize/v2, repo: xuri/excelize, category: files, notes: "Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets"}
+  - {module: github.com/unidoc/unioffice/v2, repo: unidoc/unioffice, category: files, notes: "Pure go library for creating and processing Office Word (.docx), Excel (.xlsx) and Powerpoint (.pptx) document"}
+  - {module: github.com/YOUR-USER-OR-ORG-NAME/YOUR-REPO-NAME, repo: golang-standards/project-layout, category: utils, notes: "Standard Go Project Layout"}
+  - {module: github.com/TwiN/gatus/v5, repo: TwinProduction/gatus, category: utils, notes: "Automated developer-oriented status page with alerting and incident support"}
+  - {module: github.com/shirou/gopsutil/v4, repo: shirou/gopsutil, category: utils, notes: "psutil for golang"}
+  - {module: github.com/melkeydev/go-blueprint, repo: Melkeydev/go-blueprint, category: utils, notes: "Go-blueprint allows users to spin up a quick Go project using a popular framework"}
+  - {module: go.uber.org/fx, repo: uber-go/fx, category: utils, notes: "A dependency injection based application framework for Go."}
+  - {module: github.com/brianvoe/gofakeit/v7, repo: brianvoe/gofakeit, category: utils, notes: "Random fake data generator written in go"}
+  - {module: github.com/ebitengine/purego, repo: ebitengine/purego, category: utils, notes: "A library for calling C functions from Go without Cgo"}
+  - {module: github.com/ardanlabs/service, repo: ardanlabs/service, category: utils, notes: "Starter-kit for writing services in Go using Kubernetes."}
+  - {module: github.com/mikestefanello/pagoda, repo: mikestefanello/pagoda, category: utils, notes: "Rapid, easy full-stack web development starter kit and admin panel in Go"}
+  - {module: github.com/samber/do/v2, repo: samber/do, category: utils, notes: "⚙️  A dependency injection toolkit based on Go 1.18+ Generics."}
+  - {module: github.com/go-nunu/nunu, repo: go-nunu/nunu, category: utils, notes: "A CLI tool for building Go applications."}
+  - {module: github.com/containrrr/shoutrrr, repo: containrrr/shoutrrr, category: utils, notes: "Notification library for gophers and their furry friends."}
+  - {module: github.com/huandu/xstrings, repo: huandu/xstrings, category: utils, notes: "Implements string functions widely used in other languages but absent in Go."}
+  - {module: github.com/qmuntal/stateless, repo: qmuntal/stateless, category: utils, notes: "Go library for creating finite state machines"}
+  - {module: github.com/abhimanyu003/sttr, repo: abhimanyu003/sttr, category: utils, notes: "cross-platform, cli app to perform various operations on string"}
+  - {module: github.com/naughtygopher/goapp, repo: naughtygopher/goapp, category: utils, notes: "An opinionated guideline to structure & develop a Go web application/service"}
+  - {module: github.com/pion/webrtc/v4, repo: pions/webrtc, category: networking, notes: "Pure Go implementation of the WebRTC API"}
+  - {module: github.com/cloudflare/cloudflared, repo: cloudflare/cloudflared, category: networking, notes: "Cloudflare Tunnel client"}
+  - {module: github.com/quic-go/quic-go, repo: lucas-clemente/quic-go, category: networking, notes: "A production-ready QUIC implementation in pure Go"}
+  - {module: resty.dev/v3, repo: go-resty/resty, category: networking, notes: "Simple HTTP, REST, and SSE client library for Go"}
+  - {module: github.com/panjf2000/gnet/v2, repo: panjf2000/gnet, category: networking, notes: "🚀 gnet is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go."}
+  - {module: github.com/miekg/dns, repo: miekg/dns, category: networking, notes: "DNS library in Go"}
+  - {module: github.com/elazarl/goproxy, repo: elazarl/goproxy, category: networking, notes: "An HTTP proxy library for Go"}
+  - {module: github.com/xjasonlyu/tun2socks/v2, repo: xjasonlyu/tun2socks, category: networking, notes: "tun2socks - powered by gVisor TCP/IP stack"}
+  - {module: github.com/imroc/req/v3, repo: imroc/req, category: networking, notes: "Simple Go HTTP client with Black Magic"}
+  - {module: github.com/cloudwego/netpoll, repo: cloudwego/netpoll, category: networking, notes: "A high-performance non-blocking I/O networking framework focusing on RPC scenarios."}
+  - {module: github.com/xtaci/kcp-go/v5, repo: xtaci/kcp-go, category: networking, notes: "A crypto-secure Reliable-UDP library for Golang with FEC support."}
+  - {module: github.com/osrg/gobgp/v4, repo: osrg/gobgp, category: networking, notes: "BGP implemented in the Go Programming Language"}
+  - {module: fortio.org/fortio, repo: fortio/fortio, category: networking, notes: "Fortio load testing library, command line tool, advanced echo server and web UI in go (golang). Allows to spec"}
+  - {module: github.com/aarondl/sqlboiler/v4, repo: volatiletech/sqlboiler, category: database, notes: "Generate a Go ORM tailored to your database schema."}
+  - {module: github.com/uptrace/bun, repo: uptrace/bun, category: database, notes: "SQL-first Golang ORM"}
+  - {module: github.com/upper/db/v4, repo: upper/db, category: database, notes: "Data Access Layer (DAL) for PostgreSQL, CockroachDB, MySQL, SQLite and MongoDB with ORM-like features."}
+  - {module: github.com/anchore/syft, repo: anchore/syft, category: tooling, notes: "CLI tool and library for generating a Software Bill of Materials from container images and filesystems"}
+  - {module: github.com/jaegertracing/jaeger, repo: jaegertracing/jaeger, category: perf, notes: "CNCF Jaeger, a Distributed Tracing Platform"}
+  - {module: github.com/cilium/ebpf, repo: cilium/ebpf, category: perf, notes: "ebpf-go is a pure-Go library to read, modify and load eBPF programs and attach them to various hooks in the Li"}
+  - {module: px.dev/pixie, repo: pixie-labs/pixie, category: perf, notes: "Instant Kubernetes-Native Application Observability"}
+  - {module: github.com/arl/statsviz, repo: arl/statsviz, category: perf, notes: "Visualise Go runtime metrics in real time"}
+  - {module: github.com/99designs/gqlgen, repo: 99designs/gqlgen, category: database, notes: "go generate based graphql server library"}
+  - {module: github.com/graphql-go/graphql, repo: graphql-go/graphql, category: database, notes: "An implementation of GraphQL for Go / Golang"}
+  - {module: github.com/tomwright/dasel/v3, repo: tomwright/dasel, category: database, notes: "Unified querying, transformation, and modification of JSON, TOML, YAML, XML, INI, HCL, KDL and CSV."}
+  - {module: github.com/graph-gophers/graphql-go, repo: neelance/graphql-go, category: database, notes: "GraphQL server with a focus on ease of use"}
+  - {module: gonum.org/v1/gonum, repo: gonum/gonum, category: science, notes: "Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, stati"}
+  - {module: github.com/montanaflynn/stats, repo: montanaflynn/stats, category: science, notes: "A well tested and comprehensive Golang statistics library package with no dependencies."}
+  - {module: filippo.io/age, repo: FiloSottile/age, category: auth, notes: "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and "}
+  - {module: github.com/google/osv-scanner/v2, repo: google/osv-scanner, category: auth, notes: "Vulnerability scanner written in Go which uses the data provided by https://osv.dev"}
+  - {module: github.com/go-acme/lego/v5, repo: go-acme/lego, category: auth, notes: "Let's Encrypt/ACME client and library written in Go"}
+  - {module: github.com/caddyserver/certmagic, repo: caddyserver/certmagic, category: auth, notes: "Automatic HTTPS for any Go program: fully-managed TLS certificate issuance and renewal"}
+  - {module: github.com/Ullaakut/cameradar/v6, repo: Ullaakut/cameradar, category: auth, notes: "Cameradar hacks its way into RTSP videosurveillance cameras"}
+  - {module: github.com/corazawaf/coraza/v3, repo: corazawaf/coraza, category: auth, notes: "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library"}
+  - {module: github.com/golang/protobuf, repo: golang/protobuf, category: serialization, notes: "Go support for Google's protocol buffers"}
+  - {module: github.com/caddyserver/caddy/v2, repo: caddyserver/caddy, category: apps, notes: "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS"}
+  - {module: go.etcd.io/etcd/v3, repo: etcd-io/etcd, category: apps, notes: "Distributed reliable key-value store for the most critical data of a distributed system"}
+  - {module: github.com/casdoor/casdoor, repo: casdoor/casdoor, category: apps, notes: "An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with "}
+  - {module: github.com/drakkan/sftpgo/v2, repo: drakkan/sftpgo, category: apps, notes: "Full-featured and highly configurable SFTP, HTTP/S, FTP/S and WebDAV server - S3, Google Cloud Storage, Azure "}
+  - {module: github.com/roadrunner-server/roadrunner/v3, repo: spiral/roadrunner, category: apps, notes: "🤯 High-performance PHP application server, process manager written in Go and powered with plugins"}
+  - {module: github.com/megaease/easegress/v2, repo: megaease/easegress, category: apps, notes: "A Cloud Native traffic orchestration system. (CNCF Project)"}
+  - {module: charm.land/wish/v2, repo: charmbracelet/wish, category: apps, notes: "Make SSH apps, just like that! 💫"}
+  - {module: go.flipt.io/flipt, repo: markphelps/flipt, category: apps, notes: "Enterprise-ready, Git native feature management solution"}
+  - {module: github.com/minio/minio, repo: pgsty/minio, category: apps, notes: "S3-Compatible Object Storage. A MinIO fork maintained by PGSTY"}
+  - {module: github.com/getfider/fider, repo: getfider/fider, category: apps, notes: "Open platform to collect and prioritize feedback"}
+  - {module: github.com/cortesi/devd, repo: cortesi/devd, category: apps, notes: " A local webserver for developers"}
+  - {module: github.com/xyproto/algernon, repo: xyproto/algernon, category: apps, notes: "Small self-contained pure-Go web server with Lua, Teal, Markdown, HTTP/2, QUIC, Redis, TypeScript, npm-less Re"}
+  - {module: github.com/openflagr/flagr, repo: checkr/flagr, category: apps, notes: "Flagr is a feature flagging, A/B testing and dynamic configuration microservice"}
+  - {module: github.com/thomaspoignant/go-feature-flag, repo: thomaspoignant/go-feature-flag, category: apps, notes: "GO Feature Flag is a simple, complete and lightweight self-hosted cloud native feature flag solution 100% Open"}
+  - {module: github.com/trickstercache/trickster/v2, repo: tricksterproxy/trickster, category: apps, notes: "Open Source HTTP Reverse Proxy Cache and TSDB Query Accelerator"}
+  - {module: goshs.de/goshs/v2, repo: patrickhener/goshs, category: apps, notes: "Feature-rich single-binary file server for red teamers and developers.  HTTP/S · WebDAV · FTP/SFTP · SMB · LDA"}
+  - {module: github.com/openrundev/openrun, repo: openrundev/openrun, category: apps, notes: "Deployment platform for teams to deploy internal tools. Deploy web apps declaratively, on a single-node or on "}
+  - {module: k8s.io/kubernetes, repo: kubernetes/kubernetes, category: apps, notes: "Production-Grade Container Scheduling and Management"}
+  - {module: github.com/moby/moby/v2, repo: moby/moby, category: apps, notes: "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"}
+  - {module: github.com/traefik/traefik/v3, repo: containous/traefik, category: apps, notes: "The Cloud Native Application Proxy"}
+  - {module: gitea.dev, repo: go-gitea/gitea, category: apps, notes: "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, co"}
+  - {module: github.com/schollz/croc/v11, repo: schollz/croc, category: apps, notes: "Easily and securely send things from one computer to another :crocodile: :package:"}
+  - {module: github.com/restic/restic, repo: restic/restic, category: apps, notes: "Fast, secure, efficient backup program"}
+  - {module: github.com/derailed/k9s, repo: derailed/k9s, category: apps, notes: "🐶 Kubernetes CLI To Manage Your Clusters In Style!"}
+  - {module: github.com/k3s-io/k3s, repo: k3s-io/k3s, category: apps, notes: "Lightweight Kubernetes"}
+  - {module: go.k6.io/k6/v2, repo: grafana/k6, category: apps, notes: "A modern load testing tool, using Go and JavaScript"}
+  - {module: k8s.io/minikube, repo: kubernetes/minikube, category: apps, notes: "Run Kubernetes locally"}
+  - {module: github.com/abiosoft/colima, repo: abiosoft/colima, category: apps, notes: "Container runtimes on macOS (and Linux) with minimal setup"}
+  - {module: github.com/tsenart/vegeta/v12, repo: tsenart/vegeta, category: apps, notes: "HTTP load testing tool and library. It's over 9000!"}
+  - {module: github.com/lima-vm/lima/v2, repo: lima-vm/lima, category: apps, notes: "Linux virtual machines, with a focus on running containers"}
+  - {module: github.com/rakyll/hey, repo: rakyll/hey, category: apps, notes: "HTTP load generator, ApacheBench (ab) replacement"}
+  - {module: github.com/buger/goreplay, repo: buger/gor, category: apps, notes: "GoReplay is an open-source tool for capturing and replaying live HTTP traffic into a test environment in order"}
+  - {module: github.com/hashicorp/packer, repo: mitchellh/packer, category: apps, notes: "Packer is a tool for creating identical machine images for multiple platforms from a single source configurati"}
+  - {module: sigs.k8s.io/kind, repo: kubernetes-sigs/kind, category: apps, notes: "Kubernetes IN Docker - local clusters for testing Kubernetes"}
+  - {module: github.com/juicedata/juicefs, repo: juicedata/juicefs, category: apps, notes: "JuiceFS is a distributed POSIX file system built on top of Redis and S3."}
+  - {module: github.com/Shopify/toxiproxy/v2, repo: shopify/toxiproxy, category: apps, notes: ":alarm_clock: :fire: A TCP proxy to simulate network and system conditions for chaos and resiliency testing"}
+  - {module: github.com/kubeshark/kubeshark, repo: kubeshark/kubeshark, category: apps, notes: "eBPF-powered network observability for Kubernetes. Indexes L4/L7 traffic with full K8s context, decrypts TLS w"}
+  - {module: github.com/flannel-io/flannel, repo: flannel-io/flannel, category: apps, notes: "flannel is a network fabric for containers, designed for Kubernetes"}
+  - {module: github.com/boyter/scc/v4, repo: boyter/scc, category: apps, notes: "Sloc, Cloc and Code: scc is a very fast accurate code counter with complexity calculations and COCOMO estimate"}
+  - {module: github.com/google/ko, repo: google/ko, category: apps, notes: "Build and deploy Go applications"}
+  - {module: github.com/garethgeorge/backrest, repo: garethgeorge/backrest, category: apps, notes: "Backrest is a web UI and orchestrator for restic backup."}
+  - {module: github.com/oam-dev/kubevela, repo: kubevela/kubevela, category: apps, notes: "The Modern Application Platform."}
+  - {module: github.com/fleetdm/fleet/v4, repo: fleetdm/fleet, category: apps, notes: "Open device management"}
+  - {module: github.com/0xERR0R/blocky, repo: 0xERR0R/blocky, category: apps, notes: "Fast and lightweight DNS proxy as ad-blocker for local network with many features"}
+  - {module: github.com/bitfield/script, repo: bitfield/script, category: apps, notes: "Making it easy to write shell-like scripts in Go"}
+  - {module: github.com/codesenberg/bombardier, repo: codesenberg/bombardier, category: apps, notes: "Fast cross-platform HTTP benchmarking tool written in Go"}
+  - {module: github.com/k3d-io/k3d/v5, repo: k3d-io/k3d, category: apps, notes: "Little helper to run CNCF's k3s in Docker"}
+  - {module: github.com/k0sproject/k0s, repo: k0sproject/k0s, category: apps, notes: "k0s - The Zero Friction Kubernetes"}
+  - {module: github.com/stefanprodan/podinfo, repo: stefanprodan/podinfo, category: apps, notes: "Go microservice template for Kubernetes"}
+  - {module: github.com/gilbertchen/duplicacy, repo: gilbertchen/duplicacy, category: apps, notes: "A new generation cloud backup tool "}
+  - {module: github.com/taubyte/tau, repo: taubyte/tau, category: apps, notes: "Fullstack Workspace for Humans & Machines"}
+  - {module: github.com/pomerium/pomerium, repo: pomerium/pomerium, category: apps, notes: "Pomerium is an identity and context-aware access proxy."}
+  - {module: github.com/txn2/kubefwd, repo: txn2/kubefwd, category: apps, notes: "Bulk port forwarding Kubernetes services for local development."}
+  - {module: github.com/offen/docker-volume-backup, repo: offen/docker-volume-backup, category: apps, notes: "Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox, Google Drive or SSH compatibl"}
+  - {module: github.com/apecloud/kubeblocks, repo: apecloud/kubeblocks, category: apps, notes: "KubeBlocks is a Kubernetes Operator designed to manage a variety of databases and streaming systems, including"}
+  - {module: github.com/forceu/gokapi, repo: Forceu/gokapi, category: apps, notes: "Lightweight selfhosted Firefox Send alternative without public upload. AWS S3 supported."}
+  - {module: github.com/aptly-dev/aptly, repo: aptly-dev/aptly, category: apps, notes: "aptly - Debian repository management tool"}
+  - {module: github.com/Humpheh/goboy, repo: Humpheh/goboy, category: apps, notes: "Multi-platform Nintendo Game Boy Color emulator written in Go"}
+  - {module: github.com/documize/community, repo: documize/community, category: apps, notes: "Modern Confluence alternative designed for internal & external docs, built with Go + EmberJS"}
+  - {module: github.com/PlakarKorp/plakar, repo: PlakarKorp/plakar, category: apps, notes: "plakar is a backup solution powered by Kloset and ptar"}
+  - {module: github.com/gabrie30/ghorg, repo: gabrie30/ghorg, category: apps, notes: "Quickly clone or backup massive amounts of org/users repositories into one directory - Supports GitHub, GitLab"}
+  - {module: github.com/ajvb/kala, repo: ajvb/kala, category: apps, notes: "Modern Job Scheduler"}
+  - {module: github.com/brandonyoungdev/tldx, repo: brandonyoungdev/tldx, category: apps, notes: "Bulk domain availability checking via RDAP, DNS, and WHOIS, with prefix/suffix permutations, regex patterns, M"}
+  - {module: github.com/root-gg/plik, repo: root-gg/plik, category: apps, notes: "Plik is a temporary file upload system (Wetransfer like) in Go."}
+  - {module: github.com/msoap/shell2http, repo: msoap/shell2http, category: apps, notes: "Executing shell commands via HTTP server"}
+  - {module: github.com/yusufcanb/tlm, repo: yusufcanb/tlm, category: apps, notes: "Local CLI Copilot, powered by Ollama. 💻🦙"}
+  - {module: github.com/bluetuith-org/bluetuith, repo: bluetuith-org/bluetuith, category: apps, notes: "A cross-platform TUI bluetooth manager."}
+  - {module: github.com/ovh/utask, repo: ovh/utask, category: apps, notes: "µTask is an automation engine that models and executes business processes declared in yaml. ✏️📋"}
+  - {module: github.com/pipe-cd/pipecd, repo: pipe-cd/pipecd, category: apps, notes: "The One CD for All {applications, platforms, operations}"}
+  - {module: github.com/wencaiwulue/kubevpn/v2, repo: kubenetworks/kubevpn, category: apps, notes: "KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network. "}
+  - {module: kusionstack.io/kusion, repo: KusionStack/kusion, category: apps, notes: "Declarative Intent Driven Platform Orchestrator for Internal Developer Platform (IDP)."}
+  - {module: github.com/containers/podman-tui, repo: containers/podman-tui, category: apps, notes: "Podman Terminal UI"}
+  - {module: github.com/pointlander/peg, repo: pointlander/peg, category: apps, notes: "Peg, Parsing Expression Grammar, is an implementation of a Packrat parser generator."}
+  - {module: github.com/TimothyYe/skm, repo: TimothyYe/skm, category: apps, notes: "A simple and powerful SSH keys manager"}
+  - {module: github.com/janpfeifer/gonb, repo: janpfeifer/gonb, category: apps, notes: "GoNB, a Go Notebook Kernel for Jupyter"}
+  - {module: github.com/scaleway/scaleway-cli/v2, repo: scaleway/scaleway-cli, category: apps, notes: "Command Line Interface for Scaleway"}
+  - {module: github.com/abahmed/kwatch, repo: abahmed/kwatch, category: apps, notes: "kwatch runs inside your Kubernetes cluster, traces every failure to its root cause, and sends one message: wha"}
+  - {module: github.com/updatecli/updatecli, repo: updatecli/updatecli, category: apps, notes: "A Declarative Update Policy Engine"}
+  - {module: github.com/valyala/quicktemplate, repo: valyala/quicktemplate, category: template, notes: "Fast, powerful, yet easy to use template engine for Go. Optimized for speed, zero memory allocations in hot pa"}
+  - {module: github.com/flosch/pongo2/v7, repo: flosch/pongo2, category: template, notes: "Django-syntax like template-engine for Go"}
+  - {module: go.keploy.io/server/v3, repo: keploy/keploy, category: testing, notes: "Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing."}
+  - {module: github.com/chromedp/chromedp, repo: knq/chromedp, category: testing, notes: "Drive Chrome from Go over the Chrome DevTools Protocol: browser automation, web scraping, testing, screenshots"}
+  - {module: github.com/vektra/mockery/v3, repo: vektra/mockery, category: testing, notes: "A mock code autogenerator for Go"}
+  - {module: github.com/go-rod/rod, repo: go-rod/rod, category: testing, notes: "A Chrome DevTools Protocol driver for web automation and scraping."}
+  - {module: github.com/DATA-DOG/go-sqlmock, repo: DATA-DOG/go-sqlmock, category: testing, notes: "Sql mock driver for golang to test database interactions"}
+  - {module: github.com/google/go-cmp, repo: google/go-cmp, category: testing, notes: "Package for comparing Go values in tests"}
+  - {module: github.com/mxschmitt/playwright-go, repo: mxschmitt/playwright-go, category: testing, notes: "Playwright for Go a browser automation library to control Chromium, Firefox and WebKit with a single API."}
+  - {module: github.com/gocolly/colly/v2, repo: asciimoo/colly, category: text, notes: "Elegant Scraper and Crawler Framework for Golang"}
+  - {module: github.com/PuerkitoBio/goquery, repo: PuerkitoBio/goquery, category: text, notes: "A little like that j-thing, only in Go."}
+  - {module: mvdan.cc/sh/v3, repo: mvdan/sh, category: text, notes: "A shell parser, formatter, and interpreter with bash and zsh support; includes shfmt"}
+  - {module: github.com/duke-git/lancet/v2, repo: duke-git/lancet, category: text, notes: "A comprehensive, efficient, and reusable util function library of Go."}
+  - {module: github.com/yuin/goldmark/v2, repo: yuin/goldmark, category: text, notes: ":trophy: The Golden Swiss Army Knife for markdown processing. 100% CommonMark compliant, AST w/ CST, Extensibl"}
+  - {module: github.com/BurntSushi/toml, repo: BurntSushi/toml, category: text, notes: "TOML parser for Golang with reflection."}
+  - {module: github.com/dustin/go-humanize, repo: dustin/go-humanize, category: text, notes: "Go Humans! (formatters for units to human friendly sizes)"}
+  - {module: github.com/JohannesKaufmann/html-to-markdown/v2, repo: JohannesKaufmann/html-to-markdown, category: text, notes: "⚙️ Convert HTML to Markdown. Even works with entire websites and can be extended through rules."}
+  - {module: github.com/google/go-github/v93, repo: google/go-github, category: api-client, notes: "Go library for accessing the GitHub v3 API"}
+  - {module: github.com/sashabaranov/go-openai, repo: sashabaranov/go-openai, category: api-client, notes: "OpenAI, GPT 6.1, GPT-Image-2, Whisper API clients for Go. Zero-dependency."}
+  - {module: github.com/bwmarrin/discordgo, repo: bwmarrin/discordgo, category: api-client, notes: " (Golang) Go bindings for Discord"}
+  - {module: github.com/slack-go/slack, repo: slack-go/slack, category: api-client, notes: "Slack API in Go"}
+  - {module: cloud.google.com/go, repo: GoogleCloudPlatform/gcloud-golang, category: api-client, notes: "Google Cloud Client Libraries for Go."}
+  - {module: google.golang.org/api, repo: google/google-api-go-client, category: api-client, notes: "Auto-generated Google APIs for Go."}
+  - {module: github.com/aws/aws-sdk-go-v2, repo: aws/aws-sdk-go-v2, category: api-client, notes: "AWS SDK for the Go programming language. "}
+  - {module: github.com/minio/minio-go/v7, repo: minio/minio-go, category: api-client, notes: "MinIO Go client SDK for S3 compatible object storage"}
+  - {module: github.com/oklog/ulid/v2, repo: oklog/ulid, category: utils, notes: "Universally Unique Lexicographically Sortable Identifier (ULID) in Go"}
+  - {module: github.com/rs/xid, repo: rs/xid, category: utils, notes: "xid is a globally unique id generator thought for the web"}
+  - {module: github.com/wagoodman/dive, repo: wagoodman/dive, category: utils, notes: "A tool for exploring each layer in a docker image"}
+  - {module: github.com/goreleaser/goreleaser/v2, repo: goreleaser/goreleaser, category: utils, notes: "Release engineering, simplified"}
+  - {module: github.com/asciimoo/wuzz, repo: asciimoo/wuzz, category: utils, notes: "Interactive cli tool for HTTP inspection"}
+  - {module: github.com/xo/usql, repo: knq/usql, category: utils, notes: "Universal command-line interface for SQL databases"}
+  - {module: github.com/peco/peco, repo: peco/peco, category: utils, notes: "Simplistic interactive filtering tool"}
+  - {module: github.com/tdewolff/minify/v2, repo: tdewolff/minify, category: utils, notes: "Go minifiers for web formats"}
+  - {module: github.com/maruel/panicparse/v2, repo: maruel/panicparse, category: utils, notes: "Crash your app in style (Golang)"}
+  - {module: dario.cat/mergo, repo: imdario/mergo, category: utils, notes: "Mergo: merging Go structs and maps since 2013"}
+  - {module: github.com/asaskevich/govalidator/v12, repo: asaskevich/govalidator, category: utils, notes: "[Go] Package of validators and sanitizers for strings, numerics, slices and structs"}
+  - {module: github.com/go-ozzo/ozzo-validation/v4, repo: go-ozzo/ozzo-validation, category: utils, notes: "An idiomatic Go (golang) validation package. Supports configurable and extensible validation rules (validators"}
+  - {module: github.com/go-git/go-git/v6, repo: go-git/go-git, category: tooling, notes: "A highly extensible Git implementation in pure Go."}
+  - {module: github.com/beego/beego/v2, repo: beego/beego, category: http, notes: "beego is an open-source, high-performance web framework for the Go programming language."}
+  - {module: gofr.dev, repo: gofr-dev/gofr, category: http, notes: "An opinionated GoLang framework for accelerated microservice development. Built in support for databases and o"}
+  - {module: github.com/gogf/gf/v2, repo: gogf/gf, category: http, notes: "A powerful framework for faster, easier, and more efficient project development."}
+  - {module: github.com/urfave/negroni/v3, repo: urfave/negroni, category: http, notes: "Idiomatic HTTP Middleware for Golang"}
+  - {module: github.com/cloudwego/hertz, repo: cloudwego/hertz, category: http, notes: "Go HTTP framework with high-performance and strong-extensibility for building micro-services."}
+  - {module: goa.design/goa/v3, repo: goadesign/goa, category: http, notes: "Design-first Go framework that generates API code, documentation, and clients. Define once in an elegant DSL, "}
+  - {module: goravel, repo: goravel/goravel, category: http, notes: "The full-featured Golang Development Framework skeleton"}
+  - {module: github.com/tinygo-org/tinygo, repo: tinygo-org/tinygo, category: other, notes: "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM"}
+  - {module: github.com/adnanh/webhook, repo: adnanh/webhook, category: api-client, notes: "webhook is a lightweight incoming webhook server to run shell commands"}
+  - {module: github.com/dagucloud/dagu/v2, repo: dagu-go/dagu, category: workflow, notes: "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your "}
+  - {module: github.com/sigstore/cosign/v3, repo: sigstore/cosign, category: auth, notes: "Code signing and transparency for containers and binaries"}
+  - {module: github.com/openziti/ziti/v2, repo: openziti/ziti, category: auth, notes: "The parent project for OpenZiti. Here you will find the executables for a fully zero-trust, programmable netwo"}
+
 weights:
   imported_by: 30
   stars: 10
@@ -134,6 +475,15 @@ weights:
   releases: 10
   issues: 10
   vulnerabilities: 10
+
+weights_app:
+  imported_by: 0
+  stars: 30
+  contributors: 20
+  activity: 20
+  releases: 15
+  issues: 15
+  vulnerabilities: 0
 
 thresholds:
   stale_push_days: 730

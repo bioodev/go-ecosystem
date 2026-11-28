@@ -35,6 +35,12 @@
     <input id="q" type="search" placeholder="Buscar módulo, repo o nota…" autocomplete="off">
     <label class="sr-only" for="cat">Categoría</label>
     <select id="cat"><option value="">Todas las categorías</option></select>
+    <label class="sr-only" for="kind">Tipo</label>
+    <select id="kind">
+      <option value="">Librerías y apps</option>
+      <option value="lib">Solo librerías</option>
+      <option value="app">Solo apps y servidores</option>
+    </select>
     <label class="sr-only" for="tier">Tier</label>
     <select id="tier">
       <option value="">Todos los tiers</option>
@@ -90,9 +96,13 @@
           <code>google/uuid</code> lleva dos años sin commits porque está terminado. Se marca
           «bajo mantenimiento». Un repo archivado puede haberse mudado de forja: se marca
           «movido» y se enlaza al destino.</p>
-        <p><strong>Score.</strong> Suma ponderada de uso (30), stars (10), contribuidores (15),
-          actividad (15), releases (10), presión de issues (10) y CVEs (10). Ordena, no decide:
-          todas las métricas crudas quedan a la vista.</p>
+        <p><strong>Tipo.</strong> Una entrada es <code>lib</code> si su módulo expone un paquete
+          importable (pkg.go.dev reporta <code>imported by</code>); si no, es <code>app</code>
+          y se puntúa sin esa métrica.</p>
+        <p><strong>Score.</strong> Hay dos escalas porque una app no es importable. Librerías:
+          uso (30), stars (10), contribuidores (15), actividad (15), releases (10), presión de
+          issues (10) y CVEs (10). Apps y servidores: stars (30), contribuidores (20), actividad
+          (20), releases (15), issues (15), sin métrica de import. Ordena, no decide.</p>
         <p id="weights" class="fine"></p>
       </div>
     </details>

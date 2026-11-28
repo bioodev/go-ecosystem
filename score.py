@@ -62,8 +62,13 @@ def build_record(item, ref):
     pushed = parse_dt(gh.get("pushed_at"))
     rel_at = parse_dt(gh.get("latest_release_at"))
     age_days = days_since(created, ref)
+    kind = item.get("kind", "lib")
+    if kind == "lib" and (item.get("usage") or {}).get("imported_by") is None:
+        # Sin paquete importable en la raíz no hay métrica de uso: se puntúa como app.
+        kind = "app"
     return {
         "module": item.get("module"),
+        "kind": kind,
         "repo": item.get("repo"),
         "category": item.get("category"),
         "notes": item.get("notes", ""),
@@ -97,16 +102,18 @@ def build_record(item, ref):
     }
 
 
-def normalize(records, weights):
+def normalize(records, weights, weights_app=None):
     vals = [r for r in records if r["tier"] != "descartado"]
     if not vals:
         return
-    max_imp = max((r["metrics"]["imported_by"] or 0) for r in vals) or 1
+    libs = [r for r in vals if r["kind"] == "lib"]
+    max_imp = max(((r["metrics"]["imported_by"] or 0) for r in libs), default=0) or 1
     max_stars = max((r["metrics"]["stars"] or 0) for r in vals) or 1
 
     for r in vals:
         m = r["metrics"]
-        imp = math.log1p(m["imported_by"] or 0) / math.log1p(max_imp)
+        w = weights if r["kind"] == "lib" else (weights_app or weights)
+        imp = (math.log1p(m["imported_by"] or 0) / math.log1p(max_imp)) if r["kind"] == "lib" else 0.0
         stars = math.log1p(m["stars"] or 0) / math.log1p(max_stars)
         contrib = min(1.0, (m["contributors"] or 0) / 200)
         activity = min(1.0, (m["commits_52w"] or 0) / 260)
@@ -116,13 +123,13 @@ def normalize(records, weights):
         vulns = 1.0 if (m["osv_affecting_latest"] or 0) == 0 else max(0.0, 1 - m["osv_affecting_latest"] / 5)
 
         r["score_parts"] = {
-            "imported_by": round(weights["imported_by"] * imp, 1),
-            "stars": round(weights["stars"] * stars, 1),
-            "contributors": round(weights["contributors"] * contrib, 1),
-            "activity": round(weights["activity"] * activity, 1),
-            "releases": round(weights["releases"] * releases, 1),
-            "issues": round(weights["issues"] * issues, 1),
-            "vulnerabilities": round(weights["vulnerabilities"] * vulns, 1),
+            "imported_by": round(w["imported_by"] * imp, 1),
+            "stars": round(w["stars"] * stars, 1),
+            "contributors": round(w["contributors"] * contrib, 1),
+            "activity": round(w["activity"] * activity, 1),
+            "releases": round(w["releases"] * releases, 1),
+            "issues": round(w["issues"] * issues, 1),
+            "vulnerabilities": round(w["vulnerabilities"] * vulns, 1),
         }
         r["score"] = round(sum(r["score_parts"].values()), 1)
 
@@ -139,7 +146,7 @@ def tier_for(score, thresholds):
     return "riesgo"
 
 
-def score_all(items, thresholds, weights, ref=None):
+def score_all(items, thresholds, weights, ref=None, weights_app=None):
     ref = ref or datetime.now(timezone.utc)
     records = []
     for item in items:
@@ -150,7 +157,7 @@ def score_all(items, thresholds, weights, ref=None):
         rec["score"] = None
         records.append(rec)
 
-    normalize(records, weights)
+    normalize(records, weights, weights_app)
     for r in records:
         if r["tier"] != "descartado":
             r["tier"] = tier_for(r["score"], thresholds)
@@ -169,11 +176,12 @@ def main():
     for it in items:
         if it["module"] in moved:
             it["moved_to"] = moved[it["module"]]
-    records = score_all(items, seed["thresholds"], seed["weights"])
+    records = score_all(items, seed["thresholds"], seed["weights"], weights_app=seed.get("weights_app"))
     out = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source": "collect.py → GitHub API, pkg.go.dev, proxy.golang.org, OSV",
         "weights": seed["weights"],
+        "weights_app": seed.get("weights_app", {}),
         "thresholds": seed["thresholds"],
         "count": len(records),
         "items": records,

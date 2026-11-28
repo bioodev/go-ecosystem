@@ -12,6 +12,8 @@ THRESHOLDS = {"stale_push_days": 365, "dead_no_release_days": 180,
               "core": 75, "stable": 55, "emerging": 35, "imported_by_core": 1000}
 WEIGHTS = {"imported_by": 30, "stars": 10, "contributors": 15, "activity": 15,
            "releases": 10, "issues": 10, "vulnerabilities": 10}
+APP_WEIGHTS = {"imported_by": 0, "stars": 30, "contributors": 20, "activity": 20,
+               "releases": 15, "issues": 15, "vulnerabilities": 0}
 
 
 def item(module="example.com/x", **gh):
@@ -67,6 +69,15 @@ class TestScore(unittest.TestCase):
         low["usage"]["imported_by"] = 3
         [r] = score_all([low], THRESHOLDS, WEIGHTS, ref=REF)
         self.assertNotEqual(r["tier"], "core")
+
+    def test_app_uses_app_weights(self):
+        it = item()
+        it["kind"] = "app"
+        it["usage"]["imported_by"] = None
+        [r] = score_all([it], THRESHOLDS, WEIGHTS, ref=REF, weights_app=APP_WEIGHTS)
+        self.assertEqual(r["kind"], "app")
+        self.assertEqual(r["score_parts"]["imported_by"], 0)
+        self.assertGreaterEqual(r["score"], 75)
 
     def test_discarded_keeps_metrics(self):
         [r] = score_all([item(archived=True)], THRESHOLDS, WEIGHTS, ref=REF)

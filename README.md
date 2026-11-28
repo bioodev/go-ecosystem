@@ -3,7 +3,10 @@
 Sitio: **https://deployer.bioodev.work/go-stock/**
 
 Índice de librerías, frameworks, bases de datos y servidores Go con **uso real medido**, actividad,
-licencia y señales de riesgo. Se regenera con un script una vez al mes y se publica como sitio
+licencia y señales de riesgo. Cada entrada declara `kind`: `lib` (paquete importable) o `app`
+(servidor o herramienta que no se importa). El tipo se deriva del dato, no de la sección de
+awesome-go: si pkg.go.dev no reporta un paquete importable en la raíz del módulo, se puntúa
+como app. Se regenera con un script una vez al mes y se publica como sitio
 estático: HTML + CSS + JS + un `data.json`. Sin bundler, sin framework, sin base de datos.
 
 ## Por qué existe
@@ -94,6 +97,18 @@ python3 discover.py
 python3 discover.py --deps rqlite/rqlite --deps nalgeon/redka
 ```
 
+Promoción de awesome-go (masiva y revisable):
+
+```bash
+python3 -u enrich_candidates.py --workers 8   # data/proposals.csv
+python3 classify_proposals.py                 # data/proposals_classified.csv (lib|app)
+python3 promote.py --dry-run                  # ver qué entra
+python3 promote.py                            # añade a seed.yaml sin duplicar
+```
+
+`classify_proposals.py` consulta pkg.go.dev; si responde 429, espera y reintenta. El resultado se
+cachea en `data/raw_usage/` y `collect.py` lo reutiliza.
+
 Genera `data/candidates.csv` con repos de awesome-go, búsqueda de GitHub y módulos que importan
 proyectos insignia. Es una **lista de leads** (3.000+ filas), no el índice: incluye apps,
 tutoriales y repos que no son librerías. Se revisa a mano y se mueve lo que interese al seed.
@@ -123,7 +138,7 @@ lo que exige el endpoint de upload.
 
 | Métrica | Fuente | Nota |
 |---|---|---|
-| `imported_by` | pkg.go.dev | módulos que importan el paquete; uso real |
+| `imported_by` | pkg.go.dev | módulos que importan el paquete; solo para `kind: lib` |
 | stars, forks, issues, licencia, push | GitHub REST | visibilidad y estado del repo |
 | contribuidores | GitHub REST | conteo por paginación |
 | commits 52 semanas | GitHub stats/participation | actividad sostenida |
@@ -137,7 +152,7 @@ lo que exige el endpoint de upload.
 - **Rendimiento.** Mide salud del proyecto, no velocidad. Para eso hace falta benchmark propio.
 - **Tendencia con un solo mes.** El delta aparece desde el segundo snapshot mensual; el primer
   mes muestra «—».
-- **Cobertura total.** 71 módulos curados, 3.225 candidatos sin revisar. No es «todo Go».
+- **Cobertura total.** 409 entradas (240 librerías, 169 apps/servidores) de 3.225 candidatos. No es «todo Go».
 
 ### Lectura de señales
 
@@ -150,17 +165,18 @@ lo que exige el endpoint de upload.
 
 ## Score
 
-Suma ponderada (pesos en `seed.yaml`, visibles en el sitio):
+Dos escalas, porque una app no es importable y no tiene `imported by`. Pesos en `seed.yaml`,
+visibles en el sitio:
 
-| Señal | Peso |
-|---|---|
-| `imported_by` (log) | 30 |
-| stars (log) | 10 |
-| contribuidores | 15 |
-| actividad 52 semanas | 15 |
-| release dentro de 12 meses | 10 |
-| presión de issues | 10 |
-| CVEs de la última versión | 10 |
+| Señal | Librería (`lib`) | App/servidor (`app`) |
+|---|---|---|
+| `imported_by` (log) | 30 | — |
+| stars (log) | 10 | 30 |
+| contribuidores | 15 | 20 |
+| actividad 52 semanas | 15 | 20 |
+| release dentro de 12 meses | 10 | 15 |
+| presión de issues | 10 | 15 |
+| CVEs de la última versión | 10 | — |
 
 Tiers: `core` ≥75, `estable` ≥55, `emergente` ≥35, `riesgo`, `descartado`.
 
@@ -193,7 +209,10 @@ El score ordena, no decide: el sitio muestra todas las métricas crudas.
 seed.yaml          # verdad curada: módulos, categorías, pesos, umbrales
 collect.py         # recolección con caché y reanudación
 discover.py        # candidatos (awesome-go, GitHub search, go list -m all)
-score.py           # filtros duros + score + snapshot mensual
+enrich_candidates.py # metadata + go.mod de awesome-go → proposals.csv
+classify_proposals.py # lib vs app + imported_by → proposals_classified.csv
+promote.py         # proposals_classified.csv → seed.yaml (sin duplicar)
+score.py           # filtros duros + score (dos escalas) + snapshot mensual
 build.py           # genera site/data.json (con deltas)
 deploy.py          # publica y verifica en el Deployer
 monthly.sh         # collect + score + build + deploy

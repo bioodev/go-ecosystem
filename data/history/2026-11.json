@@ -4,15 +4,60 @@
   "imported_by": 117,
   "stars": 8851
  },
+ "charm.land/bubbles/v2": {
+  "contributors": 129,
+  "imported_by": 0,
+  "stars": 9078
+ },
+ "charm.land/glamour/v2": {
+  "contributors": 40,
+  "imported_by": 411,
+  "stars": 3770
+ },
+ "charm.land/wish/v2": {
+  "contributors": 28,
+  "imported_by": 43,
+  "stars": 5615
+ },
+ "cloud.google.com/go": {
+  "contributors": 562,
+  "imported_by": 11,
+  "stars": 4558
+ },
  "connectrpc.com/connect": {
   "contributors": 55,
   "imported_by": 2224,
   "stars": 4165
  },
+ "d7y.io/dragonfly/v2": {
+  "contributors": 119,
+  "imported_by": null,
+  "stars": 3370
+ },
+ "dario.cat/mergo": {
+  "contributors": 65,
+  "imported_by": 1278,
+  "stars": 3108
+ },
  "entgo.io/ent": {
   "contributors": 247,
   "imported_by": 1792,
   "stars": 17243
+ },
+ "ergo.services/ergo": {
+  "contributors": 17,
+  "imported_by": 15,
+  "stars": 4705
+ },
+ "filippo.io/age": {
+  "contributors": 62,
+  "imported_by": 716,
+  "stars": 24519
+ },
+ "fortio.org/fortio": {
+  "contributors": 48,
+  "imported_by": null,
+  "stars": 3739
  },
  "fyne.io/fyne/v2": {
   "contributors": 278,
@@ -24,30 +69,375 @@
   "imported_by": 480,
   "stars": 2312
  },
+ "gitea.dev": {
+  "contributors": null,
+  "imported_by": null,
+  "stars": null
+ },
+ "github.com/0xERR0R/blocky": {
+  "contributors": 113,
+  "imported_by": null,
+  "stars": 7261
+ },
+ "github.com/99designs/gqlgen": {
+  "contributors": 490,
+  "imported_by": 80,
+  "stars": 10774
+ },
+ "github.com/BurntSushi/toml": {
+  "contributors": 62,
+  "imported_by": 18879,
+  "stars": 5037
+ },
+ "github.com/CovenantSQL/CovenantSQL": {
+  "contributors": 22,
+  "imported_by": null,
+  "stars": 1530
+ },
+ "github.com/DATA-DOG/go-sqlmock": {
+  "contributors": 48,
+  "imported_by": 881,
+  "stars": 6574
+ },
+ "github.com/Humpheh/goboy": {
+  "contributors": 5,
+  "imported_by": null,
+  "stars": 2639
+ },
+ "github.com/IBM/sarama": {
+  "contributors": 345,
+  "imported_by": 2112,
+  "stars": 12526
+ },
+ "github.com/JohannesKaufmann/html-to-markdown/v2": {
+  "contributors": 16,
+  "imported_by": 323,
+  "stars": 3846
+ },
+ "github.com/PlakarKorp/plakar": {
+  "contributors": 52,
+  "imported_by": null,
+  "stars": 2191
+ },
+ "github.com/PuerkitoBio/goquery": {
+  "contributors": 67,
+  "imported_by": 12160,
+  "stars": 14996
+ },
+ "github.com/SebastiaanKlippert/go-wkhtmltopdf": {
+  "contributors": 14,
+  "imported_by": 247,
+  "stars": 1180
+ },
+ "github.com/Shopify/go-lua": {
+  "contributors": 33,
+  "imported_by": 113,
+  "stars": 3468
+ },
+ "github.com/Shopify/toxiproxy/v2": {
+  "contributors": 89,
+  "imported_by": 8,
+  "stars": 12553
+ },
  "github.com/ThreeDotsLabs/watermill": {
   "contributors": 92,
   "imported_by": 647,
   "stars": 9980
+ },
+ "github.com/TimothyYe/skm": {
+  "contributors": 17,
+  "imported_by": null,
+  "stars": 1092
+ },
+ "github.com/TwiN/gatus/v5": {
+  "contributors": 189,
+  "imported_by": 0,
+  "stars": 12955
+ },
+ "github.com/Ullaakut/cameradar/v6": {
+  "contributors": 21,
+  "imported_by": null,
+  "stars": 5403
+ },
+ "github.com/VictoriaMetrics/VictoriaMetrics": {
+  "contributors": 452,
+  "imported_by": null,
+  "stars": 18236
+ },
+ "github.com/VictoriaMetrics/fastcache": {
+  "contributors": 16,
+  "imported_by": 802,
+  "stars": 2373
+ },
+ "github.com/Workiva/go-datastructures": {
+  "contributors": 65,
+  "imported_by": null,
+  "stars": 7974
+ },
+ "github.com/YOUR-USER-OR-ORG-NAME/YOUR-REPO-NAME": {
+  "contributors": 89,
+  "imported_by": null,
+  "stars": 56758
  },
  "github.com/a-h/templ": {
   "contributors": 175,
   "imported_by": 2625,
   "stars": 10614
  },
+ "github.com/aarondl/authboss/v3": {
+  "contributors": 34,
+  "imported_by": 6,
+  "stars": 4201
+ },
+ "github.com/aarondl/sqlboiler/v4": {
+  "contributors": 185,
+  "imported_by": null,
+  "stars": 6978
+ },
+ "github.com/abahmed/kwatch": {
+  "contributors": 27,
+  "imported_by": null,
+  "stars": 1026
+ },
+ "github.com/abhimanyu003/sttr": {
+  "contributors": 15,
+  "imported_by": 0,
+  "stars": 1349
+ },
+ "github.com/abiosoft/colima": {
+  "contributors": 111,
+  "imported_by": null,
+  "stars": 31867
+ },
+ "github.com/achannarasappa/ticker/v5": {
+  "contributors": 19,
+  "imported_by": null,
+  "stars": 6274
+ },
+ "github.com/adnanh/webhook": {
+  "contributors": 65,
+  "imported_by": null,
+  "stars": 12241
+ },
+ "github.com/ahmetb/go-linq/v5": {
+  "contributors": 15,
+  "imported_by": 0,
+  "stars": 3787
+ },
+ "github.com/air-verse/air": {
+  "contributors": 122,
+  "imported_by": null,
+  "stars": 24157
+ },
+ "github.com/ajvb/kala": {
+  "contributors": 43,
+  "imported_by": 0,
+  "stars": 2156
+ },
+ "github.com/akrylysov/pogreb": {
+  "contributors": 13,
+  "imported_by": 67,
+  "stars": 1355
+ },
+ "github.com/alecthomas/kingpin/v2": {
+  "contributors": 75,
+  "imported_by": 1002,
+  "stars": 3565
+ },
  "github.com/alecthomas/kong": {
   "contributors": 102,
   "imported_by": 3272,
   "stars": 3210
+ },
+ "github.com/allegro/bigcache/v3": {
+  "contributors": 76,
+  "imported_by": 375,
+  "stars": 8171
+ },
+ "github.com/amacneil/dbmate/v2": {
+  "contributors": 95,
+  "imported_by": 0,
+  "stars": 7575
+ },
+ "github.com/anacrolix/torrent": {
+  "contributors": 135,
+  "imported_by": 558,
+  "stars": 6138
+ },
+ "github.com/anchore/syft": {
+  "contributors": 299,
+  "imported_by": null,
+  "stars": 9987
+ },
+ "github.com/anthonynsimon/bild": {
+  "contributors": 25,
+  "imported_by": 0,
+  "stars": 4222
+ },
+ "github.com/antonmedv/fx": {
+  "contributors": 48,
+  "imported_by": 0,
+  "stars": 20722
+ },
+ "github.com/apecloud/kubeblocks": {
+  "contributors": 125,
+  "imported_by": null,
+  "stars": 3175
+ },
+ "github.com/appleboy/gorush": {
+  "contributors": 63,
+  "imported_by": null,
+  "stars": 8800
+ },
+ "github.com/aptly-dev/aptly": {
+  "contributors": 167,
+  "imported_by": 0,
+  "stars": 2894
+ },
+ "github.com/ardanlabs/service": {
+  "contributors": 90,
+  "imported_by": null,
+  "stars": 4136
+ },
+ "github.com/arduino/arduino-cli": {
+  "contributors": 109,
+  "imported_by": null,
+  "stars": 5104
+ },
+ "github.com/arl/statsviz": {
+  "contributors": 12,
+  "imported_by": 190,
+  "stars": 3648
+ },
+ "github.com/asaskevich/govalidator/v12": {
+  "contributors": 120,
+  "imported_by": null,
+  "stars": 6199
+ },
+ "github.com/asciimoo/wuzz": {
+  "contributors": 37,
+  "imported_by": null,
+  "stars": 10745
+ },
+ "github.com/asynkron/protoactor-go": {
+  "contributors": 102,
+  "imported_by": null,
+  "stars": 5523
+ },
+ "github.com/authzed/spicedb": {
+  "contributors": 86,
+  "imported_by": null,
+  "stars": 7245
+ },
+ "github.com/aws/aws-sdk-go-v2": {
+  "contributors": 146,
+  "imported_by": 2,
+  "stars": 3692
+ },
+ "github.com/axllent/mailpit": {
+  "contributors": 56,
+  "imported_by": 0,
+  "stars": 11056
+ },
+ "github.com/beego/beego/v2": {
+  "contributors": 528,
+  "imported_by": 5,
+  "stars": 32428
+ },
+ "github.com/bitfield/script": {
+  "contributors": 21,
+  "imported_by": 164,
+  "stars": 7048
+ },
+ "github.com/blevesearch/bleve/v2": {
+  "contributors": 102,
+  "imported_by": 473,
+  "stars": 11262
+ },
+ "github.com/bluetuith-org/bluetuith": {
+  "contributors": 6,
+  "imported_by": 0,
+  "stars": 1432
+ },
+ "github.com/boyter/scc/v4": {
+  "contributors": 161,
+  "imported_by": null,
+  "stars": 8907
+ },
+ "github.com/brandonyoungdev/tldx": {
+  "contributors": 5,
+  "imported_by": 0,
+  "stars": 1936
+ },
+ "github.com/brianvoe/gofakeit/v7": {
+  "contributors": 78,
+  "imported_by": 442,
+  "stars": 5408
+ },
+ "github.com/buger/goreplay": {
+  "contributors": 136,
+  "imported_by": null,
+  "stars": 19333
+ },
+ "github.com/bwmarrin/discordgo": {
+  "contributors": 247,
+  "imported_by": 4984,
+  "stars": 5997
+ },
+ "github.com/bytebase/bytebase": {
+  "contributors": 110,
+  "imported_by": null,
+  "stars": 14754
+ },
+ "github.com/bytedance/sonic": {
+  "contributors": 51,
+  "imported_by": 1632,
+  "stars": 9662
+ },
+ "github.com/caarlos0/env/v11": {
+  "contributors": 77,
+  "imported_by": 1629,
+  "stars": 6363
+ },
+ "github.com/caddyserver/caddy/v2": {
+  "contributors": 484,
+  "imported_by": 2333,
+  "stars": 79671
+ },
+ "github.com/caddyserver/certmagic": {
+  "contributors": 81,
+  "imported_by": 631,
+  "stars": 5621
  },
  "github.com/casbin/casbin/v2": {
   "contributors": 173,
   "imported_by": 1618,
   "stars": 20514
  },
+ "github.com/casbin/casbin/v3": {
+  "contributors": 173,
+  "imported_by": 114,
+  "stars": 20514
+ },
+ "github.com/casdoor/casdoor": {
+  "contributors": 332,
+  "imported_by": null,
+  "stars": 14977
+ },
+ "github.com/cayleygraph/cayley": {
+  "contributors": 114,
+  "imported_by": 82,
+  "stars": 15068
+ },
  "github.com/centrifugal/centrifuge": {
   "contributors": 27,
   "imported_by": 56,
   "stars": 1504
+ },
+ "github.com/centrifugal/centrifugo/v6": {
+  "contributors": 57,
+  "imported_by": 0,
+  "stars": 11051
  },
  "github.com/charmbracelet/bubbletea": {
   "contributors": 180,
@@ -64,65 +454,490 @@
   "imported_by": 12752,
   "stars": 12084
  },
+ "github.com/charmbracelet/vhs": {
+  "contributors": 63,
+  "imported_by": null,
+  "stars": 21440
+ },
+ "github.com/chrislusf/gleam": {
+  "contributors": 29,
+  "imported_by": null,
+  "stars": 3567
+ },
+ "github.com/chromedp/chromedp": {
+  "contributors": 55,
+  "imported_by": 2402,
+  "stars": 13387
+ },
+ "github.com/cilium/ebpf": {
+  "contributors": 184,
+  "imported_by": 791,
+  "stars": 8051
+ },
+ "github.com/cloudflare/cloudflared": {
+  "contributors": 145,
+  "imported_by": null,
+  "stars": 16797
+ },
+ "github.com/cloudwego/hertz": {
+  "contributors": 90,
+  "imported_by": null,
+  "stars": 7413
+ },
+ "github.com/cloudwego/kitex": {
+  "contributors": 114,
+  "imported_by": 6,
+  "stars": 8075
+ },
+ "github.com/cloudwego/netpoll": {
+  "contributors": 39,
+  "imported_by": 69,
+  "stars": 4618
+ },
+ "github.com/cockroachdb/cockroach": {
+  "contributors": 1123,
+  "imported_by": null,
+  "stars": 32643
+ },
  "github.com/cockroachdb/pebble": {
   "contributors": 123,
   "imported_by": 851,
   "stars": 6149
+ },
+ "github.com/codenotary/immudb": {
+  "contributors": 80,
+  "imported_by": null,
+  "stars": 9053
  },
  "github.com/coder/websocket": {
   "contributors": 41,
   "imported_by": 2102,
   "stars": 5593
  },
+ "github.com/codesenberg/bombardier": {
+  "contributors": 7,
+  "imported_by": null,
+  "stars": 6858
+ },
+ "github.com/confluentinc/confluent-kafka-go/v2": {
+  "contributors": 116,
+  "imported_by": null,
+  "stars": 5176
+ },
+ "github.com/containers/podman-tui": {
+  "contributors": 17,
+  "imported_by": null,
+  "stars": 1279
+ },
+ "github.com/containrrr/shoutrrr": {
+  "contributors": 32,
+  "imported_by": 111,
+  "stars": 1725
+ },
+ "github.com/contentsquare/chproxy": {
+  "contributors": 66,
+  "imported_by": null,
+  "stars": 1488
+ },
+ "github.com/corazawaf/coraza/v3": {
+  "contributors": 65,
+  "imported_by": 86,
+  "stars": 4065
+ },
  "github.com/coreos/go-oidc/v3": {
   "contributors": 54,
   "imported_by": 2082,
   "stars": 2510
+ },
+ "github.com/cortesi/devd": {
+  "contributors": 21,
+  "imported_by": 11,
+  "stars": 3469
+ },
+ "github.com/cosmos/cosmos-sdk": {
+  "contributors": 857,
+  "imported_by": null,
+  "stars": 7095
+ },
+ "github.com/couchbase/moss": {
+  "contributors": 10,
+  "imported_by": 108,
+  "stars": 1013
+ },
+ "github.com/cshum/imagor": {
+  "contributors": 41,
+  "imported_by": 7,
+  "stars": 4066
+ },
+ "github.com/cweill/gotests": {
+  "contributors": 31,
+  "imported_by": 38,
+  "stars": 5341
+ },
+ "github.com/cybertec-postgresql/pg_timetable": {
+  "contributors": 29,
+  "imported_by": null,
+  "stars": 1408
+ },
+ "github.com/d5/tengo/v2": {
+  "contributors": 46,
+  "imported_by": 129,
+  "stars": 3849
+ },
+ "github.com/dagucloud/dagu/v2": {
+  "contributors": 135,
+  "imported_by": null,
+  "stars": 4704
  },
  "github.com/danielgtaylor/huma/v2": {
   "contributors": 145,
   "imported_by": 495,
   "stars": 4568
  },
+ "github.com/dave/jennifer": {
+  "contributors": 14,
+  "imported_by": 2,
+  "stars": 3642
+ },
+ "github.com/deckarep/golang-set/v3": {
+  "contributors": 49,
+  "imported_by": null,
+  "stars": 4782
+ },
+ "github.com/derailed/k9s": {
+  "contributors": 436,
+  "imported_by": null,
+  "stars": 35103
+ },
  "github.com/dgraph-io/badger/v4": {
   "contributors": 214,
   "imported_by": 1018,
   "stars": 15853
+ },
+ "github.com/dgraph-io/dgraph/v25": {
+  "contributors": 248,
+  "imported_by": null,
+  "stars": 21845
+ },
+ "github.com/dgraph-io/ristretto/v2": {
+  "contributors": 78,
+  "imported_by": 271,
+  "stars": 7015
+ },
+ "github.com/dnote/dnote": {
+  "contributors": 29,
+  "imported_by": null,
+  "stars": 3100
+ },
+ "github.com/documize/community": {
+  "contributors": 31,
+  "imported_by": null,
+  "stars": 2422
+ },
+ "github.com/dop251/goja": {
+  "contributors": 71,
+  "imported_by": 2141,
+  "stars": 7209
+ },
+ "github.com/doug-martin/goqu/v9": {
+  "contributors": 62,
+  "imported_by": 456,
+  "stars": 2676
+ },
+ "github.com/drakkan/sftpgo/v2": {
+  "contributors": 76,
+  "imported_by": null,
+  "stars": 12871
+ },
+ "github.com/dromara/carbon/v2": {
+  "contributors": 76,
+  "imported_by": 138,
+  "stars": 5227
+ },
+ "github.com/duke-git/lancet/v2": {
+  "contributors": 78,
+  "imported_by": null,
+  "stars": 5302
+ },
+ "github.com/dundee/gdu/v6": {
+  "contributors": 92,
+  "imported_by": null,
+  "stars": 6232
+ },
+ "github.com/dunglas/frankenphp": {
+  "contributors": 175,
+  "imported_by": 41,
+  "stars": 11568
+ },
+ "github.com/dunglas/mercure": {
+  "contributors": 107,
+  "imported_by": 10,
+  "stars": 5368
+ },
+ "github.com/dustin/go-humanize": {
+  "contributors": 41,
+  "imported_by": 8540,
+  "stars": 4861
+ },
+ "github.com/ebitengine/purego": {
+  "contributors": 29,
+  "imported_by": 572,
+  "stars": 4140
+ },
+ "github.com/elastic/go-elasticsearch/v9": {
+  "contributors": 82,
+  "imported_by": 113,
+  "stars": 6068
+ },
+ "github.com/elazarl/goproxy": {
+  "contributors": 120,
+  "imported_by": 835,
+  "stars": 6779
+ },
+ "github.com/emitter-io/emitter": {
+  "contributors": 24,
+  "imported_by": null,
+  "stars": 4010
+ },
+ "github.com/enterpilot/gomodel": {
+  "contributors": 43,
+  "imported_by": null,
+  "stars": 1335
+ },
+ "github.com/ethereum/go-ethereum": {
+  "contributors": null,
+  "imported_by": 4703,
+  "stars": null
+ },
+ "github.com/expr-lang/expr": {
+  "contributors": 103,
+  "imported_by": 702,
+  "stars": 8081
+ },
+ "github.com/flannel-io/flannel": {
+  "contributors": 285,
+  "imported_by": null,
+  "stars": 9569
+ },
+ "github.com/fleetdm/fleet/v4": {
+  "contributors": 574,
+  "imported_by": null,
+  "stars": 7278
+ },
+ "github.com/flosch/pongo2/v7": {
+  "contributors": 58,
+  "imported_by": 5,
+  "stars": 3085
+ },
+ "github.com/forceu/gokapi": {
+  "contributors": 23,
+  "imported_by": null,
+  "stars": 3043
+ },
+ "github.com/foxcpp/maddy": {
+  "contributors": 92,
+  "imported_by": null,
+  "stars": 6145
+ },
+ "github.com/g3n/engine": {
+  "contributors": 44,
+  "imported_by": null,
+  "stars": 3133
+ },
+ "github.com/gabrie30/ghorg": {
+  "contributors": 51,
+  "imported_by": 0,
+  "stars": 2169
+ },
+ "github.com/gagliardetto/solana-go": {
+  "contributors": 100,
+  "imported_by": 556,
+  "stars": 1587
+ },
+ "github.com/garethgeorge/backrest": {
+  "contributors": 77,
+  "imported_by": null,
+  "stars": 8004
+ },
+ "github.com/getfider/fider": {
+  "contributors": 81,
+  "imported_by": null,
+  "stars": 4637
  },
  "github.com/getsentry/sentry-go": {
   "contributors": 114,
   "imported_by": 2603,
   "stars": 1109
  },
+ "github.com/gilbertchen/duplicacy": {
+  "contributors": 52,
+  "imported_by": null,
+  "stars": 5709
+ },
  "github.com/gin-gonic/gin": {
   "contributors": 543,
   "imported_by": 80811,
   "stars": 89616
+ },
+ "github.com/gnolang/gno": {
+  "contributors": 148,
+  "imported_by": 3,
+  "stars": 1092
+ },
+ "github.com/go-acme/lego/v5": {
+  "contributors": 448,
+  "imported_by": null,
+  "stars": 10061
  },
  "github.com/go-chi/chi/v5": {
   "contributors": 185,
   "imported_by": 17260,
   "stars": 23193
  },
+ "github.com/go-co-op/gocron/v2": {
+  "contributors": 50,
+  "imported_by": 645,
+  "stars": 7201
+ },
+ "github.com/go-git/go-git/v6": {
+  "contributors": 363,
+  "imported_by": 220,
+  "stars": 7867
+ },
+ "github.com/go-gormigrate/gormigrate/v2": {
+  "contributors": 23,
+  "imported_by": 352,
+  "stars": 1179
+ },
+ "github.com/go-jet/jet/v2": {
+  "contributors": 71,
+  "imported_by": null,
+  "stars": 3839
+ },
+ "github.com/go-kratos/kratos/v3": {
+  "contributors": 317,
+  "imported_by": 40,
+  "stars": 26051
+ },
+ "github.com/go-mysql-org/go-mysql": {
+  "contributors": 241,
+  "imported_by": null,
+  "stars": 4979
+ },
+ "github.com/go-nunu/nunu": {
+  "contributors": 10,
+  "imported_by": null,
+  "stars": 2614
+ },
+ "github.com/go-ozzo/ozzo-validation/v4": {
+  "contributors": 46,
+  "imported_by": 1331,
+  "stars": 4158
+ },
  "github.com/go-playground/validator/v10": {
   "contributors": 301,
   "imported_by": 22871,
   "stars": 20250
+ },
+ "github.com/go-rod/rod": {
+  "contributors": 66,
+  "imported_by": 854,
+  "stars": 7162
+ },
+ "github.com/go-sql-driver/mysql": {
+  "contributors": 184,
+  "imported_by": 44141,
+  "stars": 15296
+ },
+ "github.com/go-swagger/go-swagger": {
+  "contributors": 383,
+  "imported_by": 17,
+  "stars": 10008
+ },
+ "github.com/go-task/task/v3": {
+  "contributors": 271,
+  "imported_by": 21,
+  "stars": 16404
+ },
+ "github.com/go-vgo/robotgo": {
+  "contributors": 32,
+  "imported_by": 503,
+  "stars": 10914
+ },
+ "github.com/gocolly/colly/v2": {
+  "contributors": 142,
+  "imported_by": 1154,
+  "stars": 25608
  },
  "github.com/gofiber/fiber/v2": {
   "contributors": 526,
   "imported_by": 13345,
   "stars": 40345
  },
+ "github.com/gogf/gf/v2": {
+  "contributors": 306,
+  "imported_by": 24,
+  "stars": 13320
+ },
  "github.com/golang-jwt/jwt/v5": {
   "contributors": 123,
   "imported_by": 19155,
   "stars": 9281
  },
+ "github.com/golang-migrate/migrate/v4": {
+  "contributors": 275,
+  "imported_by": 7545,
+  "stars": 19104
+ },
+ "github.com/golang/protobuf": {
+  "contributors": 94,
+  "imported_by": null,
+  "stars": 10077
+ },
+ "github.com/golang/vscode-go": {
+  "contributors": 352,
+  "imported_by": null,
+  "stars": 4279
+ },
+ "github.com/golangci/golangci-lint/v2": {
+  "contributors": 397,
+  "imported_by": null,
+  "stars": 19556
+ },
+ "github.com/google/go-cmp": {
+  "contributors": 33,
+  "imported_by": null,
+  "stars": 4685
+ },
+ "github.com/google/go-github/v93": {
+  "contributors": 943,
+  "imported_by": null,
+  "stars": 11351
+ },
+ "github.com/google/ko": {
+  "contributors": 127,
+  "imported_by": null,
+  "stars": 8596
+ },
+ "github.com/google/osv-scanner/v2": {
+  "contributors": 133,
+  "imported_by": null,
+  "stars": 11651
+ },
  "github.com/google/uuid": {
   "contributors": 54,
   "imported_by": 93657,
   "stars": 6167
+ },
+ "github.com/gopherjs/gopherjs": {
+  "contributors": 74,
+  "imported_by": null,
+  "stars": 13199
+ },
+ "github.com/goreleaser/goreleaser/v2": {
+  "contributors": 534,
+  "imported_by": 0,
+  "stars": 16162
  },
  "github.com/gorilla/mux": {
   "contributors": 118,
@@ -134,60 +949,380 @@
   "imported_by": 36405,
   "stars": 24884
  },
+ "github.com/gorse-io/gorse": {
+  "contributors": 71,
+  "imported_by": null,
+  "stars": 9932
+ },
+ "github.com/graph-gophers/graphql-go": {
+  "contributors": 105,
+  "imported_by": 1101,
+  "stars": 4750
+ },
+ "github.com/graphql-go/graphql": {
+  "contributors": 105,
+  "imported_by": 1581,
+  "stars": 10145
+ },
+ "github.com/guptarohit/asciigraph": {
+  "contributors": 20,
+  "imported_by": 283,
+  "stars": 3102
+ },
+ "github.com/hajimehoshi/ebiten/v2": {
+  "contributors": 138,
+  "imported_by": 2535,
+  "stars": 13665
+ },
+ "github.com/harness/gitness": {
+  "contributors": 98,
+  "imported_by": null,
+  "stars": 38980
+ },
+ "github.com/hashicorp/packer": {
+  "contributors": 1569,
+  "imported_by": null,
+  "stars": 15833
+ },
+ "github.com/hashicorp/raft": {
+  "contributors": 137,
+  "imported_by": 1553,
+  "stars": 9175
+ },
+ "github.com/hatchet-dev/hatchet": {
+  "contributors": 95,
+  "imported_by": null,
+  "stars": 8366
+ },
  "github.com/hibiken/asynq": {
   "contributors": 71,
   "imported_by": 1284,
   "stars": 13859
+ },
+ "github.com/huandu/xstrings": {
+  "contributors": 14,
+  "imported_by": 453,
+  "stars": 1414
+ },
+ "github.com/imroc/req/v3": {
+  "contributors": 49,
+  "imported_by": 737,
+  "stars": 4875
+ },
+ "github.com/influxdata/influxdb/v2": {
+  "contributors": 696,
+  "imported_by": 5,
+  "stars": 31836
+ },
+ "github.com/ipfs/kubo": {
+  "contributors": 469,
+  "imported_by": 5,
+  "stars": 17194
  },
  "github.com/jackc/pgx/v5": {
   "contributors": 443,
   "imported_by": 12108,
   "stars": 14485
  },
+ "github.com/jaegertracing/jaeger": {
+  "contributors": 557,
+  "imported_by": null,
+  "stars": 23456
+ },
+ "github.com/janpfeifer/gonb": {
+  "contributors": 11,
+  "imported_by": 0,
+  "stars": 1055
+ },
+ "github.com/jellydator/ttlcache/v3": {
+  "contributors": 44,
+  "imported_by": 501,
+  "stars": 1319
+ },
+ "github.com/jinzhu/now": {
+  "contributors": 21,
+  "imported_by": 595,
+  "stars": 4716
+ },
  "github.com/jmoiron/sqlx": {
   "contributors": 90,
   "imported_by": 17290,
   "stars": 17749
+ },
+ "github.com/joho/godotenv": {
+  "contributors": 51,
+  "imported_by": 51496,
+  "stars": 10694
+ },
+ "github.com/juicedata/juicefs": {
+  "contributors": 217,
+  "imported_by": 0,
+  "stars": 14793
  },
  "github.com/julienschmidt/httprouter": {
   "contributors": 53,
   "imported_by": 10221,
   "stars": 17142
  },
+ "github.com/junegunn/fzf": {
+  "contributors": 340,
+  "imported_by": null,
+  "stars": 84547
+ },
+ "github.com/k0sproject/k0s": {
+  "contributors": 185,
+  "imported_by": null,
+  "stars": 6625
+ },
+ "github.com/k3d-io/k3d/v5": {
+  "contributors": 157,
+  "imported_by": null,
+  "stars": 6631
+ },
+ "github.com/k3s-io/k3s": {
+  "contributors": 358,
+  "imported_by": 0,
+  "stars": 34557
+ },
  "github.com/knadh/koanf/v2": {
   "contributors": 92,
   "imported_by": 1353,
   "stars": 4249
+ },
+ "github.com/krotik/eliasdb": {
+  "contributors": 6,
+  "imported_by": null,
+  "stars": 1035
+ },
+ "github.com/kubeshark/kubeshark": {
+  "contributors": 56,
+  "imported_by": 0,
+  "stars": 12150
  },
  "github.com/labstack/echo/v4": {
   "contributors": 345,
   "imported_by": 14764,
   "stars": 32852
  },
+ "github.com/lib/pq": {
+  "contributors": 173,
+  "imported_by": 47675,
+  "stars": 9977
+ },
+ "github.com/lightningnetwork/lnd": {
+  "contributors": 461,
+  "imported_by": 24,
+  "stars": 8218
+ },
+ "github.com/lima-vm/lima/v2": {
+  "contributors": 262,
+  "imported_by": null,
+  "stars": 22503
+ },
+ "github.com/lindb/lindb": {
+  "contributors": 29,
+  "imported_by": null,
+  "stars": 3063
+ },
+ "github.com/linkedin/goavro/v2": {
+  "contributors": 68,
+  "imported_by": 309,
+  "stars": 1074
+ },
+ "github.com/liweiyi88/onedump": {
+  "contributors": 3,
+  "imported_by": null,
+  "stars": 1003
+ },
+ "github.com/lonng/nano": {
+  "contributors": 21,
+  "imported_by": 22,
+  "stars": 3230
+ },
+ "github.com/lotusdblabs/lotusdb/v2": {
+  "contributors": 22,
+  "imported_by": 3,
+  "stars": 2256
+ },
+ "github.com/luraproject/lura/v3": {
+  "contributors": 52,
+  "imported_by": null,
+  "stars": 6807
+ },
+ "github.com/magefile/mage": {
+  "contributors": 77,
+  "imported_by": null,
+  "stars": 4710
+ },
  "github.com/maragudk/gomponents": {
   "contributors": 22,
   "imported_by": 0,
   "stars": 1924
+ },
+ "github.com/mark3labs/mcp-go": {
+  "contributors": 279,
+  "imported_by": null,
+  "stars": 9255
  },
  "github.com/markbates/goth": {
   "contributors": 186,
   "imported_by": 876,
   "stars": 6626
  },
+ "github.com/maruel/panicparse/v2": {
+  "contributors": 17,
+  "imported_by": null,
+  "stars": 3703
+ },
  "github.com/mattn/go-sqlite3": {
   "contributors": 216,
   "imported_by": 22593,
   "stars": 9282
+ },
+ "github.com/maxence-charriere/go-app/v11": {
+  "contributors": 35,
+  "imported_by": null,
+  "stars": 8987
+ },
+ "github.com/maypok86/otter/v2": {
+  "contributors": 11,
+  "imported_by": 107,
+  "stars": 2714
+ },
+ "github.com/megaease/easegress/v2": {
+  "contributors": 78,
+  "imported_by": null,
+  "stars": 5869
+ },
+ "github.com/melkeydev/go-blueprint": {
+  "contributors": 83,
+  "imported_by": null,
+  "stars": 8985
+ },
+ "github.com/mgechev/revive": {
+  "contributors": 157,
+  "imported_by": 2,
+  "stars": 5573
+ },
+ "github.com/miekg/dns": {
+  "contributors": 269,
+  "imported_by": 8877,
+  "stars": 8825
+ },
+ "github.com/mikestefanello/pagoda": {
+  "contributors": 15,
+  "imported_by": null,
+  "stars": 2965
+ },
+ "github.com/milvus-io/milvus": {
+  "contributors": 414,
+  "imported_by": 0,
+  "stars": 46755
+ },
+ "github.com/minio/minio": {
+  "contributors": 553,
+  "imported_by": null,
+  "stars": 4854
+ },
+ "github.com/minio/minio-go/v7": {
+  "contributors": 245,
+  "imported_by": 3544,
+  "stars": 3021
+ },
+ "github.com/mjl-/mox": {
+  "contributors": 29,
+  "imported_by": null,
+  "stars": 5974
+ },
+ "github.com/moby/moby/v2": {
+  "contributors": 2670,
+  "imported_by": null,
+  "stars": 72328
+ },
+ "github.com/montanaflynn/stats": {
+  "contributors": 40,
+  "imported_by": 1227,
+  "stars": 3031
+ },
+ "github.com/msoap/shell2http": {
+  "contributors": 6,
+  "imported_by": null,
+  "stars": 1518
+ },
+ "github.com/mudler/LocalAI": {
+  "contributors": 298,
+  "imported_by": null,
+  "stars": 50600
+ },
+ "github.com/mum4k/termdash": {
+  "contributors": 22,
+  "imported_by": 121,
+  "stars": 3049
+ },
+ "github.com/mxschmitt/playwright-go": {
+  "contributors": 34,
+  "imported_by": 97,
+  "stars": 3548
  },
  "github.com/nalgeon/redka": {
   "contributors": 8,
   "imported_by": 10,
   "stars": 4567
  },
+ "github.com/nats-io/nats-server/v2": {
+  "contributors": 286,
+  "imported_by": null,
+  "stars": 21204
+ },
  "github.com/nats-io/nats.go": {
   "contributors": 204,
   "imported_by": 5798,
   "stars": 6821
+ },
+ "github.com/naughtygopher/goapp": {
+  "contributors": 2,
+  "imported_by": null,
+  "stars": 1076
+ },
+ "github.com/nsf/termbox-go": {
+  "contributors": 69,
+  "imported_by": 2349,
+  "stars": 4786
+ },
+ "github.com/nutsdb/nutsdb": {
+  "contributors": 74,
+  "imported_by": 54,
+  "stars": 3587
+ },
+ "github.com/oam-dev/kubevela": {
+  "contributors": 296,
+  "imported_by": null,
+  "stars": 7930
+ },
+ "github.com/oapi-codegen/oapi-codegen/v2": {
+  "contributors": 312,
+  "imported_by": null,
+  "stars": 8676
+ },
+ "github.com/ofabry/go-callvis": {
+  "contributors": 26,
+  "imported_by": null,
+  "stars": 6526
+ },
+ "github.com/offen/docker-volume-backup": {
+  "contributors": 49,
+  "imported_by": null,
+  "stars": 4081
+ },
+ "github.com/oklog/ulid/v2": {
+  "contributors": 22,
+  "imported_by": 1903,
+  "stars": 5052
+ },
+ "github.com/ollama/ollama": {
+  "contributors": 631,
+  "imported_by": 0,
+  "stars": 188401
  },
  "github.com/onsi/ginkgo/v2": {
   "contributors": 243,
@@ -199,6 +1334,91 @@
   "imported_by": 4451,
   "stars": 2359
  },
+ "github.com/openfga/openfga": {
+  "contributors": 122,
+  "imported_by": null,
+  "stars": 6205
+ },
+ "github.com/openflagr/flagr": {
+  "contributors": 64,
+  "imported_by": null,
+  "stars": 2615
+ },
+ "github.com/openrundev/openrun": {
+  "contributors": 2,
+  "imported_by": null,
+  "stars": 1008
+ },
+ "github.com/openziti/ziti/v2": {
+  "contributors": 65,
+  "imported_by": null,
+  "stars": 4519
+ },
+ "github.com/ory/keto": {
+  "contributors": 87,
+  "imported_by": null,
+  "stars": 5423
+ },
+ "github.com/osrg/gobgp/v4": {
+  "contributors": 263,
+  "imported_by": null,
+  "stars": 4122
+ },
+ "github.com/otiai10/gosseract/v2": {
+  "contributors": 37,
+  "imported_by": 141,
+  "stars": 3151
+ },
+ "github.com/ovh/cds": {
+  "contributors": 115,
+  "imported_by": null,
+  "stars": 4846
+ },
+ "github.com/ovh/utask": {
+  "contributors": 32,
+  "imported_by": 3,
+  "stars": 1414
+ },
+ "github.com/panjf2000/ants/v2": {
+  "contributors": 36,
+  "imported_by": 1302,
+  "stars": 14524
+ },
+ "github.com/panjf2000/gnet/v2": {
+  "contributors": 36,
+  "imported_by": 167,
+  "stars": 11271
+ },
+ "github.com/pdfcpu/pdfcpu": {
+  "contributors": 53,
+  "imported_by": null,
+  "stars": 8924
+ },
+ "github.com/peco/peco": {
+  "contributors": 71,
+  "imported_by": 25,
+  "stars": 7912
+ },
+ "github.com/philippgille/chromem-go": {
+  "contributors": 10,
+  "imported_by": 122,
+  "stars": 1076
+ },
+ "github.com/pingcap/tidb": {
+  "contributors": 1099,
+  "imported_by": null,
+  "stars": 40787
+ },
+ "github.com/pion/webrtc/v4": {
+  "contributors": 279,
+  "imported_by": 473,
+  "stars": 16934
+ },
+ "github.com/pipe-cd/pipecd": {
+  "contributors": 184,
+  "imported_by": null,
+  "stars": 1374
+ },
  "github.com/pkg/errors": {
   "contributors": 45,
   "imported_by": 75687,
@@ -209,60 +1429,210 @@
   "imported_by": 440,
   "stars": 61594
  },
+ "github.com/pointlander/peg": {
+  "contributors": 47,
+  "imported_by": null,
+  "stars": 1122
+ },
+ "github.com/pomerium/pomerium": {
+  "contributors": 106,
+  "imported_by": null,
+  "stars": 5123
+ },
  "github.com/pressly/goose/v3": {
   "contributors": 154,
   "imported_by": 3081,
   "stars": 11788
+ },
+ "github.com/prest/prest/v2": {
+  "contributors": 83,
+  "imported_by": 0,
+  "stars": 4641
  },
  "github.com/prometheus/client_golang": {
   "contributors": 310,
   "imported_by": 38448,
   "stars": 6053
  },
+ "github.com/prometheus/prometheus": {
+  "contributors": 1555,
+  "imported_by": null,
+  "stars": 67933
+ },
+ "github.com/pterm/pterm": {
+  "contributors": 70,
+  "imported_by": 1250,
+  "stars": 5571
+ },
+ "github.com/qmuntal/stateless": {
+  "contributors": 10,
+  "imported_by": 36,
+  "stars": 1400
+ },
+ "github.com/quic-go/quic-go": {
+  "contributors": 133,
+  "imported_by": 1233,
+  "stars": 11861
+ },
  "github.com/qyiun666/MemHop": {
   "contributors": 1,
   "imported_by": null,
   "stars": 28
+ },
+ "github.com/rakyll/hey": {
+  "contributors": 51,
+  "imported_by": null,
+  "stars": 20814
+ },
+ "github.com/raviqqe/muffet/v2": {
+  "contributors": 26,
+  "imported_by": null,
+  "stars": 2619
  },
  "github.com/redis/go-redis/v9": {
   "contributors": 498,
   "imported_by": 16692,
   "stars": 22292
  },
+ "github.com/restic/restic": {
+  "contributors": 515,
+  "imported_by": 8,
+  "stars": 37533
+ },
  "github.com/riverqueue/river": {
   "contributors": 49,
   "imported_by": 216,
   "stars": 5953
+ },
+ "github.com/roadrunner-server/roadrunner/v3": {
+  "contributors": 69,
+  "imported_by": null,
+  "stars": 8525
+ },
+ "github.com/root-gg/plik": {
+  "contributors": 50,
+  "imported_by": null,
+  "stars": 1853
+ },
+ "github.com/rosedblabs/rosedb/v2": {
+  "contributors": 60,
+  "imported_by": 14,
+  "stars": 4886
  },
  "github.com/rqlite/rqlite": {
   "contributors": 69,
   "imported_by": null,
   "stars": 17980
  },
+ "github.com/rs/xid": {
+  "contributors": 51,
+  "imported_by": 3717,
+  "stars": 4280
+ },
  "github.com/rs/zerolog": {
   "contributors": 180,
   "imported_by": 18428,
   "stars": 12537
+ },
+ "github.com/rubenv/sql-migrate": {
+  "contributors": 76,
+  "imported_by": 1663,
+  "stars": 3414
+ },
+ "github.com/samber/do/v2": {
+  "contributors": 21,
+  "imported_by": 188,
+  "stars": 2840
  },
  "github.com/samber/lo": {
   "contributors": 175,
   "imported_by": 5011,
   "stars": 21457
  },
+ "github.com/samber/mo": {
+  "contributors": 29,
+  "imported_by": 241,
+  "stars": 3436
+ },
+ "github.com/sashabaranov/go-openai": {
+  "contributors": 187,
+  "imported_by": 2491,
+  "stars": 10811
+ },
+ "github.com/scaleway/scaleway-cli/v2": {
+  "contributors": 73,
+  "imported_by": null,
+  "stars": 1030
+ },
+ "github.com/schollz/croc/v11": {
+  "contributors": 178,
+  "imported_by": null,
+  "stars": 41069
+ },
+ "github.com/schollz/progressbar/v3": {
+  "contributors": 77,
+  "imported_by": 2626,
+  "stars": 4704
+ },
  "github.com/segmentio/kafka-go": {
   "contributors": 156,
   "imported_by": 3810,
   "stars": 8644
+ },
+ "github.com/sensepost/gowitness": {
+  "contributors": 46,
+  "imported_by": null,
+  "stars": 4570
+ },
+ "github.com/shirou/gopsutil/v4": {
+  "contributors": 406,
+  "imported_by": 0,
+  "stars": 11945
  },
  "github.com/shopspring/decimal": {
   "contributors": 84,
   "imported_by": 7120,
   "stars": 7529
  },
+ "github.com/sigstore/cosign/v3": {
+  "contributors": 276,
+  "imported_by": null,
+  "stars": 6486
+ },
  "github.com/sirupsen/logrus": {
   "contributors": 320,
   "imported_by": 69229,
   "stars": 25779
+ },
+ "github.com/skeema/skeema": {
+  "contributors": 13,
+  "imported_by": null,
+  "stars": 1382
+ },
+ "github.com/slack-go/slack": {
+  "contributors": 470,
+  "imported_by": 2247,
+  "stars": 4972
+ },
+ "github.com/smallnest/rpcx": {
+  "contributors": 83,
+  "imported_by": null,
+  "stars": 8315
+ },
+ "github.com/sosedoff/pgweb": {
+  "contributors": 67,
+  "imported_by": null,
+  "stars": 9565
+ },
+ "github.com/sourcegraph/conc": {
+  "contributors": 22,
+  "imported_by": 139,
+  "stars": 10435
+ },
+ "github.com/spf13/afero": {
+  "contributors": 100,
+  "imported_by": 3985,
+  "stars": 6730
  },
  "github.com/spf13/cobra": {
   "contributors": 330,
@@ -279,30 +1649,150 @@
   "imported_by": 5,
   "stars": 18517
  },
+ "github.com/stefanprodan/podinfo": {
+  "contributors": 72,
+  "imported_by": null,
+  "stars": 6054
+ },
  "github.com/stretchr/testify": {
   "contributors": 323,
   "imported_by": 15,
   "stars": 26266
+ },
+ "github.com/taubyte/tau": {
+  "contributors": 19,
+  "imported_by": null,
+  "stars": 5176
+ },
+ "github.com/tdewolff/minify/v2": {
+  "contributors": 60,
+  "imported_by": 566,
+  "stars": 4158
+ },
+ "github.com/tendermint/tendermint": {
+  "contributors": 253,
+  "imported_by": null,
+  "stars": 5867
  },
  "github.com/testcontainers/testcontainers-go": {
   "contributors": 327,
   "imported_by": 2396,
   "stars": 5039
  },
+ "github.com/thomaspoignant/go-feature-flag": {
+  "contributors": 109,
+  "imported_by": 21,
+  "stars": 2149
+ },
+ "github.com/tidwall/buntdb": {
+  "contributors": 17,
+  "imported_by": 747,
+  "stars": 4872
+ },
+ "github.com/tidwall/gjson": {
+  "contributors": 32,
+  "imported_by": 7535,
+  "stars": 15581
+ },
+ "github.com/tidwall/tile38": {
+  "contributors": 78,
+  "imported_by": null,
+  "stars": 9760
+ },
+ "github.com/tinygo-org/tinygo": {
+  "contributors": 286,
+  "imported_by": 0,
+  "stars": 17952
+ },
+ "github.com/tmc/langchaingo": {
+  "contributors": 187,
+  "imported_by": null,
+  "stars": 9793
+ },
+ "github.com/tomwright/dasel/v3": {
+  "contributors": 36,
+  "imported_by": null,
+  "stars": 8128
+ },
+ "github.com/traefik/traefik/v3": {
+  "contributors": 1163,
+  "imported_by": null,
+  "stars": 65791
+ },
+ "github.com/trickstercache/trickster/v2": {
+  "contributors": 83,
+  "imported_by": null,
+  "stars": 2094
+ },
+ "github.com/tsenart/vegeta/v12": {
+  "contributors": 85,
+  "imported_by": null,
+  "stars": 25258
+ },
  "github.com/twitchtv/twirp": {
   "contributors": 99,
   "imported_by": 634,
   "stars": 7530
+ },
+ "github.com/txn2/kubefwd": {
+  "contributors": 51,
+  "imported_by": null,
+  "stars": 4190
+ },
+ "github.com/unidoc/unioffice/v2": {
+  "contributors": 20,
+  "imported_by": null,
+  "stars": 4946
+ },
+ "github.com/updatecli/updatecli": {
+  "contributors": 113,
+  "imported_by": null,
+  "stars": 1026
+ },
+ "github.com/upper/db/v4": {
+  "contributors": 50,
+  "imported_by": 117,
+  "stars": 3662
+ },
+ "github.com/uptrace/bun": {
+  "contributors": 158,
+  "imported_by": 1366,
+  "stars": 5005
  },
  "github.com/urfave/cli/v2": {
   "contributors": 403,
   "imported_by": 11950,
   "stars": 24330
  },
+ "github.com/urfave/negroni/v3": {
+  "contributors": 97,
+  "imported_by": 41,
+  "stars": 7525
+ },
  "github.com/valyala/fasthttp": {
   "contributors": 302,
   "imported_by": 5966,
   "stars": 23526
+ },
+ "github.com/valyala/quicktemplate": {
+  "contributors": 18,
+  "imported_by": 358,
+  "stars": 3325
+ },
+ "github.com/vektra/mockery/v3": {
+  "contributors": 178,
+  "imported_by": null,
+  "stars": 7186
+ },
+ "github.com/viccon/sturdyc": {
+  "contributors": 2,
+  "imported_by": 26,
+  "stars": 1286
+ },
+ "github.com/wagoodman/dive": {
+  "contributors": 68,
+  "imported_by": null,
+  "stars": 54773
  },
  "github.com/wailsapp/wails/v2": {
   "contributors": 491,
@@ -314,15 +1804,100 @@
   "imported_by": 97,
   "stars": 465
  },
+ "github.com/wencaiwulue/kubevpn/v2": {
+  "contributors": 23,
+  "imported_by": null,
+  "stars": 1370
+ },
+ "github.com/xjasonlyu/tun2socks/v2": {
+  "contributors": 16,
+  "imported_by": null,
+  "stars": 5597
+ },
+ "github.com/xo/dbtpl": {
+  "contributors": 31,
+  "imported_by": 0,
+  "stars": 3898
+ },
+ "github.com/xo/usql": {
+  "contributors": 45,
+  "imported_by": null,
+  "stars": 10182
+ },
+ "github.com/xtaci/kcp-go/v5": {
+  "contributors": 35,
+  "imported_by": 259,
+  "stars": 4553
+ },
+ "github.com/xuri/excelize/v2": {
+  "contributors": 370,
+  "imported_by": 2822,
+  "stars": 21157
+ },
+ "github.com/xyproto/algernon": {
+  "contributors": 18,
+  "imported_by": 0,
+  "stars": 3027
+ },
+ "github.com/yuin/goldmark/v2": {
+  "contributors": 65,
+  "imported_by": 0,
+  "stars": 5117
+ },
+ "github.com/yuin/gopher-lua": {
+  "contributors": 58,
+  "imported_by": 1472,
+  "stars": 7013
+ },
+ "github.com/yusufcanb/tlm": {
+  "contributors": 9,
+  "imported_by": 0,
+  "stars": 1488
+ },
  "github.com/zendev-sh/zenflow": {
   "contributors": 5,
   "imported_by": 2,
   "stars": 59
  },
+ "github.com/zeromicro/go-zero": {
+  "contributors": 352,
+  "imported_by": null,
+  "stars": 33449
+ },
+ "go-micro.dev/v6": {
+  "contributors": 220,
+  "imported_by": null,
+  "stars": 23075
+ },
  "go.etcd.io/bbolt": {
   "contributors": 252,
   "imported_by": 4250,
   "stars": 9881
+ },
+ "go.etcd.io/etcd/v3": {
+  "contributors": 1232,
+  "imported_by": null,
+  "stars": 52669
+ },
+ "go.flipt.io/flipt": {
+  "contributors": 103,
+  "imported_by": null,
+  "stars": 4954
+ },
+ "go.k6.io/k6/v2": {
+  "contributors": 306,
+  "imported_by": null,
+  "stars": 32426
+ },
+ "go.keploy.io/server/v3": {
+  "contributors": 164,
+  "imported_by": 0,
+  "stars": 20035
+ },
+ "go.mongodb.org/mongo-driver/v2": {
+  "contributors": 195,
+  "imported_by": null,
+  "stars": 8549
  },
  "go.opentelemetry.io/otel": {
   "contributors": 456,
@@ -334,6 +1909,11 @@
   "imported_by": 796,
   "stars": 1002
  },
+ "go.uber.org/fx": {
+  "contributors": 81,
+  "imported_by": 3083,
+  "stars": 7735
+ },
  "go.uber.org/mock": {
   "contributors": 133,
   "imported_by": 4006,
@@ -344,14 +1924,124 @@
   "imported_by": 46751,
   "stars": 24705
  },
+ "go.woodpecker-ci.org/woodpecker/v3": {
+  "contributors": 710,
+  "imported_by": null,
+  "stars": 8298
+ },
+ "goa.design/goa/v3": {
+  "contributors": 152,
+  "imported_by": null,
+  "stars": 6121
+ },
+ "gocv.io/x/gocv": {
+  "contributors": 179,
+  "imported_by": 852,
+  "stars": 7519
+ },
+ "gofr.dev": {
+  "contributors": 183,
+  "imported_by": null,
+  "stars": 20777
+ },
+ "golang.org/x/oauth2": {
+  "contributors": 170,
+  "imported_by": 28557,
+  "stars": 5909
+ },
+ "gonum.org/v1/gonum": {
+  "contributors": 154,
+  "imported_by": 3,
+  "stars": 8466
+ },
+ "google.golang.org/api": {
+  "contributors": 124,
+  "imported_by": 2,
+  "stars": 4501
+ },
  "google.golang.org/grpc": {
   "contributors": 587,
   "imported_by": 87092,
   "stars": 23135
  },
+ "gopkg.in/telebot.v4": {
+  "contributors": 108,
+  "imported_by": 116,
+  "stars": 4652
+ },
+ "goravel": {
+  "contributors": 11,
+  "imported_by": null,
+  "stars": 4919
+ },
  "gorm.io/gorm": {
   "contributors": 475,
   "imported_by": 44668,
   "stars": 40002
+ },
+ "goshs.de/goshs/v2": {
+  "contributors": 12,
+  "imported_by": null,
+  "stars": 1027
+ },
+ "k8s.io/kubernetes": {
+  "contributors": 6037,
+  "imported_by": null,
+  "stars": 129266
+ },
+ "k8s.io/minikube": {
+  "contributors": 1119,
+  "imported_by": null,
+  "stars": 32279
+ },
+ "kusionstack.io/kusion": {
+  "contributors": 40,
+  "imported_by": null,
+  "stars": 1322
+ },
+ "loov.dev/lensm": {
+  "contributors": 5,
+  "imported_by": null,
+  "stars": 3687
+ },
+ "mvdan.cc/sh/v3": {
+  "contributors": 112,
+  "imported_by": null,
+  "stars": 9229
+ },
+ "px.dev/pixie": {
+  "contributors": 92,
+  "imported_by": null,
+  "stars": 6566
+ },
+ "resty.dev/v3": {
+  "contributors": 170,
+  "imported_by": 409,
+  "stars": 11830
+ },
+ "sigs.k8s.io/kind": {
+  "contributors": 383,
+  "imported_by": 5,
+  "stars": 15652
+ },
+ "src.elv.sh": {
+  "contributors": 99,
+  "imported_by": null,
+  "stars": 6401
+ },
+ "trpc.group/trpc-go/trpc-agent-go": {
+  "contributors": 66,
+  "imported_by": null,
+  "stars": 1949
+ },
+ "unknwon.dev/ini/v2": {
+  "contributors": 67,
+  "imported_by": null,
+  "stars": 3538
+ },
+ "vitess.io/vitess": {
+  "contributors": 598,
+  "imported_by": null,
+  "stars": 21438
  }
 }

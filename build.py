@@ -54,6 +54,7 @@ def main():
             "generated_at": data.get("generated_at") or datetime.now(timezone.utc).isoformat(),
             "count": len(items),
             "weights": data.get("weights", {}),
+            "weights_app": data.get("weights_app", {}),
             "thresholds": data.get("thresholds", {}),
             "sources": [
                 "GitHub REST API",

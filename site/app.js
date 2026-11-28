@@ -1,7 +1,7 @@
 "use strict";
 
 const DATA_URL = "./data.json";
-const state = { q: "", cat: "", tier: "", sort: "score", dir: -1, data: null };
+const state = { q: "", cat: "", tier: "", kind: "", sort: "score", dir: -1, data: null };
 
 const $ = (sel) => document.querySelector(sel);
 const fmt = (n) => (n == null ? "—" : n.toLocaleString("es-CL"));
@@ -21,12 +21,14 @@ function tierClass(tier) {
 
 function kpis(items) {
   const core = items.filter((i) => i.tier === "core").length;
-  const desc = items.filter((i) => i.tier === "descartado").length;
+  const libs = items.filter((i) => (i.kind || "lib") === "lib").length;
+  const apps = items.length - libs;
   const imports = items.reduce((a, i) => a + (i.metrics.imported_by || 0), 0);
   $("#kpis").innerHTML = `
-    <div class="kpi"><b>${items.length}</b><span>módulos</span></div>
+    <div class="kpi"><b>${items.length}</b><span>entradas</span></div>
+    <div class="kpi"><b>${libs}</b><span>librerías</span></div>
+    <div class="kpi"><b>${apps}</b><span>apps y servidores</span></div>
     <div class="kpi"><b>${core}</b><span>core</span></div>
-    <div class="kpi"><b>${desc}</b><span>descartados</span></div>
     <div class="kpi"><b>${fmt(imports)}</b><span>imports sumados</span></div>`;
 }
 
@@ -70,6 +72,7 @@ function filtered() {
   const rows = state.data.items.filter((i) => {
     if (state.cat && i.category !== state.cat) return false;
     if (state.tier && i.tier !== state.tier) return false;
+    if (state.kind && (i.kind || "lib") !== state.kind) return false;
     return !match || match(i);
   });
   const key = state.sort;
@@ -112,13 +115,14 @@ function render() {
   $("#rows").innerHTML = rows
     .map((i) => {
       const m = i.metrics;
+      const kind = i.kind || "lib";
       const link = m.moved_to || `https://github.com/${i.repo}`;
       const release = m.latest_release
         ? `<span class="fine"> · ${esc(m.latest_release)}</span>`
         : "";
       return `<tr>
         <td class="cell-mod" data-label="Módulo">
-          <div class="mod"><a href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(i.module)}</a>${release}</div>
+          <div class="mod"><span class="kind k-${kind}" title="${kind === "app" ? "app o servidor: no es un paquete importable" : "librería importable"}">${kind}</span><a href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(i.module)}</a>${release}</div>
           <div class="notes">${esc(i.notes || "")}</div>
         </td>
         <td data-label="Categoría"><span class="cat">${esc(i.category || "—")}</span></td>
@@ -140,6 +144,7 @@ function readParams() {
   state.q = p.get("q") || "";
   state.cat = p.get("cat") || "";
   state.tier = p.get("tier") || "";
+  state.kind = p.get("kind") || "";
   state.sort = p.get("sort") || "score";
   $("#q").value = state.q;
   $("#sort").value = state.sort;
@@ -152,6 +157,10 @@ function wire() {
   });
   $("#cat").addEventListener("change", (e) => {
     state.cat = e.target.value;
+    render();
+  });
+  $("#kind").addEventListener("change", (e) => {
+    state.kind = e.target.value;
     render();
   });
   $("#tier").addEventListener("change", (e) => {
@@ -208,6 +217,7 @@ async function init() {
   }
   $("#cat").value = state.cat;
   $("#tier").value = state.tier;
+  $("#kind").value = state.kind;
   wire();
   render();
 }

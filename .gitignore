@@ -6,3 +6,6 @@ site/preview.png
 monthly.log
 data/raw_candidates/
 enrich.log
+collect.log
+classify.log
+*.log

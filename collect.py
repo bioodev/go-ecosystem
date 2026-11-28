@@ -7,10 +7,12 @@ Uso:
   python3 collect.py --refresh       # ignora la caché
 """
 import argparse
+import concurrent.futures
 import json
 import os
 import re
 import sys
+import threading
 import time
 from datetime import datetime, timedelta, timezone
 
@@ -177,6 +179,22 @@ def fetch_usage(module, pkg_path=None):
     return {"imported_by": int(m.group(1).replace(",", "")), "usage_url": url, "usage_path": path}
 
 
+def cached_classification(module):
+    """Reutiliza el imported_by que ya obtuvo classify_proposals.py."""
+    key = re.sub(r"[^A-Za-z0-9_.-]+", "__", module) + ".json"
+    path = os.path.join(ROOT, "data", "raw_usage", key)
+    try:
+        with open(path, encoding="utf-8") as f:
+            d = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return None
+    if d.get("imported_by") is None:
+        return None
+    return {"imported_by": d["imported_by"], "usage_path": module,
+            "usage_url": f"https://pkg.go.dev/{module}",
+            "fetched_at": now().isoformat(), "from_cache": "classify"}
+
+
 def fetch_proxy(module):
     url = f"https://proxy.golang.org/{escape_module(module)}/@latest"
     r = requests.get(url, headers={"User-Agent": UA}, timeout=20)
@@ -198,11 +216,72 @@ def fetch_osv(module, version=None):
     return {"osv_count": len(vulns), "osv_ids": [v.get("id") for v in vulns][:10]}
 
 
+_tls = threading.local()
+
+
+def gh_client():
+    if not hasattr(_tls, "gh"):
+        _tls.gh = GitHub(load_token())
+    return _tls.gh
+
+
+def process(item, refresh):
+    module, repo = item["module"], item["repo"]
+    slug = repo.replace("/", "__")
+    path = os.path.join(RAW, slug + ".json")
+    entry = load_json(path)
+    entry.setdefault("module", module)
+    entry.setdefault("repo", repo)
+    entry.setdefault("category", item.get("category"))
+    entry.setdefault("notes", item.get("notes", ""))
+    entry.setdefault("kind", item.get("kind", "lib"))
+
+    gh = gh_client()
+    if not is_fresh(entry.get("github", {}), "github", refresh):
+        try:
+            entry["github"] = fetch_github(gh, repo)
+            entry["github"]["fetched_at"] = now().isoformat()
+        except Exception as e:  # noqa: BLE001
+            entry["github"] = {"error": str(e), "fetched_at": now().isoformat()}
+    if entry.get("kind") == "app":
+        # Una app no es un paquete importable: no se pide imported_by.
+        if not entry.get("usage") or entry["usage"].get("usage_error") != "app":
+            entry["usage"] = {"imported_by": None, "usage_error": "app",
+                              "usage_path": module, "fetched_at": now().isoformat()}
+    elif cached_classification(module) and not refresh:
+        entry["usage"] = cached_classification(module)
+    elif not is_fresh(entry.get("usage", {}), "usage", refresh):
+        try:
+            entry["usage"] = fetch_usage(module, item.get("pkg_path"))
+            entry["usage"]["fetched_at"] = now().isoformat()
+        except Exception as e:  # noqa: BLE001
+            entry["usage"] = {"imported_by": None, "usage_error": str(e), "fetched_at": now().isoformat()}
+        time.sleep(1)  # cortesía con pkg.go.dev
+    if not is_fresh(entry.get("proxy", {}), "proxy", refresh):
+        try:
+            entry["proxy"] = fetch_proxy(module)
+            entry["proxy"]["fetched_at"] = now().isoformat()
+        except Exception as e:  # noqa: BLE001
+            entry["proxy"] = {"proxy_error": str(e), "fetched_at": now().isoformat()}
+    refresh_osv = refresh or False
+    if not is_fresh(entry.get("osv", {}), "osv", refresh_osv):
+        try:
+            entry["osv"] = fetch_osv(module, entry.get("proxy", {}).get("latest_version"))
+            entry["osv"]["fetched_at"] = now().isoformat()
+        except Exception as e:  # noqa: BLE001
+            entry["osv"] = {"osv_error": str(e), "fetched_at": now().isoformat()}
+
+    save_json(path, entry)
+    st = entry.get("github", {})
+    return module, st.get("stars"), entry.get("usage", {}).get("imported_by")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only")
     ap.add_argument("--refresh", action="store_true")
     ap.add_argument("--refresh-kind", choices=["github", "usage", "proxy", "osv"])
+    ap.add_argument("--workers", type=int, default=3)
     args = ap.parse_args()
 
     with open(SEED, encoding="utf-8") as f:
@@ -211,53 +290,31 @@ def main():
     if args.only:
         modules = [m for m in modules if args.only.lower() in m["module"].lower()]
 
-    gh = GitHub(load_token())
-    print(f"{len(modules)} módulos · token: {'sí' if load_token() else 'no'}")
+    print(f"{len(modules)} módulos · token: {'sí' if load_token() else 'no'} · workers: {args.workers}")
     os.makedirs(RAW, exist_ok=True)
 
-    for i, item in enumerate(modules, 1):
-        module, repo = item["module"], item["repo"]
-        slug = repo.replace("/", "__")
-        path = os.path.join(RAW, slug + ".json")
-        entry = load_json(path)
-        entry.setdefault("module", module)
-        entry.setdefault("repo", repo)
-        entry.setdefault("category", item.get("category"))
-        entry.setdefault("notes", item.get("notes", ""))
+    if args.refresh_kind:
+        # compatibilidad: refresca solo ese tipo
+        for item in modules:
+            slug = item["repo"].replace("/", "__")
+            path = os.path.join(RAW, slug + ".json")
+            entry = load_json(path)
+            if entry:
+                entry.pop(args.refresh_kind, None)
+                save_json(path, entry)
 
-        if not is_fresh(entry.get("github", {}), "github", args.refresh):
+    done = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
+        futures = {pool.submit(process, it, args.refresh): it for it in modules}
+        for fut in concurrent.futures.as_completed(futures):
+            done += 1
             try:
-                entry["github"] = fetch_github(gh, repo)
-                entry["github"]["fetched_at"] = now().isoformat()
+                module, stars, imp = fut.result()
             except Exception as e:  # noqa: BLE001
-                entry["github"] = {"error": str(e), "fetched_at": now().isoformat()}
-        if not is_fresh(entry.get("usage", {}), "usage", args.refresh):
-            try:
-                entry["usage"] = fetch_usage(module, item.get("pkg_path"))
-                entry["usage"]["fetched_at"] = now().isoformat()
-            except Exception as e:  # noqa: BLE001
-                entry["usage"] = {"imported_by": None, "usage_error": str(e), "fetched_at": now().isoformat()}
-            time.sleep(1)  # cortesía con pkg.go.dev
-        if not is_fresh(entry.get("proxy", {}), "proxy", args.refresh):
-            try:
-                entry["proxy"] = fetch_proxy(module)
-                entry["proxy"]["fetched_at"] = now().isoformat()
-            except Exception as e:  # noqa: BLE001
-                entry["proxy"] = {"proxy_error": str(e), "fetched_at": now().isoformat()}
-        refresh_osv = args.refresh or args.refresh_kind == "osv"
-        if not is_fresh(entry.get("osv", {}), "osv", refresh_osv):
-            try:
-                entry["osv"] = fetch_osv(module, entry.get("proxy", {}).get("latest_version"))
-                entry["osv"]["fetched_at"] = now().isoformat()
-            except Exception as e:  # noqa: BLE001
-                entry["osv"] = {"osv_error": str(e), "fetched_at": now().isoformat()}
-
-        save_json(path, entry)
-        st = entry.get("github", {})
-        print(f"[{i}/{len(modules)}] {module} · ★{st.get('stars')} · "
-              f"imp {entry.get('usage', {}).get('imported_by')}")
-
-    print(f"GitHub calls: {gh.calls}")
+                module, stars, imp = futures[fut]["module"], None, None
+                print(f"[{done}/{len(modules)}] ERROR {module}: {e}")
+                continue
+            print(f"[{done}/{len(modules)}] {module} · ★{stars} · imp {imp}")
 
 
 if __name__ == "__main__":
