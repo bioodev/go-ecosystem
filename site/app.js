@@ -105,9 +105,124 @@ function delta(i) {
   return `<span class="${d > 0 ? "delta-up" : ""}">${d > 0 ? "+" : ""}${fmt(d)}</span>`;
 }
 
+
+const PERMISSIVE = new Set(["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Unlicense", "0BSD"]);
+const COPYLEFT = new Set(["GPL-2.0", "GPL-3.0", "AGPL-3.0", "LGPL-2.1", "LGPL-3.0", "MPL-2.0"]);
+const TIERS = ["core", "estable", "emergente", "riesgo", "descartado"];
+
+function median(xs) {
+  if (!xs.length) return null;
+  const s = [...xs].sort((a, b) => a - b);
+  const m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+}
+
+function pct(n, total) {
+  return total ? Math.round((n / total) * 100) + "%" : "—";
+}
+
+function renderStats(rows) {
+  const titles = { app: "Apps y servidores en números", lib: "Librerías en números" };
+  $("#stats-title").textContent = titles[state.kind] || "El conjunto en números";
+  $("#stats-sub").textContent = rows.length
+    ? `${rows.length} entradas con los filtros activos. Se recalcula al filtrar.`
+    : "Sin entradas con esos filtros.";
+  if (!rows.length) {
+    $("#stats").innerHTML = `<p class="empty">Sin datos para ese filtro.</p>`;
+    return;
+  }
+
+  const tCount = Object.fromEntries(TIERS.map((t) => [t, rows.filter((i) => i.tier === t).length]));
+  const stack = TIERS.map((t) =>
+    tCount[t] ? `<span class="seg s-${t}" style="width:${(tCount[t] / rows.length) * 100}%" title="${t}: ${tCount[t]}"></span>` : ""
+  ).join("");
+  const tiersCard = `<div class="stat">
+    <h3>Estado</h3>
+    <div class="big">${fmt(rows.length)}</div>
+    <div class="stack">${stack}</div>
+    <div class="legend">${TIERS.map((t) => `<span><i class="dot s-${t}"></i>${t} ${tCount[t]}</span>`).join("")}</div>
+  </div>`;
+
+  const alive = rows.filter((i) => i.raw_flags?.push_days != null && i.raw_flags.push_days <= 90).length;
+  const rel = rows.filter((i) => i.raw_flags?.release_within_year).length;
+  const cve = rows.filter((i) => (i.metrics.osv_affecting_latest || 0) > 0).length;
+  const healthCard = `<div class="stat">
+    <h3>Salud</h3>
+    <div class="triplet">
+      <div><b>${pct(alive, rows.length)}</b><span>push ≤ 90 días</span><em>${alive}/${rows.length}</em></div>
+      <div><b>${pct(rel, rows.length)}</b><span>release ≤ 12 meses</span><em>${rel}/${rows.length}</em></div>
+      <div><b>${pct(cve, rows.length)}</b><span>con CVE vigente</span><em>${cve}/${rows.length}</em></div>
+    </div>
+  </div>`;
+
+  const stars = rows.map((i) => i.metrics.stars).filter((n) => n != null);
+  const contribs = rows.map((i) => i.metrics.contributors).filter((n) => n != null);
+  const totalStars = stars.reduce((a, b) => a + b, 0);
+  const scaleCard = `<div class="stat">
+    <h3>Escala</h3>
+    <div class="triplet">
+      <div><b>${fmt(median(stars))}</b><span>stars (mediana)</span><em>${fmt(totalStars)} en total</em></div>
+      <div><b>${fmt(median(contribs))}</b><span>contribuidores (mediana)</span><em>por proyecto</em></div>
+      <div><b>${rows.filter((i) => i.metrics.archived).length}</b><span>archivadas</span><em>${rows.filter((i) => i.metrics.moved_to).length} movidas</em></div>
+    </div>
+  </div>`;
+
+  const lic = { permisivas: 0, copyleft: 0, "sin declarar": 0 };
+  for (const i of rows) {
+    const l = i.metrics.license;
+    if (!l || l === "NOASSERTION") lic["sin declarar"]++;
+    else if (COPYLEFT.has(l)) lic.copyleft++;
+    else if (PERMISSIVE.has(l)) lic.permisivas++;
+    else lic["sin declarar"]++;
+  }
+  const licStack = ["permisivas", "copyleft", "sin declarar"]
+    .map((k) => lic[k] ? `<span class="seg l-${k.replace(" ", "")}" style="width:${(lic[k] / rows.length) * 100}%" title="${k}: ${lic[k]}"></span>` : "")
+    .join("");
+  const licCard = `<div class="stat">
+    <h3>Licencias</h3>
+    <div class="stack">${licStack}</div>
+    <div class="legend">
+      <span><i class="dot l-permisivas"></i>permisivas ${lic.permisivas}</span>
+      <span><i class="dot l-copyleft"></i>copyleft ${lic.copyleft}</span>
+      <span><i class="dot l-sindeclarar"></i>sin declarar ${lic["sin declarar"]}</span>
+    </div>
+    <p class="stat-note">Copyleft fuerte (GPL/AGPL) condiciona el uso comercial.</p>
+  </div>`;
+
+  const cats = {};
+  for (const i of rows) cats[i.category || "—"] = (cats[i.category || "—"] || 0) + 1;
+  const topCats = Object.entries(cats).sort((a, b) => b[1] - a[1]).slice(0, 6);
+  const maxCat = topCats[0]?.[1] || 1;
+  const catsCard = `<div class="stat">
+    <h3>Dónde se concentran</h3>
+    <div class="minibars">${topCats.map(([c, n]) => `
+      <div class="minibar"><span class="mb-name">${esc(c)}</span>
+        <span class="mb-track"><i style="width:${(n / maxCat) * 100}%"></i></span>
+        <span class="mb-val">${n}</span></div>`).join("")}</div>
+  </div>`;
+
+  const topStars = [...rows].filter((i) => i.metrics.stars != null)
+    .sort((a, b) => b.metrics.stars - a.metrics.stars).slice(0, 5);
+  const topScore = [...rows].filter((i) => i.score != null)
+    .sort((a, b) => b.score - a.score).slice(0, 5);
+  const list = (arr, val) => `<ol class="mini">${arr.map((i) => `<li>
+      <a href="${esc(i.metrics.moved_to || "https://github.com/" + i.repo)}" target="_blank" rel="noopener noreferrer">${esc(i.module.replace("github.com/", ""))}</a>
+      <span>${val(i)}</span></li>`).join("")}</ol>`;
+  const topCard = `<div class="stat">
+    <h3>Las que más pesan</h3>
+    <div class="twolists">
+      <div><h4>Por stars</h4>${list(topStars, (i) => fmt(i.metrics.stars))}</div>
+      <div><h4>Por score</h4>${list(topScore, (i) => i.score)}</div>
+    </div>
+  </div>`;
+
+  $("#stats").innerHTML = tiersCard + healthCard + scaleCard + licCard + catsCard + topCard;
+}
+
 function render() {
   const rows = filtered();
   $("#count").textContent = `${rows.length} de ${state.data.items.length}`;
+  renderStats(rows);
   if (!rows.length) {
     $("#rows").innerHTML = `<tr><td colspan="10" class="empty">Sin resultados para ese filtro.</td></tr>`;
     return;

@@ -11,7 +11,7 @@
 <body>
 <header class="hero">
   <div class="wrap">
-    <p class="eyebrow">índice mantenido · datos abiertos</p>
+    <p class="eyebrow">índice mantenido · por <a class="byline" href="https://github.com/bioodev" target="_blank" rel="noopener noreferrer">bioodev</a></p>
     <h1>Ecosistema Go</h1>
     <p class="lede">Qué librerías, frameworks y bases de datos se usan de verdad, cuáles siguen vivos
       y cuáles conviene evitar. Sin descargas inventadas: uso real medido por módulos que importan
@@ -28,6 +28,14 @@
       <p>Top 10 por <code>imported by</code>: cuántos módulos importan el paquete.</p>
     </div>
     <div class="bars" id="bars"></div>
+  </section>
+
+  <section class="panel" id="stats-panel">
+    <div class="panel-head">
+      <h2 id="stats-title">El conjunto en números</h2>
+      <p id="stats-sub">Se recalcula con los filtros activos.</p>
+    </div>
+    <div class="stats" id="stats"></div>
   </section>
 
   <section class="controls" aria-label="Filtros">
@@ -85,6 +93,8 @@
     <details>
       <summary>Metodología y límites</summary>
       <div class="method">
+        <p><strong>Quién lo mantiene.</strong> <a href="https://github.com/bioodev" target="_blank" rel="noopener noreferrer">bioodev</a>
+          (Enrique Fernández). El código es MIT y los datos CC BY 4.0; las fuentes se citan al pie.</p>
         <p><strong>Qué mide.</strong> <code>imported by</code> viene de pkg.go.dev (módulos que
           importan el paquete). Stars, forks, issues, licencia y último push, de la API de GitHub.
           Contribuidores por paginación. La actividad son commits de las últimas 52 semanas.
@@ -111,9 +121,13 @@
 
 <footer class="footer">
   <div class="wrap">
-    <p>Generado por un pipeline local (<code>collect → score → build</code>) que se ejecuta una vez
-      al mes. Datos de GitHub, pkg.go.dev, proxy.golang.org y OSV.</p>
-    <p class="fine">Sin cookies, sin analytics, sin fuentes externas. El JSON completo está en
+    <p><strong>Hecho por <a href="https://github.com/bioodev" target="_blank" rel="noopener noreferrer">bioodev</a></strong>
+      — Enrique Fernández. Código en <a id="repo-link" href="https://github.com/bioodev/go-ecosystem" target="_blank" rel="noopener noreferrer">github.com/bioodev/go-ecosystem</a>.</p>
+    <p>Datos de GitHub, pkg.go.dev, proxy.golang.org y OSV. Inspirado en
+      <a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener noreferrer">awesome-go</a>.
+      Código MIT · datos CC BY 4.0.</p>
+    <p class="fine">Generado por un pipeline local (<code>collect → score → build</code>) que corre
+      una vez al mes. Sin cookies, sin analytics, sin fuentes externas. El JSON completo está en
       <a href="./data.json">data.json</a>.</p>
   </div>
 </footer>

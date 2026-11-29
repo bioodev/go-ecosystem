@@ -1,6 +1,8 @@
 # Ecosistema Go — índice mantenido
 
-Sitio: **https://deployer.bioodev.work/go-stock/**
+Sitio: **https://deployer.bioodev.work/go-stock/** · código: **https://github.com/bioodev/go-ecosystem**
+
+Hecho por [bioodev](https://github.com/bioodev) (Enrique Fernández). Código MIT, datos CC BY 4.0.
 
 Índice de librerías, frameworks, bases de datos y servidores Go con **uso real medido**, actividad,
 licencia y señales de riesgo. Cada entrada declara `kind`: `lib` (paquete importable) o `app`
@@ -234,6 +236,25 @@ tests/             # unittest del scoring
 - **Sin analytics, sin cookies, sin fuentes externas.** Todo se sirve desde el mismo origen.
 - **Git commitea el resultado, no el caché.** `data/history/` y `site/data.json` quedan
   versionados; `data/raw/` no.
+
+## Publicación
+
+| Destino | URL | Rol |
+|---|---|---|
+| GitHub | https://github.com/bioodev/go-ecosystem | público (`origin`) |
+| Gitea | https://gitea.bioodev.work/amkuzaw-hermes/go-stock | privado (`gitea`) |
+| Deployer | https://deployer.bioodev.work/go-stock/ | preview/actual |
+| Netlify | pendiente de conectar | producción |
+
+```bash
+git push origin main      # público
+git push gitea main       # privado
+python3 deploy.py         # preview en el Deployer
+```
+
+Netlify no necesita build: `netlify.toml` declara `publish = "site"` y los headers de caché
+(`data.json` revalida; CSS/JS son inmutables porque llevan `?v=<hash>`). Basta conectar el repo de
+GitHub y desplegar.
 
 ## Tests
 
