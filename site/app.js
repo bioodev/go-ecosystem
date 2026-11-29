@@ -121,11 +121,38 @@ function pct(n, total) {
   return total ? Math.round((n / total) * 100) + "%" : "—";
 }
 
+function donut(segs, total) {
+  const size = 148, stroke = 17, r = (size - stroke) / 2, c = 2 * Math.PI * r;
+  let off = 0;
+  const arcs = segs.filter((s) => s.value > 0).map((s) => {
+    const len = c * (s.value / total);
+    const el = `<circle class="arc s-${s.key}" r="${r}" cx="${size / 2}" cy="${size / 2}"
+      fill="none" stroke-width="${stroke}" stroke-dasharray="${len} ${c - len}"
+      stroke-dashoffset="${-off}" transform="rotate(-90 ${size / 2} ${size / 2})"></circle>`;
+    off += len;
+    return el;
+  }).join("");
+  return `<svg class="donut" viewBox="0 0 ${size} ${size}" role="img" aria-label="${fmt(total)} en total">
+    <circle class="arc-bg" r="${r}" cx="${size / 2}" cy="${size / 2}" fill="none" stroke-width="${stroke}"></circle>
+    ${arcs}
+    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central" class="donut-total">${fmt(total)}</text>
+  </svg>`;
+}
+
+function gauge(label, n, total) {
+  const p = total ? Math.round((n / total) * 100) : 0;
+  return `<div class="gauge">
+    <div class="g-head"><span>${label}</span><b>${p}%</b></div>
+    <div class="g-track"><i style="width:${p}%"></i></div>
+    <em>${n}/${total}</em>
+  </div>`;
+}
+
 function renderStats(rows) {
   const titles = { app: "Apps y servidores en números", lib: "Librerías en números" };
   $("#stats-title").textContent = titles[state.kind] || "El conjunto en números";
   $("#stats-sub").textContent = rows.length
-    ? `${rows.length} entradas con los filtros activos. Se recalcula al filtrar.`
+    ? `${rows.length} entradas con los filtros activos. Los gráficos también filtran: pulsa un segmento o una categoría.`
     : "Sin entradas con esos filtros.";
   if (!rows.length) {
     $("#stats").innerHTML = `<p class="empty">Sin datos para ese filtro.</p>`;
@@ -133,14 +160,17 @@ function renderStats(rows) {
   }
 
   const tCount = Object.fromEntries(TIERS.map((t) => [t, rows.filter((i) => i.tier === t).length]));
-  const stack = TIERS.map((t) =>
-    tCount[t] ? `<span class="seg s-${t}" style="width:${(tCount[t] / rows.length) * 100}%" title="${t}: ${tCount[t]}"></span>` : ""
-  ).join("");
+  const tierSegs = TIERS.map((t) => ({ key: t, label: t, value: tCount[t] }));
   const tiersCard = `<div class="stat">
     <h3>Estado</h3>
-    <div class="big">${fmt(rows.length)}</div>
-    <div class="stack">${stack}</div>
-    <div class="legend">${TIERS.map((t) => `<span><i class="dot s-${t}"></i>${t} ${tCount[t]}</span>`).join("")}</div>
+    <div class="chart-row">
+      ${donut(tierSegs, rows.length)}
+      <div class="legend vert">${TIERS.map((t) => `
+        <button class="leg" data-filter-tier="${t}">
+          <i class="dot s-${t}"></i><span>${t}</span><b>${tCount[t]}</b>
+          <em>${pct(tCount[t], rows.length)}</em>
+        </button>`).join("")}</div>
+    </div>
   </div>`;
 
   const alive = rows.filter((i) => i.raw_flags?.push_days != null && i.raw_flags.push_days <= 90).length;
@@ -148,11 +178,9 @@ function renderStats(rows) {
   const cve = rows.filter((i) => (i.metrics.osv_affecting_latest || 0) > 0).length;
   const healthCard = `<div class="stat">
     <h3>Salud</h3>
-    <div class="triplet">
-      <div><b>${pct(alive, rows.length)}</b><span>push ≤ 90 días</span><em>${alive}/${rows.length}</em></div>
-      <div><b>${pct(rel, rows.length)}</b><span>release ≤ 12 meses</span><em>${rel}/${rows.length}</em></div>
-      <div><b>${pct(cve, rows.length)}</b><span>con CVE vigente</span><em>${cve}/${rows.length}</em></div>
-    </div>
+    ${gauge("push ≤ 90 días", alive, rows.length)}
+    ${gauge("release ≤ 12 meses", rel, rows.length)}
+    ${gauge("con CVE vigente", cve, rows.length)}
   </div>`;
 
   const stars = rows.map((i) => i.metrics.stars).filter((n) => n != null);
@@ -175,30 +203,45 @@ function renderStats(rows) {
     else if (PERMISSIVE.has(l)) lic.permisivas++;
     else lic["sin declarar"]++;
   }
-  const licStack = ["permisivas", "copyleft", "sin declarar"]
-    .map((k) => lic[k] ? `<span class="seg l-${k.replace(" ", "")}" style="width:${(lic[k] / rows.length) * 100}%" title="${k}: ${lic[k]}"></span>` : "")
-    .join("");
+  const licSegs = [
+    { key: "permisivas", label: "permisivas", value: lic.permisivas },
+    { key: "copyleft", label: "copyleft", value: lic.copyleft },
+    { key: "sindeclarar", label: "sin declarar", value: lic["sin declarar"] },
+  ];
   const licCard = `<div class="stat">
     <h3>Licencias</h3>
-    <div class="stack">${licStack}</div>
-    <div class="legend">
-      <span><i class="dot l-permisivas"></i>permisivas ${lic.permisivas}</span>
-      <span><i class="dot l-copyleft"></i>copyleft ${lic.copyleft}</span>
-      <span><i class="dot l-sindeclarar"></i>sin declarar ${lic["sin declarar"]}</span>
+    <div class="chart-row">
+      ${donut(licSegs, rows.length)}
+      <div class="legend vert">
+        ${licSegs.map((s) => `<div class="leg static"><i class="dot l-${s.key}"></i><span>${s.label}</span><b>${s.value}</b><em>${pct(s.value, rows.length)}</em></div>`).join("")}
+      </div>
     </div>
     <p class="stat-note">Copyleft fuerte (GPL/AGPL) condiciona el uso comercial.</p>
   </div>`;
 
   const cats = {};
-  for (const i of rows) cats[i.category || "—"] = (cats[i.category || "—"] || 0) + 1;
-  const topCats = Object.entries(cats).sort((a, b) => b[1] - a[1]).slice(0, 6);
-  const maxCat = topCats[0]?.[1] || 1;
-  const catsCard = `<div class="stat">
-    <h3>Dónde se concentran</h3>
-    <div class="minibars">${topCats.map(([c, n]) => `
-      <div class="minibar"><span class="mb-name">${esc(c)}</span>
-        <span class="mb-track"><i style="width:${(n / maxCat) * 100}%"></i></span>
-        <span class="mb-val">${n}</span></div>`).join("")}</div>
+  for (const i of rows) {
+    const c = i.category || "—";
+    cats[c] = cats[c] || { lib: 0, app: 0 };
+    cats[c][i.kind === "app" ? "app" : "lib"]++;
+  }
+  const topCats = Object.entries(cats)
+    .map(([c, v]) => ({ c, ...v, total: v.lib + v.app }))
+    .sort((a, b) => b.total - a.total)
+    .slice(0, 9);
+  const maxCat = topCats[0]?.total || 1;
+  const catsCard = `<div class="stat span2">
+    <h3>Categorías <span class="h3-hint">librerías vs apps · pulsa para filtrar</span></h3>
+    <div class="catbars">${topCats.map(({ c, lib, app, total }) => `
+      <button class="catbar" data-filter-cat="${esc(c)}" title="${esc(c)}: ${lib} librerías, ${app} apps">
+        <span class="cb-name">${esc(c)}</span>
+        <span class="cb-track" style="width:${(total / maxCat) * 100}%">
+          ${lib ? `<i class="cb-lib" style="flex:${lib}"></i>` : ""}
+          ${app ? `<i class="cb-app" style="flex:${app}"></i>` : ""}
+        </span>
+        <span class="cb-val">${lib + app}</span>
+      </button>`).join("")}
+    </div>
   </div>`;
 
   const topStars = [...rows].filter((i) => i.metrics.stars != null)
@@ -208,7 +251,7 @@ function renderStats(rows) {
   const list = (arr, val) => `<ol class="mini">${arr.map((i) => `<li>
       <a href="${esc(i.metrics.moved_to || "https://github.com/" + i.repo)}" target="_blank" rel="noopener noreferrer">${esc(i.module.replace("github.com/", ""))}</a>
       <span>${val(i)}</span></li>`).join("")}</ol>`;
-  const topCard = `<div class="stat">
+  const topCard = `<div class="stat span2">
     <h3>Las que más pesan</h3>
     <div class="twolists">
       <div><h4>Por stars</h4>${list(topStars, (i) => fmt(i.metrics.stars))}</div>
@@ -217,12 +260,66 @@ function renderStats(rows) {
   </div>`;
 
   $("#stats").innerHTML = tiersCard + healthCard + scaleCard + licCard + catsCard + topCard;
+
+  // Los gráficos también filtran.
+  document.querySelectorAll("[data-filter-tier]").forEach((el) => {
+    el.addEventListener("click", () => {
+      const t = el.dataset.filterTier;
+      state.tier = state.tier === t ? "" : t;
+      $("#tier").value = state.tier;
+      render();
+    });
+  });
+  document.querySelectorAll("[data-filter-cat]").forEach((el) => {
+    el.addEventListener("click", () => {
+      const c = el.dataset.filterCat;
+      state.cat = state.cat === c ? "" : c;
+      $("#cat").value = state.cat;
+      render();
+    });
+  });
+}
+
+function syncURL() {
+  try {
+    const p = new URLSearchParams();
+    if (state.q) p.set("q", state.q);
+    if (state.cat) p.set("cat", state.cat);
+    if (state.tier) p.set("tier", state.tier);
+    if (state.kind) p.set("kind", state.kind);
+    if (state.sort !== "score") p.set("sort", state.sort);
+    const qs = p.toString();
+    history.replaceState(null, "", qs ? "?" + qs : location.pathname);
+  } catch (e) {
+    /* file:// o navegador sin history: no es crítico */
+  }
+}
+
+function renderTabs(items) {
+  const libs = items.filter((i) => (i.kind || "lib") === "lib").length;
+  const defs = [
+    ["", "Todo", items.length],
+    ["lib", "Librerías", libs],
+    ["app", "Apps y servidores", items.length - libs],
+  ];
+  $("#tabs").innerHTML = defs.map(([k, label, n]) => `
+    <button class="tab${state.kind === k ? " active" : ""}" data-kind="${k}" role="tab" aria-selected="${state.kind === k}">
+      ${label} <span>${n}</span>
+    </button>`).join("");
+  $("#tabs").querySelectorAll("button").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.kind = b.dataset.kind;
+      renderTabs(items);
+      render();
+    });
+  });
 }
 
 function render() {
   const rows = filtered();
   $("#count").textContent = `${rows.length} de ${state.data.items.length}`;
   renderStats(rows);
+  syncURL();
   if (!rows.length) {
     $("#rows").innerHTML = `<tr><td colspan="10" class="empty">Sin resultados para ese filtro.</td></tr>`;
     return;
@@ -274,10 +371,6 @@ function wire() {
     state.cat = e.target.value;
     render();
   });
-  $("#kind").addEventListener("change", (e) => {
-    state.kind = e.target.value;
-    render();
-  });
   $("#tier").addEventListener("change", (e) => {
     state.tier = e.target.value;
     render();
@@ -319,6 +412,7 @@ async function init() {
   kpis(state.data.items);
   bars(state.data.items);
   options(state.data.items);
+  renderTabs(state.data.items);
   $("#generated").textContent = fmtDate(state.data.meta?.generated_at);
   $("#total").textContent = state.data.items.length;
   const w = state.data.meta?.weights;
@@ -332,7 +426,6 @@ async function init() {
   }
   $("#cat").value = state.cat;
   $("#tier").value = state.tier;
-  $("#kind").value = state.kind;
   wire();
   render();
 }

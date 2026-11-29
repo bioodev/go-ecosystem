@@ -136,6 +136,14 @@ lo que exige el endpoint de upload.
 - `deploy.py` no confía en la respuesta del upload: después comprueba que `/<slug>/` responde 200,
   que contiene el título y que `data.json` trae módulos.
 
+## Interfaz
+
+- **Tabs**: Todo · Librerías · Apps y servidores. Cambian el conjunto y todos los gráficos.
+- **Gráficos que filtran**: el donut de estado filtra por tier; las barras de categorías filtran por
+  categoría; se desactivan pulsando el mismo segmento otra vez.
+- **Controles**: búsqueda, categoría, tier y orden. Todo se refleja en la URL
+  (`?kind=app&tier=core`), así que un enlace reproduce la vista.
+
 ## Datos
 
 | Métrica | Fuente | Nota |
