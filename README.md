@@ -1,6 +1,6 @@
 # Ecosistema Go — índice mantenido
 
-Sitio: **https://deployer.bioodev.work/go-stock/** · código: **https://github.com/bioodev/go-ecosystem**
+Demo: **https://go-ecosystem.netlify.app** · código: **https://github.com/bioodev/go-ecosystem**
 
 Hecho por [bioodev](https://github.com/bioodev) (Enrique Fernández). Código MIT, datos CC BY 4.0.
 
@@ -33,7 +33,7 @@ seed.yaml ──► collect.py ──► data/raw/*.json
                               build.py ──► site/data.json
                                    │
                                    ▼
-                              deploy.py ──► deployer.bioodev.work/go-stock/
+                       deploy_netlify.sh ──► Netlify
 ```
 
 | Paso | Qué hace | Coste |
@@ -41,33 +41,34 @@ seed.yaml ──► collect.py ──► data/raw/*.json
 | `collect.py` | GitHub REST (repo, contribuidores, releases, actividad), pkg.go.dev (`imported by`), proxy.golang.org, OSV | ~6 min la primera vez; después segundos por caché |
 | `score.py` | filtros duros + score 0-100 + snapshot mensual | instantáneo |
 | `build.py` | escribe `site/data.json` con deltas del mes anterior | instantáneo |
-| `deploy.py` | crea el sitio si falta, empaqueta, sube y **verifica** el resultado | segundos |
+| `deploy_netlify.sh` | publica `site/` y **verifica** la URL pública | segundos |
 
 Caché: 24 h para GitHub y proxy, 30 días para `imported by`, 7 días para OSV. Una corrida
 interrumpida se reanuda con `--only <substring>`.
 
 ## Uso
 
-Requisitos: Python 3 con `requests` y `PyYAML`, token de GitHub en
-`~/.hermes/secrets/github-bioodev.env`, token del Deployer en `~/.hermes/secrets/deployer.token`.
+Requisitos: Python 3 con `requests` y `PyYAML`, y un token de GitHub con acceso de lectura a la
+API en `GITHUB_TOKEN`. Para publicar: `netlify-cli` y `NETLIFY_AUTH_TOKEN` (en el entorno o en
+`.env.netlify`, que no se versiona).
 
 ```bash
 ./monthly.sh          # refresco completo: datos → score → JSON → deploy
 ./preview.sh          # servidor local en http://127.0.0.1:8099/ (fetch necesita HTTP)
-python3 deploy.py     # solo publicar el JSON/HTML actual
+./deploy_netlify.sh   # solo publicar site/ y verificar
 python3 -m unittest discover -s tests -v
 ```
 
 Un mes normal:
 
 ```bash
-cd /root/go-stock && ./monthly.sh
+./monthly.sh
 ```
 
 Programado:
 
 ```cron
-0 4 1 * * cd /root/go-stock && ./monthly.sh >> monthly.log 2>&1
+0 4 1 * * cd /ruta/al/repo && ./monthly.sh >> monthly.log 2>&1
 ```
 
 ## Añadir un módulo
@@ -127,14 +128,14 @@ awesome-go no distingue unos de otros, así que la decisión final es manual.
 
 ## Deploy
 
-El Deployer sirve el sitio en `/<slug>/`, así que **todas las rutas del HTML son relativas**
-(`./styles.css`, `./data.json`). El zip que sube `deploy.py` tiene `index.html` en la raíz, que es
-lo que exige el endpoint de upload.
+Netlify sirve `site/` tal cual: `netlify.toml` declara `publish = "site"` y los headers de caché
+(`data.json` revalida; CSS/JS son inmutables porque llevan `?v=<hash>`). No hay build en Netlify.
 
-- Slug: `go-stock` (se crea solo la primera vez con `source_type=upload`).
-- Cada deploy crea una versión nueva; el Deployer conserva 5 y permite rollback.
-- `deploy.py` no confía en la respuesta del upload: después comprueba que `/<slug>/` responde 200,
-  que contiene el título y que `data.json` trae módulos.
+`deploy_netlify.sh` sube la carpeta y comprueba el resultado contra la URL pública: 200, el título
+esperado y `data.json` con módulos. Un deploy «live» sin esa comprobación no cuenta como publicado.
+
+Todas las rutas del HTML son relativas (`./styles.css`, `./data.json`), así que el sitio funciona
+igual en la raíz que bajo un subpath.
 
 ## Interfaz
 
@@ -224,7 +225,8 @@ classify_proposals.py # lib vs app + imported_by → proposals_classified.csv
 promote.py         # proposals_classified.csv → seed.yaml (sin duplicar)
 score.py           # filtros duros + score (dos escalas) + snapshot mensual
 build.py           # genera site/data.json (con deltas)
-deploy.py          # publica y verifica en el Deployer
+deploy.py          # empaqueta site/ y lo publica por API
+deploy_netlify.sh  # publica site/ en Netlify y verifica
 monthly.sh         # collect + score + build + deploy
 preview.sh         # servidor local
 site/              # index.html + app.js + styles.css + data.json (artefacto)
@@ -249,20 +251,13 @@ tests/             # unittest del scoring
 
 | Destino | URL | Rol |
 |---|---|---|
-| GitHub | https://github.com/bioodev/go-ecosystem | público (`origin`) |
-| Gitea | https://gitea.bioodev.work/amkuzaw-hermes/go-stock | privado (`gitea`) |
-| Deployer | https://deployer.bioodev.work/go-stock/ | preview/actual |
-| Netlify | pendiente de conectar | producción |
+| GitHub | https://github.com/bioodev/go-ecosystem | código, público |
+| Netlify | https://go-ecosystem.netlify.app | demo en vivo |
 
 ```bash
-git push origin main      # público
-git push gitea main       # privado
-python3 deploy.py         # preview en el Deployer
+git push origin main
+./deploy_netlify.sh       # publica site/ y verifica
 ```
-
-Netlify no necesita build: `netlify.toml` declara `publish = "site"` y los headers de caché
-(`data.json` revalida; CSS/JS son inmutables porque llevan `?v=<hash>`). Basta conectar el repo de
-GitHub y desplegar.
 
 ## Tests
 

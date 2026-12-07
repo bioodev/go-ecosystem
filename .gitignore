@@ -9,3 +9,5 @@ enrich.log
 collect.log
 classify.log
 *.log
+.env.netlify
+.netlify/

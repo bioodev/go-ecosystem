@@ -6,3 +6,4 @@ python3 collect.py
 python3 score.py
 python3 build.py
 python3 deploy.py
+./deploy_netlify.sh
